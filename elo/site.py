@@ -1,0 +1,81 @@
+"""Writes docs/data.json."""
+import os
+
+from . import config as C
+from .bets import CLOSES, GRADES, all_bets
+from .util import load, save
+
+
+def results(slate):
+    bets = all_bets()
+    closes = {s: load(os.path.join(CLOSES, f"{s}.json"), {}) for s in C.ORDER}
+    grades = {s: load(os.path.join(GRADES, f"{s}.json"), {}) for s in C.ORDER}
+    log = []
+    for b in bets:
+        row = dict(b)
+        row.update(closes[b["sport"]].get(b["id"], {}) and {
+            "close_line": closes[b["sport"]][b["id"]].get("line"),
+            "close_price": closes[b["sport"]][b["id"]].get("price"),
+            "clv": closes[b["sport"]][b["id"]].get("clv"),
+            "line_move": closes[b["sport"]][b["id"]].get("line_move"),
+            "close_final": closes[b["sport"]][b["id"]].get("final")})
+        gr = grades[b["sport"]].get(b["id"])
+        row["result"] = gr["result"] if gr else "pending"
+        row["profit"] = gr["profit"] if gr else 0.0
+        row["final"] = gr["final"] if gr else None
+        log.append(row)
+    log.sort(key=lambda r: (r["date"], r.get("start_et") or "", r["sport"]))
+    graded = [r for r in log if r["result"] in ("win", "loss", "push")]
+    units = sum(r["profit"] for r in graded)
+    risked = sum(r["units"] for r in graded if r["result"] != "push")
+    clvs = [r["clv"] for r in log if r.get("clv") is not None and r.get("close_final")]
+    moves = [r["line_move"] for r in log if r.get("line_move") is not None and r.get("close_final")]
+    days = {}
+    for r in log:
+        d = days.setdefault(r["date"], {"date": r["date"], "units": 0.0, "w": 0, "l": 0, "p": 0, "pending": 0})
+        if r["result"] == "pending":
+            d["pending"] += 1
+        else:
+            d["units"] += r["profit"]
+            d[{"win": "w", "loss": "l", "push": "p"}[r["result"]]] += 1
+    daily = sorted(days.values(), key=lambda d: d["date"])
+    cum, series = 0.0, []
+    for d in daily:
+        if d["w"] + d["l"] + d["p"] == 0:
+            continue
+        cum += d["units"]
+        series.append({"date": d["date"], "units": round(cum, 2), "day": round(d["units"], 2)})
+    today = days.get(slate, {"units": 0.0, "w": 0, "l": 0, "p": 0, "pending": 0})
+    by_sport = []
+    for s in C.ORDER:
+        sub = [r for r in graded if r["sport"] == s]
+        if sub:
+            u = sum(r["profit"] for r in sub)
+            rk = sum(r["units"] for r in sub if r["result"] != "push")
+            by_sport.append({"sport": C.SPORTS[s]["label"], "w": sum(r["result"] == "win" for r in sub),
+                             "l": sum(r["result"] == "loss" for r in sub), "units": round(u, 2),
+                             "roi": round(u / rk, 4) if rk else None})
+    return {
+        "summary": {"w": sum(r["result"] == "win" for r in graded), "l": sum(r["result"] == "loss" for r in graded),
+                    "p": sum(r["result"] == "push" for r in graded), "units": round(units, 2),
+                    "roi": round(units / risked, 4) if risked else None,
+                    "pending": sum(r["result"] == "pending" for r in log)},
+        "today": {"date": slate, "units": round(today["units"], 2), "w": today["w"], "l": today["l"],
+                  "p": today["p"], "pending": today["pending"]},
+        "clv": {"avg": round(sum(clvs) / len(clvs), 4) if clvs else None,
+                "beat": round(sum(c > 0 for c in clvs) / len(clvs), 4) if clvs else None,
+                "n": len(clvs), "avg_move": round(sum(moves) / len(moves), 2) if moves else None},
+        "series": series,
+        "daily": [dict(d, units=round(d["units"], 2)) for d in reversed(daily)],
+        "by_sport": by_sport,
+        "log": list(reversed(log)),
+    }
+
+
+def build(now, slate, boards, meta):
+    out = {"updated": now.isoformat(), "slate": slate, "threshold": C.EDGE_THRESHOLD,
+           "lock_hour": C.LOCK_HOUR,
+           "sports": [{"key": s, "label": C.SPORTS[s]["label"], "kind": C.SPORTS[s]["kind"],
+                       **meta.get(s, {})} for s in C.ORDER],
+           "boards": boards, "results": results(slate)}
+    save(os.path.join(C.DOCS, "data.json"), out, compact=True)
