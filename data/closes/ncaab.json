@@ -91,13 +91,13 @@
  },
  "ncaab|401911213": {
   "line": 18.5,
-  "price": -108,
-  "other": -112,
+  "price": -103,
+  "other": -118,
   "final": false,
-  "q_close": 0.6308,
-  "clv": 0.0959,
+  "q_close": 0.6195,
+  "clv": 0.0846,
   "line_move": 3.0,
-  "clv_ev": 0.1793
+  "clv_ev": 0.1582
  },
  "ncaab|401911313": {
   "line": 10.5,
