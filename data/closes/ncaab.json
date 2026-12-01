@@ -81,13 +81,13 @@
  },
  "ncaab|401909537": {
   "line": 30.5,
-  "price": -111,
-  "other": -109,
+  "price": -115,
+  "other": -105,
   "final": false,
-  "q_close": 0.5638,
-  "clv": 0.0377,
+  "q_close": 0.5725,
+  "clv": 0.0465,
   "line_move": 1.0,
-  "clv_ev": 0.0717
+  "clv_ev": 0.0883
  },
  "ncaab|401911213": {
   "line": 18.5,
@@ -171,13 +171,13 @@
  },
  "ncaab|401920762": {
   "line": 7.5,
-  "price": -109,
-  "other": -111,
+  "price": -115,
+  "other": -106,
   "final": false,
-  "q_close": 0.5215,
-  "clv": 0.0093,
+  "q_close": 0.5349,
+  "clv": 0.0227,
   "line_move": 0.0,
-  "clv_ev": 0.0182
+  "clv_ev": 0.0443
  },
  "ncaab|401926219": {
   "line": 3.5,
@@ -311,12 +311,12 @@
  },
  "ncaab|401917553": {
   "line": 20.5,
-  "price": -111,
-  "other": -108,
+  "price": -108,
+  "other": -112,
   "final": false,
-  "q_close": 0.5261,
-  "clv": 0.0068,
+  "q_close": 0.5192,
+  "clv": 0.0,
   "line_move": 0.0,
-  "clv_ev": 0.0132
+  "clv_ev": 0.0
  }
 }
