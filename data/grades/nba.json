@@ -14,5 +14,11 @@
   "profit": -1.0,
   "final": "OKC 109 - BKN 101",
   "graded_at": "2026-11-30T22:00-05:00"
+ },
+ "nba|401910064": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "LAL 105 - HOU 110",
+  "graded_at": "2026-11-30T22:08-05:00"
  }
 }

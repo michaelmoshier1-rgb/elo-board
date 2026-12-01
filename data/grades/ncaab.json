@@ -14,5 +14,17 @@
   "profit": -1.0,
   "final": "WIU 65 - HCU 80",
   "graded_at": "2026-11-30T22:00-05:00"
+ },
+ "ncaab|401925881": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "MTST 84 - SDAK 72",
+  "graded_at": "2026-11-30T22:08-05:00"
+ },
+ "ncaab|401928625": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "LIN 84 - MOST 61",
+  "graded_at": "2026-11-30T22:08-05:00"
  }
 }
