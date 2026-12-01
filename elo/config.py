@@ -31,6 +31,16 @@ SPORTS = {
 ORDER = ["nfl", "nba", "ncaaf", "ncaab", "nhl"]
 INJURY_LEAGUES = {"nfl", "nba", "nhl"}  # ESPN publishes league-wide injury reports for these
 
+# Key-player filter: at lock, skip a bet if one of OUR side's key players (ESPN team stat leaders)
+# is listed with one of these statuses - the ratings don't know, the market does.
+KEY_PLAYER_FILTER = True
+KEY_STATUSES = ("out", "doubtful", "questionable", "day-to-day", "injured reserve")
+
+# Bets removed from results (kept in the lock files for the record)
+VOID_BETS = {
+    "nba|401910066": "SA -13.5 @ MIL (Nov 30) - Wembanyama late scratch; the key-player filter would have skipped it",
+}
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 DOCS = os.path.join(ROOT, "docs")

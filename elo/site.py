@@ -12,6 +12,8 @@ def results(slate):
     grades = {s: load(os.path.join(GRADES, f"{s}.json"), {}) for s in C.ORDER}
     log = []
     for b in bets:
+        if b["id"] in C.VOID_BETS:
+            continue
         row = dict(b)
         row.update(closes[b["sport"]].get(b["id"], {}) and {
             "close_line": closes[b["sport"]][b["id"]].get("line"),
@@ -49,12 +51,16 @@ def results(slate):
     by_sport = []
     for s in C.ORDER:
         sub = [r for r in graded if r["sport"] == s]
-        if sub:
+        if any(r["sport"] == s for r in log):
             u = sum(r["profit"] for r in sub)
             rk = sum(r["units"] for r in sub if r["result"] != "push")
-            by_sport.append({"sport": C.SPORTS[s]["label"], "w": sum(r["result"] == "win" for r in sub),
-                             "l": sum(r["result"] == "loss" for r in sub), "units": round(u, 2),
-                             "roi": round(u / rk, 4) if rk else None})
+            sc = [r["clv"] for r in log if r["sport"] == s and r.get("clv") is not None and r.get("close_final")]
+            by_sport.append({"key": s, "sport": C.SPORTS[s]["label"], "w": sum(r["result"] == "win" for r in sub),
+                             "l": sum(r["result"] == "loss" for r in sub), "p": sum(r["result"] == "push" for r in sub),
+                             "units": round(u, 2), "roi": round(u / rk, 4) if rk else None,
+                             "clv": round(sum(sc) / len(sc), 4) if sc else None, "clv_n": len(sc),
+                             "beat": round(sum(c > 0 for c in sc) / len(sc), 4) if sc else None,
+                             "pending": sum(r["result"] == "pending" for r in log if r["sport"] == s)})
     return {
         "summary": {"w": sum(r["result"] == "win" for r in graded), "l": sum(r["result"] == "loss" for r in graded),
                     "p": sum(r["result"] == "push" for r in graded), "units": round(units, 2),

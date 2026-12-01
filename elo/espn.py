@@ -89,6 +89,9 @@ def scoreboard(sport, date=None, week=None):
                 "location": t.get("location"), "display": t.get("displayName"),
                 "short": t.get("shortDisplayName"), "logo": t.get("logo"),
                 "score": fnum(c.get("score")), "winner": c.get("winner"),
+                "leaders": sorted({(ld.get("athlete") or {}).get("displayName")
+                                   for cat in (c.get("leaders") or []) for ld in (cat.get("leaders") or [])
+                                   if (ld.get("athlete") or {}).get("displayName")}),
             }
         if "home" not in teams or "away" not in teams:
             continue
@@ -105,7 +108,7 @@ def scoreboard(sport, date=None, week=None):
 
 
 def injuries(sport):
-    """team display name -> list of 'Name (Status)' for Out/Doubtful/Questionable players."""
+    """team display name -> list of {name, pos, status} for players not fully healthy."""
     if sport not in C.INJURY_LEAGUES:
         return {}
     data = get(f"{BASE}/{C.SPORTS[sport]['path']}/injuries") or {}
@@ -114,10 +117,14 @@ def injuries(sport):
         lst = []
         for inj in team.get("injuries", []):
             status = (inj.get("status") or "").strip()
-            if status.lower() in ("out", "doubtful", "questionable", "day-to-day", "injured reserve"):
-                pos = ((inj.get("athlete") or {}).get("position") or {}).get("abbreviation", "")
-                nm = (inj.get("athlete") or {}).get("displayName", "")
-                lst.append(f"{nm}{' ' + pos if pos else ''} ({status})")
+            if status.lower() in C.KEY_STATUSES:
+                ath = inj.get("athlete") or {}
+                lst.append({"name": ath.get("displayName", ""), "pos": (ath.get("position") or {}).get("abbreviation", ""),
+                            "status": status})
         if lst:
             out[team.get("displayName")] = lst
     return out
+
+
+def fmt_injury(p):
+    return f"{p['name']}{' ' + p['pos'] if p.get('pos') else ''} ({p['status']})"

@@ -30,7 +30,17 @@ def board_rows(sport, games, R, inj):
         if g["state"] != "pre":
             row["gold"] = False  # value only matters before the game starts
         if val.get("flag"):
-            row["injuries"] = {side: inj.get(g[side]["display"], []) for side in ("away", "home")}
+            row["injuries"] = {side: [espn.fmt_injury(p) for p in inj.get(g[side]["display"], [])]
+                               for side in ("away", "home")}
+        # key players (team stat leaders) not certain to play
+        key = {}
+        for side in ("away", "home"):
+            leaders = set(g[side].get("leaders") or [])
+            key[side] = [espn.fmt_injury(p) for p in inj.get(g[side]["display"], []) if p["name"] in leaders]
+        row["key_injuries"] = key
+        if C.KEY_PLAYER_FILTER and row.get("best") and key.get(row["best"]) and row["gold"]:
+            row["gold"] = False
+            row["key_skip"] = True
         rows.append(row)
     rows.sort(key=lambda r: (r["start_et"] or "", r["id"]))
     return rows
