@@ -1,0 +1,49 @@
+{
+ "sport": "nhl",
+ "key": "2026-12-01",
+ "locked_at": "2026-12-01T09:00:33.268274-05:00",
+ "bets": [
+  {
+   "id": "nhl|401892833",
+   "sport": "nhl",
+   "lock_key": "2026-12-01",
+   "game": "401892833",
+   "date": "2026-12-01",
+   "start_et": "2026-12-01T19:00:00-05:00",
+   "matchup": "FLA @ NYI",
+   "side": "home",
+   "team": "NYI",
+   "team_name": "New York Islanders",
+   "opp": "FLA",
+   "kind": "ml",
+   "line": null,
+   "price": 114,
+   "p_model": 0.5394,
+   "edge": 0.0721,
+   "model_line": null,
+   "units": 1.0,
+   "locked_at": "2026-12-01T09:00:33.268274-05:00"
+  },
+  {
+   "id": "nhl|401892839",
+   "sport": "nhl",
+   "lock_key": "2026-12-01",
+   "game": "401892839",
+   "date": "2026-12-01",
+   "start_et": "2026-12-01T22:00:00-05:00",
+   "matchup": "VGK @ LA",
+   "side": "home",
+   "team": "LA",
+   "team_name": "Los Angeles Kings",
+   "opp": "VGK",
+   "kind": "ml",
+   "line": null,
+   "price": 105,
+   "p_model": 0.5207,
+   "edge": 0.0329,
+   "model_line": null,
+   "units": 1.0,
+   "locked_at": "2026-12-01T09:00:33.268274-05:00"
+  }
+ ]
+}
