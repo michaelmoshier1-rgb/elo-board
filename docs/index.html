@@ -13,7 +13,7 @@
 body{background:var(--bg);color:var(--text);font:14px/1.35 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;
   padding:env(safe-area-inset-top) 0 40px;-webkit-font-smoothing:antialiased}
 header{padding:16px 16px 8px;display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
-h1{font-size:22px;font-weight:700;letter-spacing:-.3px}h1 span{color:var(--gold)}
+h1{font-size:22px;font-weight:700;letter-spacing:-.3px}h1 span{color:#3ff2d6;text-shadow:0 0 6px rgba(63,242,214,.6),0 0 16px rgba(63,242,214,.35)}
 .meta{color:var(--muted);font-size:11.5px;text-align:right;line-height:1.5}
 nav{display:flex;gap:6px;overflow-x:auto;padding:8px 16px 12px;position:sticky;top:0;background:var(--bg);z-index:5;scrollbar-width:none;border-bottom:1px solid var(--line)}
 nav::-webkit-scrollbar{display:none}
@@ -53,6 +53,13 @@ main{padding:12px 12px 0;max-width:900px;margin:0 auto}
 .kpi .v{font-size:24px;font-weight:700;margin-top:4px;letter-spacing:-.4px}
 .kpi .s{color:var(--muted);font-size:12px;margin-top:2px}
 .up{color:var(--green)}.down{color:var(--red)}
+.sports{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:12px}
+.sp{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.sp .k{color:var(--muted);font-size:11.5px;font-weight:700;letter-spacing:.4px}
+.sp .v{font-size:21px;font-weight:700;margin-top:3px;letter-spacing:-.3px}
+.sp .r{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);margin-top:4px}
+.sp .r b{color:var(--text);font-weight:600}
+.keynote{margin:0 14px 11px;padding:8px 11px;border-radius:10px;background:rgba(63,242,214,.07);border:1px solid rgba(63,242,214,.35);font-size:12px;line-height:1.5}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px;position:relative}
 .panel h3{font-size:14px;font-weight:650;margin-bottom:8px}
 svg{display:block;width:100%;overflow:visible}svg text{fill:var(--muted);font-size:10.5px;font-family:inherit}
@@ -62,7 +69,7 @@ svg{display:block;width:100%;overflow:visible}svg text{fill:var(--muted);font-si
 table{width:100%;border-collapse:collapse;font-size:12.5px}
 th{color:var(--muted);font-weight:600;text-align:right;padding:6px;border-bottom:1px solid var(--line);white-space:nowrap}
 td{text-align:right;padding:7px 6px;border-bottom:1px solid var(--line);white-space:nowrap}
-th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2),th:nth-child(3),td:nth-child(3){text-align:left}
 tr:last-child td{border-bottom:0}
 .scroll{overflow-x:auto}
 details.day{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:8px;overflow:hidden}
@@ -168,6 +175,13 @@ function renderSport(m, key) {
     } else if (r.note) {
       h += `<div class="gfoot">${r.note}</div>`;
     }
+    const ki = r.key_injuries || {};
+    if (r.key_skip) {
+      const t = r[r.best];
+      h += `<div class="keynote"><b>Not bet — key player not certain to play for ${t.abbr}:</b> ${(ki[r.best] || []).join(', ')}. The ratings assume full strength; the market doesn't.</div>`;
+    } else if (r.state === 'pre' && ((ki.home || []).length || (ki.away || []).length) && !r.flag) {
+      h += `<div class="keynote">Key players listed: ${['away', 'home'].filter(sd => (ki[sd] || []).length).map(sd => r[sd].abbr + ': ' + ki[sd].join(', ')).join(' · ')}</div>`;
+    }
     if (r.flag) {
       const gap = kind === 'ml' ? `${Math.abs(r.gap * 100).toFixed(0)}% win probability` : `${Math.abs(r.gap).toFixed(1)} points`;
       const inj = r.injuries ? ['away', 'home'].map(s => (r.injuries[s] || []).length ? `<div class="inj">${r[s].abbr}: ${r.injuries[s].slice(0, 6).join(', ')}</div>` : '').join('') : '';
@@ -193,6 +207,13 @@ function renderResults(m) {
     ${kpi("Today's P&L", sgn(t.units), `${t.w}-${t.l}${t.p ? '-' + t.p : ''} · ${t.pending} pending`, cls(t.units))}
     ${kpi('CLV', c.avg == null ? '—' : sgn(c.avg * 100, 1) + '%', c.n ? `beat close ${pct(c.beat, 0)} · ${c.n} bets${c.avg_move != null ? ' · avg ' + sgn(c.avg_move, 1) + ' pts' : ''}` : 'fills in as games close', cls(c.avg))}
   </div>
+  ${R.by_sport.length ? `<div class="sports">${R.by_sport.map(b => `<div class="sp"><div class="k">${b.sport}</div>
+    <div class="v ${cls(b.units)}">${sgn(b.units)}u</div>
+    <div class="r"><span>Record</span><b>${b.w}-${b.l}${b.p ? '-' + b.p : ''}</b></div>
+    <div class="r"><span>ROI</span><b>${b.roi == null ? '—' : sgn(b.roi * 100, 1) + '%'}</b></div>
+    <div class="r"><span>CLV</span><b class="${cls(b.clv)}">${b.clv == null ? '—' : sgn(b.clv * 100, 1) + '%'}</b></div>
+    <div class="r"><span>Beat close</span><b>${b.beat == null ? '—' : pct(b.beat, 0)}</b></div>
+    ${b.pending ? `<div class="r"><span>Pending</span><b>${b.pending}</b></div>` : ''}</div>`).join('')}</div>` : ''}
   <div class="panel" id="p1"><h3>Profit / loss (units)</h3><div id="c1"></div><div class="tip" id="t1"></div></div>
   <div class="panel"><h3>Daily P&L</h3>`;
   if (!R.daily.length) h += `<div style="color:var(--muted);font-size:12.5px;padding:8px 0">No bets yet. Plays lock at ${D.lock_hour}:00 ET.</div>`;
@@ -245,13 +266,15 @@ function renderLog(m) {
   if (!L.length) { m.innerHTML = `<div class="empty">No bets yet. Value plays lock at ${D.lock_hour}:00 ET.</div>`; return; }
   const days = {};
   L.forEach(b => (days[b.date] = days[b.date] || []).push(b));
+  Object.values(days).forEach(a => a.sort((x, y) => (x.start_et || '').localeCompare(y.start_et || '')));
   let h = '';
-  Object.keys(days).sort().reverse().forEach((d, i) => {
+  const ks = Object.keys(days).sort().reverse(), lastPast = ks.find(k => k < D.slate);
+  ks.forEach((d, i) => {
     const bs = days[d], u = bs.reduce((a, b) => a + (b.profit || 0), 0);
     const w = bs.filter(b => b.result === 'win').length, l = bs.filter(b => b.result === 'loss').length;
-    h += `<details class="day" ${i < 2 ? 'open' : ''}><summary><span>${dday(d)}</span><span class="${cls(u)}">${w + l ? w + '-' + l + ' · ' + sgn(u) + 'u' : bs.length + ' pending'}</span></summary><div class="scroll"><table>
-      <tr><th>Sport</th><th>Bet</th><th>Price</th><th>Model</th><th>Edge</th><th>Close</th><th>CLV</th><th>Final</th><th>Result</th></tr>
-      ${bs.map(b => `<tr><td>${b.sport.toUpperCase()}</td><td>${b.team} ${b.kind === 'ml' ? 'ML' : fmtLine(b.line)} <span style="color:var(--muted)">${b.matchup}</span></td>
+    h += `<details class="day" ${d >= D.slate || d === lastPast ? 'open' : ''}><summary><span>${dday(d)}</span><span class="${cls(u)}">${w + l ? w + '-' + l + ' · ' + sgn(u) + 'u' : bs.length + ' pending'}</span></summary><div class="scroll"><table>
+      <tr><th>Sport</th><th>Time</th><th>Bet</th><th>Price</th><th>Model</th><th>Edge</th><th>Close</th><th>CLV</th><th>Final</th><th>Result</th></tr>
+      ${bs.map(b => `<tr><td>${b.sport.toUpperCase()}</td><td>${tm(b.start_et)}</td><td>${b.team} ${b.kind === 'ml' ? 'ML' : fmtLine(b.line)} <span style="color:var(--muted)">${b.matchup}</span></td>
         <td>${fmtOdds(b.price)}</td><td>${b.kind === 'ml' ? pct(b.p_model, 0) : fmtLine(b.model_line)}</td><td>${sgn(b.edge * 100, 1)}%</td>
         <td>${b.close_price == null ? '—' : (b.kind === 'ml' ? fmtOdds(b.close_price) : fmtLine(b.close_line) + ' ' + fmtOdds(b.close_price))}</td>
         <td class="${cls(b.clv)}">${b.clv == null ? '—' : sgn(b.clv * 100, 1) + '%'}</td><td>${b.final || '—'}</td>
