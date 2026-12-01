@@ -20,5 +20,11 @@
   "profit": 0.9091,
   "final": "LAL 105 - HOU 110",
   "graded_at": "2026-11-30T22:08-05:00"
+ },
+ "nba|401910066": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SA 125 - MIL 132",
+  "graded_at": "2026-11-30T22:15-05:00"
  }
 }
