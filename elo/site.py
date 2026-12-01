@@ -60,7 +60,13 @@ def results(slate):
                              "units": round(u, 2), "roi": round(u / rk, 4) if rk else None,
                              "clv": round(sum(sc) / len(sc), 4) if sc else None, "clv_n": len(sc),
                              "beat": round(sum(c > 0 for c in sc) / len(sc), 4) if sc else None,
-                             "pending": sum(r["result"] == "pending" for r in log if r["sport"] == s)})
+                             "pending": sum(r["result"] == "pending" for r in log if r["sport"] == s),
+                             "today": {"units": round(sum(r["profit"] for r in sub if r["date"] == slate), 2),
+                                       "w": sum(r["result"] == "win" for r in sub if r["date"] == slate),
+                                       "l": sum(r["result"] == "loss" for r in sub if r["date"] == slate),
+                                       "p": sum(r["result"] == "push" for r in sub if r["date"] == slate),
+                                       "n": sum(r["sport"] == s and r["date"] == slate for r in log),
+                                       "pending": sum(r["sport"] == s and r["date"] == slate and r["result"] == "pending" for r in log)}})
     return {
         "summary": {"w": sum(r["result"] == "win" for r in graded), "l": sum(r["result"] == "loss" for r in graded),
                     "p": sum(r["result"] == "push" for r in graded), "units": round(units, 2),
