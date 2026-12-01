@@ -3,5 +3,11 @@
   "result": "loss",
   "profit": -1.0,
   "final": "OTT 3 - NSH 2"
+ },
+ "nhl|401892826": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CAR 5 - NYR 0",
+  "graded_at": "2026-11-30T22:00-05:00"
  }
 }
