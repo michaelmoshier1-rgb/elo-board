@@ -1,9 +1,13 @@
 """Writes docs/data.json."""
 import os
+from datetime import timedelta
 
 from . import config as C
 from .bets import CLOSES, GRADES, all_bets
-from .util import load, save
+from .util import load, save, to_et
+
+
+GAME_HOURS = {"nfl": 3.25, "ncaaf": 3.5, "nba": 2.5, "ncaab": 2.1, "nhl": 2.6}
 
 
 def results(slate):
@@ -25,6 +29,10 @@ def results(slate):
         row["result"] = gr["result"] if gr else "pending"
         row["profit"] = gr["profit"] if gr else 0.0
         row["final"] = gr["final"] if gr else None
+        if gr:  # when the result landed; older grades have no stamp, so estimate the final whistle
+            row["graded_at"] = gr.get("graded_at") or (
+                (to_et(b["start_et"]) + timedelta(hours=GAME_HOURS.get(b["sport"], 2.5))).isoformat(timespec="minutes")
+                if b.get("start_et") else None)
         log.append(row)
     log.sort(key=lambda r: (r["date"], r.get("start_et") or "", r["sport"]))
     graded = [r for r in log if r["result"] in ("win", "loss", "push")]
@@ -78,6 +86,9 @@ def results(slate):
                 "beat": round(sum(c > 0 for c in clvs) / len(clvs), 4) if clvs else None,
                 "n": len(clvs), "avg_move": round(sum(moves) / len(moves), 2) if moves else None},
         "series": series,
+        "events": [{"t": r["graded_at"], "u": round(r["profit"], 4), "r": 0 if r["result"] == "push" else r["units"]}
+                   for r in sorted(graded, key=lambda r: r.get("graded_at") or "") if r.get("graded_at")],
+        "first_lock": min((r.get("locked_at") or r["date"] for r in log), default=None),
         "daily": [dict(d, units=round(d["units"], 2)) for d in reversed(daily)],
         "by_sport": by_sport,
         "log": list(reversed(log)),

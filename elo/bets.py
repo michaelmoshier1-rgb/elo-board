@@ -3,7 +3,7 @@ import glob
 import os
 
 from . import config as C
-from .util import am_to_dec, am_to_prob, load, norm_cdf, norm_ppf, save, to_et
+from .util import am_to_dec, am_to_prob, load, norm_cdf, norm_ppf, now_et, save, to_et
 
 LOCKS = os.path.join(C.DATA, "locks")
 CLOSES = os.path.join(C.DATA, "closes")
@@ -128,7 +128,8 @@ def grade(sport, bets, games_by_id):
             res = "push" if m == 0 else ("win" if m > 0 else "loss")
         profit = {"win": round(b["units"] * (am_to_dec(b["price"]) - 1), 4), "loss": -b["units"], "push": 0.0}[res]
         grades[b["id"]] = {"result": res, "profit": profit,
-                           "final": f"{g['away']['abbr']} {int(as_)} - {g['home']['abbr']} {int(hs)}"}
+                           "final": f"{g['away']['abbr']} {int(as_)} - {g['home']['abbr']} {int(hs)}",
+                           "graded_at": now_et().isoformat(timespec="minutes")}
         changed = True
     if changed:
         save(path, grades)
