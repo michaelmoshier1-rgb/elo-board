@@ -1,0 +1,12 @@
+{
+ "nba|401910061": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "WSH 103 - CHA 115"
+ },
+ "nba|401910062": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "DEN 99 - DET 112"
+ }
+}
