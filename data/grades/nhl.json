@@ -21,5 +21,11 @@
   "profit": -1.0,
   "final": "FLA 6 - NYI 3",
   "graded_at": "2026-12-01T21:45-05:00"
+ },
+ "nhl|401892839": {
+  "result": "win",
+  "profit": 1.05,
+  "final": "VGK 3 - LA 4",
+  "graded_at": "2026-12-02T01:15-05:00"
  }
 }
