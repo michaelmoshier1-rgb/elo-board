@@ -176,5 +176,11 @@
   "profit": 0.8929,
   "final": "HOF 71 - SMC 81",
   "graded_at": "2026-12-01T23:30-05:00"
+ },
+ "ncaab|401906775": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "DUKE 74 - FLA 63",
+  "graded_at": "2026-12-01T23:45-05:00"
  }
 }
