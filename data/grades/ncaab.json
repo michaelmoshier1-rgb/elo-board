@@ -80,5 +80,11 @@
   "profit": -1.0,
   "final": "MER 87 - GAST 86",
   "graded_at": "2026-12-01T21:11-05:00"
+ },
+ "ncaab|401911313": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BRWN 63 - URI 78",
+  "graded_at": "2026-12-01T21:15-05:00"
  }
 }
