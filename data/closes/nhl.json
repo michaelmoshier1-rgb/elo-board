@@ -48,5 +48,25 @@
   "clv": 0.0,
   "line_move": null,
   "clv_ev": -0.0
+ },
+ "nhl|401892840": {
+  "line": null,
+  "price": 114,
+  "other": -135,
+  "final": false,
+  "q_close": 0.4673,
+  "clv": 0.0,
+  "line_move": null,
+  "clv_ev": -0.0
+ },
+ "nhl|401892841": {
+  "line": null,
+  "price": -135,
+  "other": 114,
+  "final": false,
+  "q_close": 0.5745,
+  "clv": 0.0,
+  "line_move": null,
+  "clv_ev": 0.0
  }
 }

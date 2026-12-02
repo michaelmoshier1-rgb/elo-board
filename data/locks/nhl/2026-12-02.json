@@ -1,0 +1,49 @@
+{
+ "sport": "nhl",
+ "key": "2026-12-02",
+ "locked_at": "2026-12-02T09:00:34.486012-05:00",
+ "bets": [
+  {
+   "id": "nhl|401892840",
+   "sport": "nhl",
+   "lock_key": "2026-12-02",
+   "game": "401892840",
+   "date": "2026-12-02",
+   "start_et": "2026-12-02T19:30:00-05:00",
+   "matchup": "TB @ MTL",
+   "side": "away",
+   "team": "TB",
+   "team_name": "Tampa Bay Lightning",
+   "opp": "MTL",
+   "kind": "ml",
+   "line": null,
+   "price": 114,
+   "p_model": 0.5096,
+   "edge": 0.0423,
+   "model_line": null,
+   "units": 1.0,
+   "locked_at": "2026-12-02T09:00:34.486012-05:00"
+  },
+  {
+   "id": "nhl|401892841",
+   "sport": "nhl",
+   "lock_key": "2026-12-02",
+   "game": "401892841",
+   "date": "2026-12-02",
+   "start_et": "2026-12-02T20:00:00-05:00",
+   "matchup": "PIT @ STL",
+   "side": "home",
+   "team": "STL",
+   "team_name": "St. Louis Blues",
+   "opp": "PIT",
+   "kind": "ml",
+   "line": null,
+   "price": -135,
+   "p_model": 0.6161,
+   "edge": 0.0416,
+   "model_line": null,
+   "units": 1.0,
+   "locked_at": "2026-12-02T09:00:34.486012-05:00"
+  }
+ ]
+}
