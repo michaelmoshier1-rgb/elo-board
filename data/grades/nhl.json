@@ -15,5 +15,11 @@
   "profit": 2.3,
   "final": "CHI 3 - WPG 2",
   "graded_at": "2026-11-30T22:15-05:00"
+ },
+ "nhl|401892833": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "FLA 6 - NYI 3",
+  "graded_at": "2026-12-01T21:45-05:00"
  }
 }
