@@ -134,5 +134,11 @@
   "profit": -1.0,
   "final": "ALCN 50 - ISU 96",
   "graded_at": "2026-12-01T22:15-05:00"
+ },
+ "ncaab|401918973": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "SFA 92 - SMU 98",
+  "graded_at": "2026-12-01T22:30-05:00"
  }
 }
