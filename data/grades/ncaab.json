@@ -122,5 +122,17 @@
   "profit": -1.0,
   "final": "RUTG 61 - IU 77",
   "graded_at": "2026-12-01T22:00-05:00"
+ },
+ "ncaab|401909790": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "UNI 57 - KU 80",
+  "graded_at": "2026-12-01T22:15-05:00"
+ },
+ "ncaab|401925689": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "ALCN 50 - ISU 96",
+  "graded_at": "2026-12-01T22:15-05:00"
  }
 }
