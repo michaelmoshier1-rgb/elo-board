@@ -351,19 +351,19 @@
  },
  "ncaab|401919205": {
   "line": 2.5,
-  "price": -113,
-  "other": -107,
+  "price": -105,
+  "other": -115,
   "final": false,
-  "q_close": 0.5682,
-  "clv": 0.0444,
+  "q_close": 0.5501,
+  "clv": 0.0262,
   "line_move": 1.0,
-  "clv_ev": 0.0848
+  "clv_ev": 0.0501
  },
  "ncaab|401925842": {
   "line": 16.5,
   "price": -104,
   "other": -116,
-  "final": false,
+  "final": true,
   "q_close": 0.5851,
   "clv": 0.0682,
   "line_move": 2.0,
@@ -441,23 +441,23 @@
  },
  "ncaab|401919810": {
   "line": 1.5,
-  "price": -113,
-  "other": -107,
+  "price": -115,
+  "other": -106,
   "final": false,
-  "q_close": 0.3804,
-  "clv": -0.1245,
+  "q_close": 0.3846,
+  "clv": -0.1203,
   "line_move": -4.0,
-  "clv_ev": -0.2466
+  "clv_ev": -0.2383
  },
  "ncaab|401920743": {
   "line": -1.5,
-  "price": -104,
-  "other": -117,
+  "price": -110,
+  "other": -110,
   "final": false,
-  "q_close": 0.6218,
-  "clv": 0.0935,
+  "q_close": 0.6351,
+  "clv": 0.1068,
   "line_move": 3.0,
-  "clv_ev": 0.177
+  "clv_ev": 0.2022
  },
  "ncaab|401920748": {
   "line": 14.5,
@@ -540,24 +540,24 @@
   "clv_ev": -0.0309
  },
  "ncaab|401920430": {
-  "line": 13.5,
-  "price": -116,
-  "other": -105,
+  "line": 12.5,
+  "price": -103,
+  "other": -117,
   "final": false,
-  "q_close": 0.537,
-  "clv": 0.011,
-  "line_move": 0.0,
-  "clv_ev": 0.0209
+  "q_close": 0.5453,
+  "clv": 0.0192,
+  "line_move": 1.0,
+  "clv_ev": 0.0365
  },
  "ncaab|401920966": {
   "line": 1.5,
-  "price": -102,
-  "other": -118,
+  "price": -106,
+  "other": -114,
   "final": false,
-  "q_close": 0.505,
-  "clv": -0.0342,
+  "q_close": 0.5146,
+  "clv": -0.0246,
   "line_move": 0.0,
-  "clv_ev": -0.0635
+  "clv_ev": -0.0456
  },
  "ncaab|401925822": {
   "line": 4.5,
@@ -591,12 +591,12 @@
  },
  "ncaab|401921879": {
   "line": 13.5,
-  "price": -104,
-  "other": -116,
+  "price": -108,
+  "other": -112,
   "final": false,
-  "q_close": 0.5477,
-  "clv": 0.0239,
+  "q_close": 0.557,
+  "clv": 0.0332,
   "line_move": 1.0,
-  "clv_ev": 0.0456
+  "clv_ev": 0.0634
  }
 }
