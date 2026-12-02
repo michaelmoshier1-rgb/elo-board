@@ -44,5 +44,23 @@
   "profit": -1.0,
   "final": "CIT 75 - CHSO 83",
   "graded_at": "2026-12-01T20:45-05:00"
+ },
+ "ncaab|401911213": {
+  "result": "win",
+  "profit": 0.8696,
+  "final": "SELA 61 - GW 78",
+  "graded_at": "2026-12-01T21:00-05:00"
+ },
+ "ncaab|401920880": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "JAX 72 - UCF 97",
+  "graded_at": "2026-12-01T21:00-05:00"
+ },
+ "ncaab|401921874": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "IOWA 67 - PUR 66",
+  "graded_at": "2026-12-01T21:00-05:00"
  }
 }
