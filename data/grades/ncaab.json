@@ -110,5 +110,17 @@
   "profit": -1.0,
   "final": "TNTC 81 - MTSU 73",
   "graded_at": "2026-12-01T21:45-05:00"
+ },
+ "ncaab|401927343": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NHVN 68 - DSU 72",
+  "graded_at": "2026-12-01T22:00-05:00"
+ },
+ "ncaab|401921873": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "RUTG 61 - IU 77",
+  "graded_at": "2026-12-01T22:00-05:00"
  }
 }
