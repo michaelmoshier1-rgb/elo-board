@@ -71,12 +71,12 @@
  },
  "nba|401910074": {
   "line": 4.5,
-  "price": -112,
-  "other": -108,
+  "price": -110,
+  "other": -110,
   "final": false,
-  "q_close": 0.4619,
-  "clv": -0.0503,
+  "q_close": 0.4574,
+  "clv": -0.0548,
   "line_move": -2.0,
-  "clv_ev": -0.0982
+  "clv_ev": -0.107
  }
 }
