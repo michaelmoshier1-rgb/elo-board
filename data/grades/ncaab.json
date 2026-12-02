@@ -62,5 +62,23 @@
   "profit": 0.9259,
   "final": "IOWA 67 - PUR 66",
   "graded_at": "2026-12-01T21:00-05:00"
+ },
+ "ncaab|401909537": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "STO 52 - PROV 61",
+  "graded_at": "2026-12-01T21:11-05:00"
+ },
+ "ncaab|401919830": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MERC 46 - WVU 87",
+  "graded_at": "2026-12-01T21:11-05:00"
+ },
+ "ncaab|401929390": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MER 87 - GAST 86",
+  "graded_at": "2026-12-01T21:11-05:00"
  }
 }
