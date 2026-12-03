@@ -1,0 +1,28 @@
+{
+ "sport": "nba",
+ "key": "2026-12-03",
+ "locked_at": "2026-12-03T09:00:32.164438-05:00",
+ "bets": [
+  {
+   "id": "nba|401910089",
+   "sport": "nba",
+   "lock_key": "2026-12-03",
+   "game": "401910089",
+   "date": "2026-12-03",
+   "start_et": "2026-12-03T22:00:00-05:00",
+   "matchup": "UTAH @ POR",
+   "side": "home",
+   "team": "POR",
+   "team_name": "Portland Trail Blazers",
+   "opp": "UTAH",
+   "kind": "spread",
+   "line": -10.5,
+   "price": -108,
+   "p_model": 0.5654,
+   "edge": 0.0462,
+   "model_line": -12.5,
+   "units": 1.0,
+   "locked_at": "2026-12-03T09:00:32.164438-05:00"
+  }
+ ]
+}

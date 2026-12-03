@@ -138,5 +138,15 @@
   "clv": -0.0389,
   "line_move": -2.0,
   "clv_ev": -0.0767
+ },
+ "nba|401910089": {
+  "line": -10.5,
+  "price": -108,
+  "other": -112,
+  "final": false,
+  "q_close": 0.5192,
+  "clv": 0.0,
+  "line_move": 0.0,
+  "clv_ev": 0.0
  }
 }
