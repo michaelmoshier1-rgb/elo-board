@@ -338,5 +338,11 @@
   "profit": 0.8547,
   "final": "ILST 74 - EIU 57",
   "graded_at": "2026-12-02T22:00-05:00"
+ },
+ "ncaab|401925822": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "COFC 65 - CLT 75",
+  "graded_at": "2026-12-02T22:15-05:00"
  }
 }
