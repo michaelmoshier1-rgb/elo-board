@@ -87,6 +87,7 @@ def main():
         meta[sport]["lock_key"] = key
 
         # closing lines + grading for every lock of this sport that isn't finished
+        bets.rescore_closes(sport)
         sb_ids = {g["id"]: g for g in sb["games"]}
         grades = load(os.path.join(bets.GRADES, f"{sport}.json"), {})
         open_bets = [b for b in bets.all_bets() if b["sport"] == sport and b["id"] not in grades]
