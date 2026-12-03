@@ -249,14 +249,14 @@ function renderResults(m) {
     h += `<div class="drow"><span>${dday(d.date)}<span class="rec">${d.w}-${d.l}${d.p ? '-' + d.p : ''}${d.pending ? ' · ' + d.pending + ' pending' : ''}</span></span><b class="${cls(d.units)}">${d.w + d.l + d.p ? sgn(d.units) + 'u' : '<span style="color:var(--muted);font-weight:500">pending</span>'}</b></div>`;
   }
   h += `</div><div class="panel" id="p2"><h3>CLV per bet</h3>
-    <div class="sub">Closing win probability of our side minus the break-even of our locked price. Bars above zero beat the close.</div>
+    <div class="sub">No-vig closing win probability of our side minus the break-even of our locked price. Bars above zero beat the close.</div>
     <div class="legend"><span><i style="background:var(--s1)"></i>Beat close</span><span><i style="background:var(--neg)"></i>Lost to close</span><span id="cvs"></span></div>
     <div id="c2"></div><div class="tip" id="t2"></div>
     <div class="rng sm" id="rng2">${RANGES.map(r => `<button data-r="${r[0]}" class="${r[0] === CRNG ? 'on' : ''}">${r[0]}</button>`).join('')}</div></div>`;
   h += `<div class="panel" id="p3"><h3>Today's CLV <span id="ctv" style="float:right"></span></h3>
     <div class="sub" id="cts">Average CLV of today's bets, recorded every run. Before tip-off it uses the live line; after tip-off, the final close.</div>
     <div id="c3"></div></div>`;
-  h += `<div class="foot">Flat 1u per bet at the 9:00 ET locked line. CLV = closing price's win probability for our side (moved to our number if the line moved) minus our locked price's break-even. Positive = we beat the close.</div>`;
+  h += `<div class="foot">Flat 1u per bet at the 9:00 ET locked line. CLV = the closing line's no-vig win probability for our side (moved to our number if the line moved) minus our locked price's break-even. An unchanged line shows about −2% (the vig we paid); positive = we beat the close after vig.</div>`;
   m.innerHTML = h;
   m.querySelectorAll('.rng button').forEach(b => b.onclick = () => { RNG = b.dataset.r; try { localStorage.setItem('eb_rng', RNG); } catch (e) {} renderResults(m); });
   m.querySelectorAll('#rng2 button').forEach(b => b.onclick = () => { CRNG = b.dataset.r; try { localStorage.setItem('eb_crng', CRNG); } catch (e) {}
