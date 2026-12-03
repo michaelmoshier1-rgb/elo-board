@@ -308,5 +308,23 @@
   "profit": 0.9434,
   "final": "MONM 53 - CIN 75",
   "graded_at": "2026-12-02T21:15-05:00"
+ },
+ "ncaab|401919204": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "YSU 87 - CLE 77",
+  "graded_at": "2026-12-02T21:30-05:00"
+ },
+ "ncaab|401920743": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "CAM 76 - LONG 79",
+  "graded_at": "2026-12-02T21:30-05:00"
+ },
+ "ncaab|401920430": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "UK 76 - UVA 73",
+  "graded_at": "2026-12-02T21:30-05:00"
  }
 }
