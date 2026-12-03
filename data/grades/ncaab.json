@@ -212,5 +212,17 @@
   "profit": 0.9346,
   "final": "UMES 47 - STBK 62",
   "graded_at": "2026-12-02T20:35-05:00"
+ },
+ "ncaab|401919205": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "RMU 67 - IUIN 69",
+  "graded_at": "2026-12-02T20:45-05:00"
+ },
+ "ncaab|401920907": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "BUCK 54 - DEL 79",
+  "graded_at": "2026-12-02T20:45-05:00"
  }
 }
