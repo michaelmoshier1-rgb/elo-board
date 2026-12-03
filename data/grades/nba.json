@@ -44,5 +44,17 @@
   "profit": 0.9524,
   "final": "MIN 113 - POR 104",
   "graded_at": "2026-12-02T01:36-05:00"
+ },
+ "nba|401910080": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NY 103 - MIL 114",
+  "graded_at": "2026-12-02T22:30-05:00"
+ },
+ "nba|401910085": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "IND 127 - ATL 119",
+  "graded_at": "2026-12-02T22:30-05:00"
  }
 }
