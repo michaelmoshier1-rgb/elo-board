@@ -57,11 +57,15 @@ def _side_odds(bet, odds):
     return odds.get(f"sp_{s}"), odds.get(f"sp_{s}_price") or -110, odds.get(f"sp_{o}_price") or -110
 
 
+CLV_VERSION = 2   # v2: closing probability is no-vig (fair), so an unchanged line shows the vig we paid
+
+
 def clv(bet, close):
     line_c, pc, po = close["line"], close["price"], close["other"]
     if pc is None or po is None:
         return None
-    q = am_to_prob(pc)   # closing price's implied probability of our side (same vig basis as our price)
+    a, b_ = am_to_prob(pc), am_to_prob(po)
+    q = a / (a + b_)     # closing no-vig (fair) probability of our side
     move = None
     if bet["kind"] == "spread":
         if line_c is None:
@@ -71,7 +75,24 @@ def clv(bet, close):
         q = norm_cdf(norm_ppf(q) + move / sig)            # close probability moved onto our number
     be = am_to_prob(bet["price"])
     return {"q_close": round(q, 4), "clv": round(q - be, 4), "line_move": move,
-            "clv_ev": round(q * (am_to_dec(bet["price"]) - 1) - (1 - q), 4)}
+            "clv_ev": round(q * (am_to_dec(bet["price"]) - 1) - (1 - q), 4), "clv_v": CLV_VERSION}
+
+
+def rescore_closes(sport):
+    """One-time pass over every stored close (graded bets too): recompute CLV on the current basis."""
+    path = os.path.join(CLOSES, f"{sport}.json")
+    closes = load(path, {})
+    by_id = {b["id"]: b for b in all_bets() if b["sport"] == sport}
+    changed = False
+    for bid, cur in closes.items():
+        if cur.get("clv_v") == CLV_VERSION or bid not in by_id:
+            continue
+        c = clv(by_id[bid], cur)
+        if c:
+            closes[bid] = dict(cur, **c)
+            changed = True
+    if changed:
+        save(path, closes)
 
 
 def update_closes(sport, bets, games_by_id):
@@ -81,6 +102,11 @@ def update_closes(sport, bets, games_by_id):
     for b in bets:
         cur = closes.get(b["id"])
         if cur and cur.get("final"):
+            if cur.get("clv_v") != CLV_VERSION:       # one-time: re-score old closes on the no-vig basis
+                c = clv(b, cur)
+                if c:
+                    closes[b["id"]] = dict(cur, **c)
+                    changed = True
             continue
         g = games_by_id.get(str(b["game"]))
         if not g:
