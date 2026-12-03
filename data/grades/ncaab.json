@@ -224,5 +224,47 @@
   "profit": 0.9434,
   "final": "BUCK 54 - DEL 79",
   "graded_at": "2026-12-02T20:45-05:00"
+ },
+ "ncaab|401911034": {
+  "result": "win",
+  "profit": 0.8621,
+  "final": "CMU 83 - M-OH 93",
+  "graded_at": "2026-12-02T21:00-05:00"
+ },
+ "ncaab|401919202": {
+  "result": "win",
+  "profit": 0.8547,
+  "final": "NKU 84 - OAK 75",
+  "graded_at": "2026-12-02T21:00-05:00"
+ },
+ "ncaab|401919810": {
+  "result": "win",
+  "profit": 0.9804,
+  "final": "COR 92 - LIU 81",
+  "graded_at": "2026-12-02T21:00-05:00"
+ },
+ "ncaab|401920748": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "HC 54 - NE 89",
+  "graded_at": "2026-12-02T21:00-05:00"
+ },
+ "ncaab|401921268": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "L-MD 43 - DAY 87",
+  "graded_at": "2026-12-02T21:00-05:00"
+ },
+ "ncaab|401926146": {
+  "result": "win",
+  "profit": 0.8772,
+  "final": "SIUE 55 - INST 69",
+  "graded_at": "2026-12-02T21:00-05:00"
+ },
+ "ncaab|401926735": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UTM 72 - EKU 67",
+  "graded_at": "2026-12-02T21:00-05:00"
  }
 }
