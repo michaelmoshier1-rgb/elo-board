@@ -133,7 +133,7 @@
   "line": -3.5,
   "price": -115,
   "other": -105,
-  "final": false,
+  "final": true,
   "q_close": 0.4685,
   "clv": -0.0389,
   "line_move": -2.0,

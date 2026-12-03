@@ -56,5 +56,17 @@
   "profit": 0.9091,
   "final": "IND 127 - ATL 119",
   "graded_at": "2026-12-02T22:30-05:00"
+ },
+ "nba|401910082": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BKN 119 - OKC 111",
+  "graded_at": "2026-12-02T22:45-05:00"
+ },
+ "nba|401910088": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "TOR 109 - SA 120",
+  "graded_at": "2026-12-02T22:45-05:00"
  }
 }
