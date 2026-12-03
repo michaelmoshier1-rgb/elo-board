@@ -350,5 +350,11 @@
   "profit": 0.9174,
   "final": "UNLV 75 - SF 58",
   "graded_at": "2026-12-03T00:15-05:00"
+ },
+ "ncaab|401921879": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "WASH 72 - USC 77",
+  "graded_at": "2026-12-03T01:00-05:00"
  }
 }
