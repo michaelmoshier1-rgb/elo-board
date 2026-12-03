@@ -266,5 +266,47 @@
   "profit": -1.0,
   "final": "UTM 72 - EKU 67",
   "graded_at": "2026-12-02T21:00-05:00"
+ },
+ "ncaab|401902283": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "PRES 70 - BTLR 74",
+  "graded_at": "2026-12-02T21:15-05:00"
+ },
+ "ncaab|401911033": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BALL 53 - AKR 71",
+  "graded_at": "2026-12-02T21:15-05:00"
+ },
+ "ncaab|401911035": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "BGSU 74 - KENT 82",
+  "graded_at": "2026-12-02T21:15-05:00"
+ },
+ "ncaab|401912216": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "AMER 81 - MD 89",
+  "graded_at": "2026-12-02T21:15-05:00"
+ },
+ "ncaab|401920860": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UNCW 86 - MRSH 75",
+  "graded_at": "2026-12-02T21:15-05:00"
+ },
+ "ncaab|401921032": {
+  "result": "win",
+  "profit": 0.9346,
+  "final": "GASO 81 - UPST 88",
+  "graded_at": "2026-12-02T21:15-05:00"
+ },
+ "ncaab|401921749": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "MONM 53 - CIN 75",
+  "graded_at": "2026-12-02T21:15-05:00"
  }
 }
