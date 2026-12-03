@@ -332,5 +332,11 @@
   "profit": -1.0,
   "final": "BELL 58 - MORE 51",
   "graded_at": "2026-12-02T21:45-05:00"
+ },
+ "ncaab|401926070": {
+  "result": "win",
+  "profit": 0.8547,
+  "final": "ILST 74 - EIU 57",
+  "graded_at": "2026-12-02T22:00-05:00"
  }
 }
