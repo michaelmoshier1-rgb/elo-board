@@ -392,5 +392,11 @@
   "profit": -1.0,
   "final": "RGV 77 - NICH 72",
   "graded_at": "2026-12-03T22:45-05:00"
+ },
+ "ncaab|401913420": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "WEB 77 - UTU 82",
+  "graded_at": "2026-12-03T23:00-05:00"
  }
 }
