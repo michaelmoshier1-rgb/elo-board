@@ -368,5 +368,17 @@
   "profit": 0.7692,
   "final": "IDHO 74 - UNCO 76",
   "graded_at": "2026-12-03T22:15-05:00"
+ },
+ "ncaab|401913419": {
+  "result": "win",
+  "profit": 0.8621,
+  "final": "MONT 80 - NAU 62",
+  "graded_at": "2026-12-03T22:30-05:00"
+ },
+ "ncaab|401928391": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "GRAM 71 - HOW 81",
+  "graded_at": "2026-12-03T22:30-05:00"
  }
 }
