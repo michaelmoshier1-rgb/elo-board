@@ -386,5 +386,11 @@
   "profit": -1.0,
   "final": "IDST 86 - SUU 70",
   "graded_at": "2026-12-03T22:35-05:00"
+ },
+ "ncaab|401925068": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "RGV 77 - NICH 72",
+  "graded_at": "2026-12-03T22:45-05:00"
  }
 }

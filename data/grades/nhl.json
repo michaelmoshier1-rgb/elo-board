@@ -51,5 +51,17 @@
   "profit": 0.5714,
   "final": "SJ 3 - NYR 10",
   "graded_at": "2026-12-03T22:00-05:00"
+ },
+ "nhl|401892849": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CHI 0 - NSH 6",
+  "graded_at": "2026-12-03T22:45-05:00"
+ },
+ "nhl|401892850": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BUF 4 - CGY 0",
+  "graded_at": "2026-12-03T22:45-05:00"
  }
 }
