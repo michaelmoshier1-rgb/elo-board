@@ -63,5 +63,11 @@
   "profit": -1.0,
   "final": "BUF 4 - CGY 0",
   "graded_at": "2026-12-03T22:45-05:00"
+ },
+ "nhl|401892853": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UTA 1 - VGK 6",
+  "graded_at": "2026-12-04T00:49-05:00"
  }
 }
