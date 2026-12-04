@@ -1,0 +1,28 @@
+{
+ "sport": "nba",
+ "key": "2026-12-04",
+ "locked_at": "2026-12-04T09:00:32.293848-05:00",
+ "bets": [
+  {
+   "id": "nba|401909450",
+   "sport": "nba",
+   "lock_key": "2026-12-04",
+   "game": "401909450",
+   "date": "2026-12-04",
+   "start_et": "2026-12-04T19:00:00-05:00",
+   "matchup": "PHI @ ATL",
+   "side": "home",
+   "team": "ATL",
+   "team_name": "Atlanta Hawks",
+   "opp": "PHI",
+   "kind": "spread",
+   "line": 1.5,
+   "price": -110,
+   "p_model": 0.5914,
+   "edge": 0.0676,
+   "model_line": -1.3,
+   "units": 1.0,
+   "locked_at": "2026-12-04T09:00:32.293848-05:00"
+  }
+ ]
+}
