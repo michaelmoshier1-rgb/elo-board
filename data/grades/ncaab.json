@@ -356,5 +356,11 @@
   "profit": 0.9091,
   "final": "WASH 72 - USC 77",
   "graded_at": "2026-12-03T01:00-05:00"
+ },
+ "ncaab|401920955": {
+  "result": "win",
+  "profit": 0.8197,
+  "final": "WSU 69 - SIU 84",
+  "graded_at": "2026-12-03T22:00-05:00"
  }
 }
