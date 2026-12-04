@@ -39,5 +39,11 @@
   "profit": -1.0,
   "final": "PIT 3 - STL 2",
   "graded_at": "2026-12-02T22:45-05:00"
+ },
+ "nhl|401892843": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "FLA 2 - TOR 1",
+  "graded_at": "2026-12-03T21:45-05:00"
  }
 }
