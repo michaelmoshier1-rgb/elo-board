@@ -614,5 +614,29 @@
   "profit": -1.0,
   "final": "SOU 69 - FRES 87",
   "graded_at": "2026-12-05T16:45-05:00"
+ },
+ "ncaab|401909711": {
+  "result": "win",
+  "profit": 0.8772,
+  "final": "TAR 50 - PITT 70",
+  "graded_at": "2026-12-05T17:15-05:00"
+ },
+ "ncaab|401911043": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "OHIO 91 - CMU 77",
+  "graded_at": "2026-12-05T17:15-05:00"
+ },
+ "ncaab|401920881": {
+  "result": "win",
+  "profit": 0.8621,
+  "final": "FIU 79 - JAX 77",
+  "graded_at": "2026-12-05T17:15-05:00"
+ },
+ "ncaab|401925712": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "WIN 80 - CCU 88",
+  "graded_at": "2026-12-05T17:15-05:00"
  }
 }
