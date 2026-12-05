@@ -434,5 +434,11 @@
   "profit": 0.8929,
   "final": "LAF 74 - FDU 78",
   "graded_at": "2026-12-04T21:30-05:00"
+ },
+ "ncaab|401925899": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "FAMU 59 - NORF 70",
+  "graded_at": "2026-12-04T22:45-05:00"
  }
 }
