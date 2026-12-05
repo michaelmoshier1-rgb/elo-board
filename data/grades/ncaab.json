@@ -464,5 +464,23 @@
   "profit": -1.0,
   "final": "MEM 76 - BAY 90",
   "graded_at": "2026-12-05T14:15-05:00"
+ },
+ "ncaab|401909497": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "NEB 78 - CREI 73",
+  "graded_at": "2026-12-05T15:00-05:00"
+ },
+ "ncaab|401921805": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "APP 65 - UK 76",
+  "graded_at": "2026-12-05T15:00-05:00"
+ },
+ "ncaab|401923308": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "STBK 65 - ME 50",
+  "graded_at": "2026-12-05T15:00-05:00"
  }
 }
