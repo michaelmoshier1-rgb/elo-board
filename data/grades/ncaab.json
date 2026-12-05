@@ -500,5 +500,35 @@
   "profit": -1.0,
   "final": "YSU 69 - RMU 59",
   "graded_at": "2026-12-05T15:15-05:00"
+ },
+ "ncaab|401911244": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "RICH 59 - ODU 66",
+  "graded_at": "2026-12-05T16:00-05:00"
+ },
+ "ncaab|401919811": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "LIU 57 - GW 88",
+  "graded_at": "2026-12-05T16:00-05:00"
+ },
+ "ncaab|401920908": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "YALE 58 - DEL 76",
+  "graded_at": "2026-12-05T16:00-05:00"
+ },
+ "ncaab|401921089": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UMBC 64 - DSU 60",
+  "graded_at": "2026-12-05T16:00-05:00"
+ },
+ "ncaab|401922286": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UPST 56 - NCCU 53",
+  "graded_at": "2026-12-05T16:00-05:00"
  }
 }
