@@ -404,5 +404,11 @@
   "profit": 0.8475,
   "final": "UVU 68 - LBSU 80",
   "graded_at": "2026-12-04T00:15-05:00"
+ },
+ "ncaab|401924706": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "COLU 79 - NHVN 64",
+  "graded_at": "2026-12-04T20:00-05:00"
  }
 }
