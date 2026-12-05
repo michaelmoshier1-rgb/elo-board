@@ -596,5 +596,23 @@
   "profit": 0.8475,
   "final": "UIW 63 - SELA 68",
   "graded_at": "2026-12-05T16:30-05:00"
+ },
+ "ncaab|401924899": {
+  "result": "win",
+  "profit": 0.9709,
+  "final": "NMSU 64 - UNM 72",
+  "graded_at": "2026-12-05T16:45-05:00"
+ },
+ "ncaab|401925758": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "DRKE 67 - MSU 77",
+  "graded_at": "2026-12-05T16:45-05:00"
+ },
+ "ncaab|401928362": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SOU 69 - FRES 87",
+  "graded_at": "2026-12-05T16:45-05:00"
  }
 }
