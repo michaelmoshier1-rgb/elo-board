@@ -560,5 +560,11 @@
   "profit": 0.8547,
   "final": "WKU 65 - EVAN 79",
   "graded_at": "2026-12-05T16:13-05:00"
+ },
+ "ncaab|401929278": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "LAS 74 - DREX 64",
+  "graded_at": "2026-12-05T16:15-05:00"
  }
 }
