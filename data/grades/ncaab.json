@@ -446,5 +446,23 @@
   "profit": -1.0,
   "final": "HAW 61 - LMU 56",
   "graded_at": "2026-12-05T00:00-05:00"
+ },
+ "ncaab|401906809": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "ASU 59 - OU 54",
+  "graded_at": "2026-12-05T14:15-05:00"
+ },
+ "ncaab|401909700": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "DAY 81 - FSU 95",
+  "graded_at": "2026-12-05T14:15-05:00"
+ },
+ "ncaab|401909754": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MEM 76 - BAY 90",
+  "graded_at": "2026-12-05T14:15-05:00"
  }
 }

@@ -179,7 +179,7 @@
   "line": null,
   "price": -125,
   "other": 105,
-  "final": false,
+  "final": true,
   "q_close": 0.5325,
   "clv": -0.0327,
   "line_move": null,
