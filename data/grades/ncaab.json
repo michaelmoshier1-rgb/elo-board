@@ -644,5 +644,17 @@
   "profit": -1.0,
   "final": "WASH 67 - UTAH 76",
   "graded_at": "2026-12-05T17:30-05:00"
+ },
+ "ncaab|401920738": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NU 57 - BYU 91",
+  "graded_at": "2026-12-05T18:00-05:00"
+ },
+ "ncaab|401926147": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "DEN 56 - SIUE 58",
+  "graded_at": "2026-12-05T18:00-05:00"
  }
 }
