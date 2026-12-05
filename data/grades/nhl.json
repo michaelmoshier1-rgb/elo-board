@@ -69,5 +69,11 @@
   "profit": -1.0,
   "final": "UTA 1 - VGK 6",
   "graded_at": "2026-12-04T00:49-05:00"
+ },
+ "nhl|401892855": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SJ 3 - NYI 2",
+  "graded_at": "2026-12-04T21:45-05:00"
  }
 }
