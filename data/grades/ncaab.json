@@ -428,5 +428,11 @@
   "profit": -1.0,
   "final": "SHU 63 - MRST 54",
   "graded_at": "2026-12-04T21:15-05:00"
+ },
+ "ncaab|401919763": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "LAF 74 - FDU 78",
+  "graded_at": "2026-12-04T21:30-05:00"
  }
 }
