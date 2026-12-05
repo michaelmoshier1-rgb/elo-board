@@ -93,5 +93,11 @@
   "profit": 0.8929,
   "final": "FLA 2 - MTL 4",
   "graded_at": "2026-12-05T15:45-05:00"
+ },
+ "nhl|401892861": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CBJ 2 - NSH 1",
+  "graded_at": "2026-12-05T16:30-05:00"
  }
 }

@@ -566,5 +566,35 @@
   "profit": -1.0,
   "final": "LAS 74 - DREX 64",
   "graded_at": "2026-12-05T16:15-05:00"
+ },
+ "ncaab|401911041": {
+  "result": "win",
+  "profit": 0.9901,
+  "final": "EMU 83 - BALL 87",
+  "graded_at": "2026-12-05T16:30-05:00"
+ },
+ "ncaab|401911040": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "WMU 64 - BGSU 84",
+  "graded_at": "2026-12-05T16:30-05:00"
+ },
+ "ncaab|401918981": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "RAD 79 - ECU 85",
+  "graded_at": "2026-12-05T16:30-05:00"
+ },
+ "ncaab|401919211": {
+  "result": "win",
+  "profit": 0.7752,
+  "final": "OAK 101 - IUIN 104",
+  "graded_at": "2026-12-05T16:30-05:00"
+ },
+ "ncaab|401920820": {
+  "result": "win",
+  "profit": 0.8475,
+  "final": "UIW 63 - SELA 68",
+  "graded_at": "2026-12-05T16:30-05:00"
  }
 }
