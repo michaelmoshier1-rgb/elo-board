@@ -81,5 +81,11 @@
   "profit": -1.0,
   "final": "CHI 0 - STL 3",
   "graded_at": "2026-12-04T22:45-05:00"
+ },
+ "nhl|401892858": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SEA 4 - ANA 7",
+  "graded_at": "2026-12-05T00:45-05:00"
  }
 }
