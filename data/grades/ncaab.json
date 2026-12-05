@@ -530,5 +530,35 @@
   "profit": -1.0,
   "final": "UPST 56 - NCCU 53",
   "graded_at": "2026-12-05T16:00-05:00"
+ },
+ "ncaab|401911822": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "FUR 78 - UNCG 73",
+  "graded_at": "2026-12-05T16:13-05:00"
+ },
+ "ncaab|401919209": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "WRST 75 - GB 83",
+  "graded_at": "2026-12-05T16:13-05:00"
+ },
+ "ncaab|401919212": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CLE 68 - PFW 67",
+  "graded_at": "2026-12-05T16:13-05:00"
+ },
+ "ncaab|401921160": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NCAT 72 - UMES 41",
+  "graded_at": "2026-12-05T16:13-05:00"
+ },
+ "ncaab|401927370": {
+  "result": "win",
+  "profit": 0.8547,
+  "final": "WKU 65 - EVAN 79",
+  "graded_at": "2026-12-05T16:13-05:00"
  }
 }
