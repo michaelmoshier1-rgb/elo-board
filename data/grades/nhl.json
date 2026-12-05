@@ -99,5 +99,11 @@
   "profit": -1.0,
   "final": "CBJ 2 - NSH 1",
   "graded_at": "2026-12-05T16:30-05:00"
+ },
+ "nhl|401892863": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "WSH 10 - CGY 3",
+  "graded_at": "2026-12-05T18:15-05:00"
  }
 }

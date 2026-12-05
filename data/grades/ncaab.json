@@ -656,5 +656,29 @@
   "profit": -1.0,
   "final": "DEN 56 - SIUE 58",
   "graded_at": "2026-12-05T18:00-05:00"
+ },
+ "ncaab|401913421": {
+  "result": "win",
+  "profit": 0.9901,
+  "final": "EWU 73 - UNCO 82",
+  "graded_at": "2026-12-05T18:15-05:00"
+ },
+ "ncaab|401917560": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "USD 62 - WYO 65",
+  "graded_at": "2026-12-05T18:15-05:00"
+ },
+ "ncaab|401921880": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "USC 81 - ORE 75",
+  "graded_at": "2026-12-05T18:15-05:00"
+ },
+ "ncaab|401929374": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "ORU 69 - ARK 80",
+  "graded_at": "2026-12-05T18:15-05:00"
  }
 }
