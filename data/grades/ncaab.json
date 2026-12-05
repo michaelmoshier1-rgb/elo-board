@@ -440,5 +440,11 @@
   "profit": -1.0,
   "final": "FAMU 59 - NORF 70",
   "graded_at": "2026-12-04T22:45-05:00"
+ },
+ "ncaab|401917557": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "HAW 61 - LMU 56",
+  "graded_at": "2026-12-05T00:00-05:00"
  }
 }
