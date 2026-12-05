@@ -482,5 +482,23 @@
   "profit": -1.0,
   "final": "STBK 65 - ME 50",
   "graded_at": "2026-12-05T15:00-05:00"
+ },
+ "ncaab|401911397": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "QUC 86 - GWEB 75",
+  "graded_at": "2026-12-05T15:15-05:00"
+ },
+ "ncaab|401919210": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NKU 69 - DETM 63",
+  "graded_at": "2026-12-05T15:15-05:00"
+ },
+ "ncaab|401919213": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "YSU 69 - RMU 59",
+  "graded_at": "2026-12-05T15:15-05:00"
  }
 }
