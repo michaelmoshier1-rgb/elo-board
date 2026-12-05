@@ -155,13 +155,13 @@
  },
  "nhl|401892858": {
   "line": null,
-  "price": 170,
-  "other": -205,
+  "price": 180,
+  "other": -218,
   "final": false,
-  "q_close": 0.3553,
-  "clv": -0.0235,
+  "q_close": 0.3425,
+  "clv": -0.0363,
   "line_move": null,
-  "clv_ev": -0.0621,
+  "clv_ev": -0.0957,
   "clv_v": 2
  }
 }

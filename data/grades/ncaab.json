@@ -422,5 +422,11 @@
   "profit": -1.0,
   "final": "RID 70 - CAN 59",
   "graded_at": "2026-12-04T21:00-05:00"
+ },
+ "ncaab|401924797": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SHU 63 - MRST 54",
+  "graded_at": "2026-12-04T21:15-05:00"
  }
 }
