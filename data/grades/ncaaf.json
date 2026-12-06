@@ -34,5 +34,11 @@
   "profit": 0.8929,
   "final": "UCLA 21 - IU 31",
   "graded_at": "2026-12-05T23:45-05:00"
+ },
+ "ncaaf|401869532": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "UNT 38 - UTSA 39",
+  "graded_at": "2026-12-06T00:15-05:00"
  }
 }
