@@ -722,5 +722,29 @@
   "profit": 0.9174,
   "final": "M-OH 72 - BUF 75",
   "graded_at": "2026-12-05T19:15-05:00"
+ },
+ "ncaab|401911824": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "SAM 101 - TNTC 108",
+  "graded_at": "2026-12-05T19:45-05:00"
+ },
+ "ncaab|401919023": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UAB 84 - TROY 75",
+  "graded_at": "2026-12-05T19:45-05:00"
+ },
+ "ncaab|401909508": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "SMU 61 - DEP 57",
+  "graded_at": "2026-12-05T19:45-05:00"
+ },
+ "ncaab|401925704": {
+  "result": "win",
+  "profit": 0.8696,
+  "final": "TXST 51 - HOU 73",
+  "graded_at": "2026-12-05T19:45-05:00"
  }
 }
