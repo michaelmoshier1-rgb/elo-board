@@ -842,5 +842,11 @@
   "profit": 0.8475,
   "final": "USM 85 - ORST 99",
   "graded_at": "2026-12-05T23:15-05:00"
+ },
+ "ncaab|401906776": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UVM 47 - FLA 87",
+  "graded_at": "2026-12-06T13:57-05:00"
  }
 }
