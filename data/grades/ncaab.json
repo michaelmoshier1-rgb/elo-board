@@ -794,5 +794,11 @@
   "profit": 0.9434,
   "final": "NWST 70 - LAM 69",
   "graded_at": "2026-12-05T21:28-05:00"
+ },
+ "ncaab|401926865": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "VAL 77 - UNCW 87",
+  "graded_at": "2026-12-05T21:45-05:00"
  }
 }
