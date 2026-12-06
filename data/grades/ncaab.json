@@ -758,5 +758,11 @@
   "profit": -1.0,
   "final": "TNST 93 - FAMU 56",
   "graded_at": "2026-12-05T20:00-05:00"
+ },
+ "ncaab|401911039": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "KENT 72 - TOL 56",
+  "graded_at": "2026-12-05T20:15-05:00"
  }
 }
