@@ -890,5 +890,17 @@
   "profit": 0.9259,
   "final": "MSM 68 - CAN 65",
   "graded_at": "2026-12-06T15:15-05:00"
+ },
+ "ncaab|401924860": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SIE 99 - QUIN 78",
+  "graded_at": "2026-12-06T16:00-05:00"
+ },
+ "ncaab|401925776": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "DAV 98 - COFC 79",
+  "graded_at": "2026-12-06T16:00-05:00"
  }
 }
