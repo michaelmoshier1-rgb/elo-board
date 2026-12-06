@@ -902,5 +902,17 @@
   "profit": -1.0,
   "final": "DAV 98 - COFC 79",
   "graded_at": "2026-12-06T16:00-05:00"
+ },
+ "ncaab|401911257": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SEMO 73 - SLU 98",
+  "graded_at": "2026-12-06T16:15-05:00"
+ },
+ "ncaab|401911340": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NAVY 74 - AF 88",
+  "graded_at": "2026-12-06T16:15-05:00"
  }
 }
