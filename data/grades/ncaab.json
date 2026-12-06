@@ -746,5 +746,17 @@
   "profit": 0.8696,
   "final": "TXST 51 - HOU 73",
   "graded_at": "2026-12-05T19:45-05:00"
+ },
+ "ncaab|401917956": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "KENN 84 - APSU 66",
+  "graded_at": "2026-12-05T20:00-05:00"
+ },
+ "ncaab|401911709": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "TNST 93 - FAMU 56",
+  "graded_at": "2026-12-05T20:00-05:00"
  }
 }
