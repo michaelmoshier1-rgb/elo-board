@@ -818,5 +818,11 @@
   "profit": -1.0,
   "final": "MTST 61 - NAU 80",
   "graded_at": "2026-12-05T22:00-05:00"
+ },
+ "ncaab|401909547": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "XAV 81 - CIN 95",
+  "graded_at": "2026-12-05T22:15-05:00"
  }
 }
