@@ -878,5 +878,17 @@
   "profit": 0.8772,
   "final": "FAIR 60 - MRMK 67",
   "graded_at": "2026-12-06T15:00-05:00"
+ },
+ "ncaab|401909732": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "WAKE 88 - MASS 59",
+  "graded_at": "2026-12-06T15:15-05:00"
+ },
+ "ncaab|401920282": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "MSM 68 - CAN 65",
+  "graded_at": "2026-12-06T15:15-05:00"
  }
 }
