@@ -824,5 +824,11 @@
   "profit": 0.8929,
   "final": "XAV 81 - CIN 95",
   "graded_at": "2026-12-05T22:15-05:00"
+ },
+ "ncaab|401917559": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "FGCU 67 - PEPP 75",
+  "graded_at": "2026-12-05T22:25-05:00"
  }
 }
