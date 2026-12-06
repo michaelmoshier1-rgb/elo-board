@@ -836,5 +836,11 @@
   "profit": -1.0,
   "final": "WEB 78 - SUU 77",
   "graded_at": "2026-12-05T22:45-05:00"
+ },
+ "ncaab|401929193": {
+  "result": "win",
+  "profit": 0.8475,
+  "final": "USM 85 - ORST 99",
+  "graded_at": "2026-12-05T23:15-05:00"
  }
 }
