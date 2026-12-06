@@ -914,5 +914,17 @@
   "profit": -1.0,
   "final": "NAVY 74 - AF 88",
   "graded_at": "2026-12-06T16:15-05:00"
+ },
+ "ncaab|401902284": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BTLR 80 - UNC 84",
+  "graded_at": "2026-12-06T17:15-05:00"
+ },
+ "ncaab|401929382": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "LR 77 - ARST 88",
+  "graded_at": "2026-12-06T17:15-05:00"
  }
 }
