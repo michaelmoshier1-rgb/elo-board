@@ -848,5 +848,11 @@
   "profit": -1.0,
   "final": "UVM 47 - FLA 87",
   "graded_at": "2026-12-06T13:57-05:00"
+ },
+ "ncaab|401921822": {
+  "result": "win",
+  "profit": 0.885,
+  "final": "UTM 57 - SC 64",
+  "graded_at": "2026-12-06T14:15-05:00"
  }
 }
