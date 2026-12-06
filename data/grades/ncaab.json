@@ -788,5 +788,11 @@
   "profit": 0.9009,
   "final": "KC 76 - DUQ 71",
   "graded_at": "2026-12-05T21:15-05:00"
+ },
+ "ncaab|401925015": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "NWST 70 - LAM 69",
+  "graded_at": "2026-12-05T21:28-05:00"
  }
 }
