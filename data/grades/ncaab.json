@@ -716,5 +716,11 @@
   "profit": -1.0,
   "final": "HCU 72 - MCN 92",
   "graded_at": "2026-12-05T19:06-05:00"
+ },
+ "ncaab|401911042": {
+  "result": "win",
+  "profit": 0.9174,
+  "final": "M-OH 72 - BUF 75",
+  "graded_at": "2026-12-05T19:15-05:00"
  }
 }
