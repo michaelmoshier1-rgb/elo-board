@@ -926,5 +926,11 @@
   "profit": -1.0,
   "final": "LR 77 - ARST 88",
   "graded_at": "2026-12-06T17:15-05:00"
+ },
+ "ncaab|401925833": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "MVSU 60 - UNT 67",
+  "graded_at": "2026-12-06T18:10-05:00"
  }
 }
