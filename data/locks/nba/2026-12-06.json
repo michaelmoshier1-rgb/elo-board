@@ -1,0 +1,49 @@
+{
+ "sport": "nba",
+ "key": "2026-12-06",
+ "locked_at": "2026-12-06T09:00:28.138910-05:00",
+ "bets": [
+  {
+   "id": "nba|401937100",
+   "sport": "nba",
+   "lock_key": "2026-12-06",
+   "game": "401937100",
+   "date": "2026-12-06",
+   "start_et": "2026-12-06T19:00:00-05:00",
+   "matchup": "LAC @ MIN",
+   "side": "home",
+   "team": "MIN",
+   "team_name": "Minnesota Timberwolves",
+   "opp": "LAC",
+   "kind": "spread",
+   "line": -8.5,
+   "price": -107,
+   "p_model": 0.619,
+   "edge": 0.1021,
+   "model_line": -12.1,
+   "units": 1.0,
+   "locked_at": "2026-12-06T09:00:28.138910-05:00"
+  },
+  {
+   "id": "nba|401937101",
+   "sport": "nba",
+   "lock_key": "2026-12-06",
+   "game": "401937101",
+   "date": "2026-12-06",
+   "start_et": "2026-12-06T19:00:00-05:00",
+   "matchup": "LAL @ OKC",
+   "side": "home",
+   "team": "OKC",
+   "team_name": "Oklahoma City Thunder",
+   "opp": "LAL",
+   "kind": "spread",
+   "line": 2.5,
+   "price": -116,
+   "p_model": 0.6612,
+   "edge": 0.1242,
+   "model_line": -2.5,
+   "units": 1.0,
+   "locked_at": "2026-12-06T09:00:28.138910-05:00"
+  }
+ ]
+}
