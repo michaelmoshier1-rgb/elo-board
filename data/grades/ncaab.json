@@ -770,5 +770,23 @@
   "profit": -1.0,
   "final": "MONT 47 - USU 97",
   "graded_at": "2026-12-05T20:45-05:00"
+ },
+ "ncaab|401917381": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "LBSU 91 - CSUF 84",
+  "graded_at": "2026-12-05T21:15-05:00"
+ },
+ "ncaab|401920861": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BCU 74 - MRSH 86",
+  "graded_at": "2026-12-05T21:15-05:00"
+ },
+ "ncaab|401921011": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "KC 76 - DUQ 71",
+  "graded_at": "2026-12-05T21:15-05:00"
  }
 }
