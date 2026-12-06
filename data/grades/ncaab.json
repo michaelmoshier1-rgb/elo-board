@@ -854,5 +854,29 @@
   "profit": 0.885,
   "final": "UTM 57 - SC 64",
   "graded_at": "2026-12-06T14:15-05:00"
+ },
+ "ncaab|401912217": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "AMER 58 - UCF 86",
+  "graded_at": "2026-12-06T15:00-05:00"
+ },
+ "ncaab|401918078": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "LEM 40 - CLEM 64",
+  "graded_at": "2026-12-06T15:00-05:00"
+ },
+ "ncaab|401920749": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "PRIN 72 - NE 77",
+  "graded_at": "2026-12-06T15:00-05:00"
+ },
+ "ncaab|401924766": {
+  "result": "win",
+  "profit": 0.8772,
+  "final": "FAIR 60 - MRMK 67",
+  "graded_at": "2026-12-06T15:00-05:00"
  }
 }
