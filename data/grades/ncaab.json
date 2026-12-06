@@ -704,5 +704,17 @@
   "profit": 0.9091,
   "final": "IDHO 71 - PRST 78",
   "graded_at": "2026-12-05T19:00-05:00"
+ },
+ "ncaab|401929279": {
+  "result": "win",
+  "profit": 0.8403,
+  "final": "TEM 88 - PENN 94",
+  "graded_at": "2026-12-05T19:06-05:00"
+ },
+ "ncaab|401924956": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "HCU 72 - MCN 92",
+  "graded_at": "2026-12-05T19:06-05:00"
  }
 }
