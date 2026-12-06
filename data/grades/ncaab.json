@@ -800,5 +800,23 @@
   "profit": -1.0,
   "final": "VAL 77 - UNCW 87",
   "graded_at": "2026-12-05T21:45-05:00"
+ },
+ "ncaab|401912234": {
+  "result": "win",
+  "profit": 0.8696,
+  "final": "ARMY 93 - UALB 86",
+  "graded_at": "2026-12-05T22:00-05:00"
+ },
+ "ncaab|401909777": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "PUR 43 - ISU 69",
+  "graded_at": "2026-12-05T22:00-05:00"
+ },
+ "ncaab|401913424": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MTST 61 - NAU 80",
+  "graded_at": "2026-12-05T22:00-05:00"
  }
 }
