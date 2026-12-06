@@ -28,5 +28,11 @@
   "profit": -1.0,
   "final": "TEX 17 - UGA 34",
   "graded_at": "2026-12-05T20:00-05:00"
+ },
+ "ncaaf|401869534": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "UCLA 21 - IU 31",
+  "graded_at": "2026-12-05T23:45-05:00"
  }
 }
