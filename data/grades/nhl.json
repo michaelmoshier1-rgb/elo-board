@@ -111,5 +111,17 @@
   "profit": -1.0,
   "final": "EDM 4 - CHI 2",
   "graded_at": "2026-12-06T21:45-05:00"
+ },
+ "nhl|401892875": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "WPG 3 - ANA 4",
+  "graded_at": "2026-12-06T22:45-05:00"
+ },
+ "nhl|401892876": {
+  "result": "win",
+  "profit": 1.36,
+  "final": "BUF 3 - SEA 5",
+  "graded_at": "2026-12-06T22:45-05:00"
  }
 }
