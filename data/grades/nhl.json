@@ -123,5 +123,11 @@
   "profit": 1.36,
   "final": "BUF 3 - SEA 5",
   "graded_at": "2026-12-06T22:45-05:00"
+ },
+ "nhl|401892877": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "COL 2 - NYI 1",
+  "graded_at": "2026-12-07T16:00-05:00"
  }
 }
