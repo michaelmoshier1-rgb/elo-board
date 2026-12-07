@@ -1,0 +1,28 @@
+{
+ "sport": "nba",
+ "key": "2026-12-07",
+ "locked_at": "2026-12-07T09:00:32.108459-05:00",
+ "bets": [
+  {
+   "id": "nba|401937104",
+   "sport": "nba",
+   "lock_key": "2026-12-07",
+   "game": "401937104",
+   "date": "2026-12-07",
+   "start_et": "2026-12-07T19:30:00-05:00",
+   "matchup": "CHA @ TOR",
+   "side": "home",
+   "team": "TOR",
+   "team_name": "Toronto Raptors",
+   "opp": "CHA",
+   "kind": "spread",
+   "line": -6.5,
+   "price": -104,
+   "p_model": 0.5428,
+   "edge": 0.033,
+   "model_line": -7.8,
+   "units": 1.0,
+   "locked_at": "2026-12-07T09:00:32.108459-05:00"
+  }
+ ]
+}

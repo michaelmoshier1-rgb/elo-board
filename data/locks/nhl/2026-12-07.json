@@ -1,0 +1,49 @@
+{
+ "sport": "nhl",
+ "key": "2026-12-07",
+ "locked_at": "2026-12-07T09:00:32.108459-05:00",
+ "bets": [
+  {
+   "id": "nhl|401892877",
+   "sport": "nhl",
+   "lock_key": "2026-12-07",
+   "game": "401892877",
+   "date": "2026-12-07",
+   "start_et": "2026-12-07T13:00:00-05:00",
+   "matchup": "COL @ NYI",
+   "side": "home",
+   "team": "NYI",
+   "team_name": "New York Islanders",
+   "opp": "COL",
+   "kind": "ml",
+   "line": null,
+   "price": 130,
+   "p_model": 0.4679,
+   "edge": 0.0331,
+   "model_line": null,
+   "units": 1.0,
+   "locked_at": "2026-12-07T09:00:32.108459-05:00"
+  },
+  {
+   "id": "nhl|401892880",
+   "sport": "nhl",
+   "lock_key": "2026-12-07",
+   "game": "401892880",
+   "date": "2026-12-07",
+   "start_et": "2026-12-07T21:00:00-05:00",
+   "matchup": "WSH @ VAN",
+   "side": "home",
+   "team": "VAN",
+   "team_name": "Vancouver Canucks",
+   "opp": "WSH",
+   "kind": "ml",
+   "line": null,
+   "price": 230,
+   "p_model": 0.3336,
+   "edge": 0.0306,
+   "model_line": null,
+   "units": 1.0,
+   "locked_at": "2026-12-07T09:00:32.108459-05:00"
+  }
+ ]
+}
