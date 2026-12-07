@@ -92,5 +92,11 @@
   "profit": 0.9091,
   "final": "PHI 98 - ATL 107",
   "graded_at": "2026-12-04T21:45-05:00"
+ },
+ "nba|401937101": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "LAL 117 - OKC 113",
+  "graded_at": "2026-12-06T21:30-05:00"
  }
 }
