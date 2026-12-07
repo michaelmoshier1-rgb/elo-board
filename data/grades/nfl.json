@@ -10,5 +10,17 @@
   "profit": -1.0,
   "final": "MIA 10 - DEN 41",
   "graded_at": "2026-12-06T19:15-05:00"
+ },
+ "nfl|401873105": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "BUF 24 - NE 26",
+  "graded_at": "2026-12-06T19:36-05:00"
+ },
+ "nfl|401873106": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CAR 17 - MIN 30",
+  "graded_at": "2026-12-06T19:36-05:00"
  }
 }
