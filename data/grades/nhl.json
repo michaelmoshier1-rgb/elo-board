@@ -105,5 +105,11 @@
   "profit": -1.0,
   "final": "WSH 10 - CGY 3",
   "graded_at": "2026-12-05T18:15-05:00"
+ },
+ "nhl|401892874": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "EDM 4 - CHI 2",
+  "graded_at": "2026-12-06T21:45-05:00"
  }
 }

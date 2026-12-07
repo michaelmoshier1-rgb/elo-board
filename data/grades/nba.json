@@ -98,5 +98,11 @@
   "profit": -1.0,
   "final": "LAL 117 - OKC 113",
   "graded_at": "2026-12-06T21:30-05:00"
+ },
+ "nba|401937100": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "LAC 104 - MIN 105",
+  "graded_at": "2026-12-06T21:45-05:00"
  }
 }
