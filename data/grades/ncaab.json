@@ -932,5 +932,11 @@
   "profit": 0.9259,
   "final": "MVSU 60 - UNT 67",
   "graded_at": "2026-12-06T18:10-05:00"
+ },
+ "ncaab|401920800": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "EKU 60 - AUB 95",
+  "graded_at": "2026-12-06T19:15-05:00"
  }
 }

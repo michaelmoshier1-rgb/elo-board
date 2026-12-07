@@ -4,5 +4,11 @@
   "profit": -1.0,
   "final": "GB 33 - NO 20",
   "graded_at": "2026-12-06T16:15-05:00"
+ },
+ "nfl|401873103": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MIA 10 - DEN 41",
+  "graded_at": "2026-12-06T19:15-05:00"
  }
 }
