@@ -1,0 +1,28 @@
+{
+ "sport": "nba",
+ "key": "2026-12-08",
+ "locked_at": "2026-12-08T09:00:33.071489-05:00",
+ "bets": [
+  {
+   "id": "nba|401937079",
+   "sport": "nba",
+   "lock_key": "2026-12-08",
+   "game": "401937079",
+   "date": "2026-12-08",
+   "start_et": "2026-12-08T19:00:00-05:00",
+   "matchup": "BOS @ ATL",
+   "side": "home",
+   "team": "ATL",
+   "team_name": "Atlanta Hawks",
+   "opp": "BOS",
+   "kind": "spread",
+   "line": 5.5,
+   "price": -115,
+   "p_model": 0.6021,
+   "edge": 0.0672,
+   "model_line": 2.4,
+   "units": 1.0,
+   "locked_at": "2026-12-08T09:00:33.071489-05:00"
+  }
+ ]
+}
