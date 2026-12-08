@@ -129,5 +129,11 @@
   "profit": -1.0,
   "final": "COL 2 - NYI 1",
   "graded_at": "2026-12-07T16:00-05:00"
+ },
+ "nhl|401892880": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "WSH 4 - VAN 2",
+  "graded_at": "2026-12-07T23:45-05:00"
  }
 }
