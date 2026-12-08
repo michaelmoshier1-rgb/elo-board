@@ -998,5 +998,11 @@
   "profit": -1.0,
   "final": "W&M 72 - MISS 93",
   "graded_at": "2026-12-07T22:30-05:00"
+ },
+ "ncaab|401906810": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "ALST 45 - OU 86",
+  "graded_at": "2026-12-07T23:30-05:00"
  }
 }
