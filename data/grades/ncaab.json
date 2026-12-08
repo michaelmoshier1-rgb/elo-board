@@ -974,5 +974,23 @@
   "profit": -1.0,
   "final": "NJIT 33 - HALL 70",
   "graded_at": "2026-12-07T21:15-05:00"
+ },
+ "ncaab|401919832": {
+  "result": "win",
+  "profit": 0.8547,
+  "final": "MERC 89 - COPP 87",
+  "graded_at": "2026-12-07T21:45-05:00"
+ },
+ "ncaab|401924994": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "UIW 64 - MCN 70",
+  "graded_at": "2026-12-07T21:45-05:00"
+ },
+ "ncaab|401925052": {
+  "result": "win",
+  "profit": 0.8772,
+  "final": "AMCC 86 - NOLA 77",
+  "graded_at": "2026-12-07T21:45-05:00"
  }
 }
