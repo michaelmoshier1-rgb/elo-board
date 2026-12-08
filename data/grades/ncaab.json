@@ -992,5 +992,11 @@
   "profit": 0.8772,
   "final": "AMCC 86 - NOLA 77",
   "graded_at": "2026-12-07T21:45-05:00"
+ },
+ "ncaab|401918458": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "W&M 72 - MISS 93",
+  "graded_at": "2026-12-07T22:30-05:00"
  }
 }
