@@ -22,5 +22,11 @@
   "profit": -1.0,
   "final": "CAR 17 - MIN 30",
   "graded_at": "2026-12-06T19:36-05:00"
+ },
+ "nfl|401873108": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "DAL 10 - SEA 36",
+  "graded_at": "2026-12-07T23:15-05:00"
  }
 }
