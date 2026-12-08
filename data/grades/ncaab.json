@@ -938,5 +938,23 @@
   "profit": -1.0,
   "final": "EKU 60 - AUB 95",
   "graded_at": "2026-12-06T19:15-05:00"
+ },
+ "ncaab|401920204": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "NCCU 63 - VCU 93",
+  "graded_at": "2026-12-07T21:00-05:00"
+ },
+ "ncaab|401920821": {
+  "result": "win",
+  "profit": 0.8772,
+  "final": "HCU 77 - SELA 84",
+  "graded_at": "2026-12-07T21:00-05:00"
+ },
+ "ncaab|401921882": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "IU 91 - IOWA 71",
+  "graded_at": "2026-12-07T21:00-05:00"
  }
 }
