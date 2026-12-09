@@ -159,5 +159,11 @@
   "profit": -1.0,
   "final": "CHI 3 - PIT 5",
   "graded_at": "2026-12-08T22:15-05:00"
+ },
+ "nhl|401892888": {
+  "result": "win",
+  "profit": 1.24,
+  "final": "NSH 5 - CGY 6",
+  "graded_at": "2026-12-08T22:45-05:00"
  }
 }
