@@ -1088,5 +1088,11 @@
   "profit": -1.0,
   "final": "OMA 38 - TTU 79",
   "graded_at": "2026-12-08T21:45-05:00"
+ },
+ "ncaab|401927359": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "GB 70 - BRAD 60",
+  "graded_at": "2026-12-08T22:00-05:00"
  }
 }

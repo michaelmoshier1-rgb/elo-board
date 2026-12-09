@@ -135,5 +135,23 @@
   "profit": -1.0,
   "final": "WSH 4 - VAN 2",
   "graded_at": "2026-12-07T23:45-05:00"
+ },
+ "nhl|401892881": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "VGK 5 - MTL 3",
+  "graded_at": "2026-12-08T22:00-05:00"
+ },
+ "nhl|401892883": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BOS 3 - FLA 7",
+  "graded_at": "2026-12-08T22:00-05:00"
+ },
+ "nhl|401892885": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NYR 0 - CAR 6",
+  "graded_at": "2026-12-08T22:00-05:00"
  }
 }
