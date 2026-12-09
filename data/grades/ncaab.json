@@ -1112,5 +1112,17 @@
   "profit": -1.0,
   "final": "RGV 51 - TXST 57",
   "graded_at": "2026-12-08T22:15-05:00"
+ },
+ "ncaab|401922034": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SDAK 65 - MONT 58",
+  "graded_at": "2026-12-08T23:00-05:00"
+ },
+ "ncaab|401922265": {
+  "result": "win",
+  "profit": 1.01,
+  "final": "NDSU 68 - IDHO 93",
+  "graded_at": "2026-12-08T23:00-05:00"
  }
 }
