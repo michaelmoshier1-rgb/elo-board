@@ -1010,5 +1010,53 @@
   "profit": 0.9524,
   "final": "DEN 77 - KC 74",
   "graded_at": "2026-12-08T20:45-05:00"
+ },
+ "ncaab|401906764": {
+  "result": "win",
+  "profit": 0.885,
+  "final": "ALA 78 - HOU 84",
+  "graded_at": "2026-12-08T21:00-05:00"
+ },
+ "ncaab|401909539": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "FAIR 56 - PROV 93",
+  "graded_at": "2026-12-08T21:00-05:00"
+ },
+ "ncaab|401909721": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "COLG 57 - SYR 81",
+  "graded_at": "2026-12-08T21:00-05:00"
+ },
+ "ncaab|401919812": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "LIU 46 - ND 80",
+  "graded_at": "2026-12-08T21:00-05:00"
+ },
+ "ncaab|401921883": {
+  "result": "win",
+  "profit": 0.9346,
+  "final": "ILL 91 - MINN 77",
+  "graded_at": "2026-12-08T21:00-05:00"
+ },
+ "ncaab|401923318": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "UALB 70 - COR 89",
+  "graded_at": "2026-12-08T21:00-05:00"
+ },
+ "ncaab|401924707": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "HOF 69 - COLU 59",
+  "graded_at": "2026-12-08T21:00-05:00"
+ },
+ "ncaab|401927371": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "EVAN 76 - BALL 67",
+  "graded_at": "2026-12-08T21:00-05:00"
  }
 }
