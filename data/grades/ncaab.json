@@ -1058,5 +1058,29 @@
   "profit": -1.0,
   "final": "EVAN 76 - BALL 67",
   "graded_at": "2026-12-08T21:00-05:00"
+ },
+ "ncaab|401909733": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "HAMP 64 - WAKE 106",
+  "graded_at": "2026-12-08T21:15-05:00"
+ },
+ "ncaab|401919024": {
+  "result": "win",
+  "profit": 0.9346,
+  "final": "BEL 68 - UAB 62",
+  "graded_at": "2026-12-08T21:15-05:00"
+ },
+ "ncaab|401920079": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MORG 64 - GMU 93",
+  "graded_at": "2026-12-08T21:15-05:00"
+ },
+ "ncaab|401925815": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "LAS 73 - MONM 68",
+  "graded_at": "2026-12-08T21:15-05:00"
  }
 }
