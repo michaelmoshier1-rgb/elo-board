@@ -165,5 +165,11 @@
   "profit": 1.24,
   "final": "NSH 5 - CGY 6",
   "graded_at": "2026-12-08T22:45-05:00"
+ },
+ "nhl|401892890": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SEA 4 - SJ 5",
+  "graded_at": "2026-12-09T01:00-05:00"
  }
 }
