@@ -1130,5 +1130,11 @@
   "profit": 0.8772,
   "final": "NWST 54 - GCU 70",
   "graded_at": "2026-12-08T23:15-05:00"
+ },
+ "ncaab|401917563": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "USC 66 - USD 59",
+  "graded_at": "2026-12-08T23:38-05:00"
  }
 }
