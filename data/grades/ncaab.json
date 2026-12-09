@@ -1136,5 +1136,11 @@
   "profit": -1.0,
   "final": "USC 66 - USD 59",
   "graded_at": "2026-12-08T23:38-05:00"
+ },
+ "ncaab|401921736": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MER 63 - ASU 88",
+  "graded_at": "2026-12-09T00:00-05:00"
  }
 }
