@@ -1154,5 +1154,11 @@
   "profit": -1.0,
   "final": "SUU 63 - WASH 87",
   "graded_at": "2026-12-09T00:15-05:00"
+ },
+ "ncaab|401925951": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "WSU 75 - WEB 76",
+  "graded_at": "2026-12-09T16:15-05:00"
  }
 }
