@@ -1082,5 +1082,11 @@
   "profit": -1.0,
   "final": "LAS 73 - MONM 68",
   "graded_at": "2026-12-08T21:15-05:00"
+ },
+ "ncaab|401921135": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "OMA 38 - TTU 79",
+  "graded_at": "2026-12-08T21:45-05:00"
  }
 }
