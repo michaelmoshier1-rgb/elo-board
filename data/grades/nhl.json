@@ -153,5 +153,11 @@
   "profit": -1.0,
   "final": "NYR 0 - CAR 6",
   "graded_at": "2026-12-08T22:00-05:00"
+ },
+ "nhl|401892884": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CHI 3 - PIT 5",
+  "graded_at": "2026-12-08T22:15-05:00"
  }
 }

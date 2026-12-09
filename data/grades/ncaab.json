@@ -1094,5 +1094,23 @@
   "profit": -1.0,
   "final": "GB 70 - BRAD 60",
   "graded_at": "2026-12-08T22:00-05:00"
+ },
+ "ncaab|401906871": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "JKST 41 - TEX 83",
+  "graded_at": "2026-12-08T22:15-05:00"
+ },
+ "ncaab|401919052": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "ALST 51 - TCU 88",
+  "graded_at": "2026-12-08T22:15-05:00"
+ },
+ "ncaab|401925110": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "RGV 51 - TXST 57",
+  "graded_at": "2026-12-08T22:15-05:00"
  }
 }
