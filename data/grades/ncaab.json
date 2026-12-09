@@ -1160,5 +1160,11 @@
   "profit": 0.9009,
   "final": "WSU 75 - WEB 76",
   "graded_at": "2026-12-09T16:15-05:00"
+ },
+ "ncaab|401926230": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SHSU 77 - DEN 64",
+  "graded_at": "2026-12-09T18:00-05:00"
  }
 }
