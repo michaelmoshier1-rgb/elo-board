@@ -1004,5 +1004,11 @@
   "profit": 0.9259,
   "final": "ALST 45 - OU 86",
   "graded_at": "2026-12-07T23:30-05:00"
+ },
+ "ncaab|401921012": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "DEN 77 - KC 74",
+  "graded_at": "2026-12-08T20:45-05:00"
  }
 }
