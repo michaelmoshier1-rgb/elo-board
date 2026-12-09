@@ -1,0 +1,49 @@
+{
+ "sport": "nfl",
+ "key": "2026-2-w14",
+ "locked_at": "2026-12-09T09:00:29.819577-05:00",
+ "bets": [
+  {
+   "id": "nfl|401873112",
+   "sport": "nfl",
+   "lock_key": "2026-2-w14",
+   "game": "401873112",
+   "date": "2026-12-13",
+   "start_et": "2026-12-13T13:00:00-05:00",
+   "matchup": "DEN @ NYJ",
+   "side": "away",
+   "team": "DEN",
+   "team_name": "Denver Broncos",
+   "opp": "NYJ",
+   "kind": "spread",
+   "line": -3.0,
+   "price": -102,
+   "p_model": 0.6051,
+   "edge": 0.1002,
+   "model_line": -6.6,
+   "units": 1.0,
+   "locked_at": "2026-12-09T09:00:29.819577-05:00"
+  },
+  {
+   "id": "nfl|401873118",
+   "sport": "nfl",
+   "lock_key": "2026-2-w14",
+   "game": "401873118",
+   "date": "2026-12-13",
+   "start_et": "2026-12-13T16:05:00-05:00",
+   "matchup": "LAC @ LV",
+   "side": "away",
+   "team": "LAC",
+   "team_name": "Los Angeles Chargers",
+   "opp": "LV",
+   "kind": "spread",
+   "line": 3.0,
+   "price": -117,
+   "p_model": 0.5764,
+   "edge": 0.0372,
+   "model_line": 0.4,
+   "units": 1.0,
+   "locked_at": "2026-12-09T09:00:29.819577-05:00"
+  }
+ ]
+}
