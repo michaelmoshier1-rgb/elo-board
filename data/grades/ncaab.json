@@ -1124,5 +1124,11 @@
   "profit": 1.01,
   "final": "NDSU 68 - IDHO 93",
   "graded_at": "2026-12-08T23:00-05:00"
+ },
+ "ncaab|401911351": {
+  "result": "win",
+  "profit": 0.8772,
+  "final": "NWST 54 - GCU 70",
+  "graded_at": "2026-12-08T23:15-05:00"
  }
 }
