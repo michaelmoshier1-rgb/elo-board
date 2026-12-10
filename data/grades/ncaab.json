@@ -1238,5 +1238,11 @@
   "profit": 0.8696,
   "final": "RMU 43 - DUQ 66",
   "graded_at": "2026-12-09T22:45-05:00"
+ },
+ "ncaab|401909558": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NE 58 - BC 80",
+  "graded_at": "2026-12-09T23:00-05:00"
  }
 }
