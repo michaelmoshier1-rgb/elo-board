@@ -56,24 +56,24 @@
  },
  "nfl|401873112": {
   "line": -3.0,
-  "price": -102,
-  "other": -117,
+  "price": -104,
+  "other": -115,
   "final": false,
-  "q_close": 0.4836,
-  "clv": -0.0213,
+  "q_close": 0.488,
+  "clv": -0.017,
   "line_move": 0.0,
-  "clv_ev": -0.0423,
+  "clv_ev": -0.0336,
   "clv_v": 2
  },
  "nfl|401873118": {
-  "line": 3.0,
-  "price": -117,
-  "other": -102,
+  "line": 2.5,
+  "price": -102,
+  "other": -118,
   "final": false,
-  "q_close": 0.5164,
-  "clv": -0.0228,
-  "line_move": 0.0,
-  "clv_ev": -0.0423,
+  "q_close": 0.4974,
+  "clv": -0.0418,
+  "line_move": 0.5,
+  "clv_ev": -0.0775,
   "clv_v": 2
  }
 }
