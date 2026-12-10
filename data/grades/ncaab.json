@@ -1262,5 +1262,11 @@
   "profit": 0.9524,
   "final": "LMU 68 - NEV 78",
   "graded_at": "2026-12-10T00:30-05:00"
+ },
+ "ncaab|401917565": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "LAM 79 - PORT 88",
+  "graded_at": "2026-12-10T18:30-05:00"
  }
 }
