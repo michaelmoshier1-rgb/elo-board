@@ -1244,5 +1244,11 @@
   "profit": -1.0,
   "final": "NE 58 - BC 80",
   "graded_at": "2026-12-09T23:00-05:00"
+ },
+ "ncaab|401920300": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CSUN 75 - FRES 89",
+  "graded_at": "2026-12-09T23:15-05:00"
  }
 }
