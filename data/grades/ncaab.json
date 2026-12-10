@@ -1196,5 +1196,35 @@
   "profit": -1.0,
   "final": "NJIT 63 - NHVN 60",
   "graded_at": "2026-12-09T21:00-05:00"
+ },
+ "ncaab|401911044": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "WMU 74 - MASS 77",
+  "graded_at": "2026-12-09T21:45-05:00"
+ },
+ "ncaab|401920312": {
+  "result": "win",
+  "profit": 0.9174,
+  "final": "CIT 62 - GT 71",
+  "graded_at": "2026-12-09T21:45-05:00"
+ },
+ "ncaab|401909530": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UNH 45 - MARQ 96",
+  "graded_at": "2026-12-09T21:45-05:00"
+ },
+ "ncaab|401920745": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CAM 70 - DAV 80",
+  "graded_at": "2026-12-09T21:45-05:00"
+ },
+ "ncaab|401925090": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "UTA 79 - SFA 90",
+  "graded_at": "2026-12-09T21:45-05:00"
  }
 }
