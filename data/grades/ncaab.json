@@ -1172,5 +1172,29 @@
   "profit": -1.0,
   "final": "RID 87 - GTWN 119",
   "graded_at": "2026-12-09T20:30-05:00"
+ },
+ "ncaab|401921887": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "MICH 73 - RUTG 83",
+  "graded_at": "2026-12-09T21:00-05:00"
+ },
+ "ncaab|401911047": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "KENT 86 - CMU 71",
+  "graded_at": "2026-12-09T21:00-05:00"
+ },
+ "ncaab|401911214": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "AMER 67 - GW 88",
+  "graded_at": "2026-12-09T21:00-05:00"
+ },
+ "ncaab|401920872": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NJIT 63 - NHVN 60",
+  "graded_at": "2026-12-09T21:00-05:00"
  }
 }
