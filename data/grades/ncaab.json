@@ -1166,5 +1166,11 @@
   "profit": -1.0,
   "final": "SHSU 77 - DEN 64",
   "graded_at": "2026-12-09T18:00-05:00"
+ },
+ "ncaab|401909519": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "RID 87 - GTWN 119",
+  "graded_at": "2026-12-09T20:30-05:00"
  }
 }
