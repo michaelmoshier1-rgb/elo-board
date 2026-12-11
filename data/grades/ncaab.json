@@ -1310,5 +1310,11 @@
   "profit": -1.0,
   "final": "CSUF 81 - IDST 51",
   "graded_at": "2026-12-10T23:00-05:00"
+ },
+ "ncaab|401918060": {
+  "result": "win",
+  "profit": 0.9615,
+  "final": "SELA 62 - CAL 77",
+  "graded_at": "2026-12-11T00:00-05:00"
  }
 }
