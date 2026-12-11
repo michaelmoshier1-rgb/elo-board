@@ -183,5 +183,11 @@
   "profit": -1.0,
   "final": "CHI 2 - WPG 5",
   "graded_at": "2026-12-10T21:45-05:00"
+ },
+ "nhl|401892903": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NSH 5 - VAN 1",
+  "graded_at": "2026-12-10T23:45-05:00"
  }
 }
