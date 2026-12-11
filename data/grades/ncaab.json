@@ -1316,5 +1316,11 @@
   "profit": 0.9615,
   "final": "SELA 62 - CAL 77",
   "graded_at": "2026-12-11T00:00-05:00"
+ },
+ "ncaab|401926231": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "DEN 81 - UTSA 73",
+  "graded_at": "2026-12-11T13:51-05:00"
  }
 }
