@@ -1,0 +1,28 @@
+{
+ "sport": "nhl",
+ "key": "2026-12-11",
+ "locked_at": "2026-12-11T09:00:26.895150-05:00",
+ "bets": [
+  {
+   "id": "nhl|401892906",
+   "sport": "nhl",
+   "lock_key": "2026-12-11",
+   "game": "401892906",
+   "date": "2026-12-11",
+   "start_et": "2026-12-11T19:00:00-05:00",
+   "matchup": "CGY @ PHI",
+   "side": "away",
+   "team": "CGY",
+   "team_name": "Calgary Flames",
+   "opp": "PHI",
+   "kind": "ml",
+   "line": null,
+   "price": 160,
+   "p_model": 0.4416,
+   "edge": 0.057,
+   "model_line": null,
+   "units": 1.0,
+   "locked_at": "2026-12-11T09:00:26.895150-05:00"
+  }
+ ]
+}
