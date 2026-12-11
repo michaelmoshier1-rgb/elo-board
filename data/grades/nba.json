@@ -128,5 +128,11 @@
   "profit": 0.8696,
   "final": "NY 114 - CHA 103",
   "graded_at": "2026-12-10T21:45-05:00"
+ },
+ "nba|401938765": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "POR 95 - DAL 129",
+  "graded_at": "2026-12-10T22:45-05:00"
  }
 }
