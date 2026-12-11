@@ -1280,5 +1280,17 @@
   "profit": -1.0,
   "final": "LBSU 54 - ILST 78",
   "graded_at": "2026-12-10T21:00-05:00"
+ },
+ "ncaab|401909778": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "ISU 73 - IOWA 61",
+  "graded_at": "2026-12-10T21:15-05:00"
+ },
+ "ncaab|401920926": {
+  "result": "win",
+  "profit": 0.813,
+  "final": "MSM 60 - COPP 63",
+  "graded_at": "2026-12-10T21:15-05:00"
  }
 }
