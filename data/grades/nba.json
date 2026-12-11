@@ -116,5 +116,11 @@
   "profit": -1.0,
   "final": "BOS 111 - ATL 97",
   "graded_at": "2026-12-08T21:30-05:00"
+ },
+ "nba|401938680": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "DET 110 - PHI 93",
+  "graded_at": "2026-12-10T21:30-05:00"
  }
 }
