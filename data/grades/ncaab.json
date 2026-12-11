@@ -1268,5 +1268,17 @@
   "profit": 0.9009,
   "final": "LAM 79 - PORT 88",
   "graded_at": "2026-12-10T18:30-05:00"
+ },
+ "ncaab|401920385": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "UMES 51 - VT 83",
+  "graded_at": "2026-12-10T21:00-05:00"
+ },
+ "ncaab|401924269": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "LBSU 54 - ILST 78",
+  "graded_at": "2026-12-10T21:00-05:00"
  }
 }
