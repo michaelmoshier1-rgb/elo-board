@@ -1400,5 +1400,11 @@
   "profit": -1.0,
   "final": "BU 75 - ME 49",
   "graded_at": "2026-12-12T15:00-05:00"
+ },
+ "ncaab|401919813": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "PRIN 83 - LIU 84",
+  "graded_at": "2026-12-12T15:15-05:00"
  }
 }
