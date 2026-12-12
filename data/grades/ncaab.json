@@ -1526,5 +1526,11 @@
   "profit": -1.0,
   "final": "SFA 61 - LT 64",
   "graded_at": "2026-12-12T18:15-05:00"
+ },
+ "ncaab|401918952": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "LOU 66 - UK 68",
+  "graded_at": "2026-12-12T18:30-05:00"
  }
 }
