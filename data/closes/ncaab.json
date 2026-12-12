@@ -2531,13 +2531,13 @@
  },
  "ncaab|401920897": {
   "line": 4.5,
-  "price": -108,
-  "other": -112,
+  "price": -111,
+  "other": -108,
   "final": false,
-  "q_close": 0.4957,
-  "clv": -0.0236,
+  "q_close": 0.5033,
+  "clv": -0.016,
   "line_move": 0.0,
-  "clv_ev": -0.0454,
+  "clv_ev": -0.0307,
   "clv_v": 2
  },
  "ncaab|401919813": {
@@ -2553,13 +2553,13 @@
  },
  "ncaab|401920241": {
   "line": 1.5,
-  "price": -111,
-  "other": -108,
+  "price": -105,
+  "other": -115,
   "final": false,
-  "q_close": 0.5033,
-  "clv": -0.016,
+  "q_close": 0.4892,
+  "clv": -0.0301,
   "line_move": 0.0,
-  "clv_ev": -0.0307,
+  "clv_ev": -0.0579,
   "clv_v": 2
  },
  "ncaab|401921091": {
@@ -2751,13 +2751,13 @@
  },
  "ncaab|401926071": {
   "line": 13.5,
-  "price": -108,
-  "other": -112,
+  "price": -117,
+  "other": -104,
   "final": false,
-  "q_close": 0.4957,
-  "clv": -0.0236,
+  "q_close": 0.514,
+  "clv": -0.0052,
   "line_move": 0.0,
-  "clv_ev": -0.0454,
+  "clv_ev": -0.0101,
   "clv_v": 2
  },
  "ncaab|401918952": {
@@ -2860,25 +2860,25 @@
   "clv_v": 2
  },
  "ncaab|401920126": {
-  "line": 4.5,
-  "price": -107,
-  "other": -113,
+  "line": 5.5,
+  "price": -115,
+  "other": -105,
   "final": false,
-  "q_close": 0.5315,
-  "clv": 0.0032,
-  "line_move": 1.0,
-  "clv_ev": 0.006,
+  "q_close": 0.5108,
+  "clv": -0.0175,
+  "line_move": 0.0,
+  "clv_ev": -0.0331,
   "clv_v": 2
  },
  "ncaab|401909549": {
   "line": 23.5,
-  "price": -116,
-  "other": -104,
+  "price": -110,
+  "other": -110,
   "final": false,
-  "q_close": 0.513,
-  "clv": -0.024,
+  "q_close": 0.5,
+  "clv": -0.037,
   "line_move": 0.0,
-  "clv_ev": -0.0447,
+  "clv_ev": -0.069,
   "clv_v": 2
  },
  "ncaab|401906797": {
@@ -2971,13 +2971,13 @@
  },
  "ncaab|401909498": {
   "line": 1.5,
-  "price": -121,
-  "other": 100,
+  "price": -114,
+  "other": -106,
   "final": false,
-  "q_close": 0.5227,
-  "clv": -0.0248,
+  "q_close": 0.5087,
+  "clv": -0.0388,
   "line_move": 0.0,
-  "clv_ev": -0.0454,
+  "clv_ev": -0.071,
   "clv_v": 2
  },
  "ncaab|401911462": {
