@@ -1394,5 +1394,11 @@
   "profit": 0.7937,
   "final": "UMBC 51 - WAG 62",
   "graded_at": "2026-12-12T14:56-05:00"
+ },
+ "ncaab|401923309": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BU 75 - ME 49",
+  "graded_at": "2026-12-12T15:00-05:00"
  }
 }
