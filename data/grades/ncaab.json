@@ -1424,5 +1424,29 @@
   "profit": 0.8333,
   "final": "HOF 63 - QUIN 66",
   "graded_at": "2026-12-12T16:00-05:00"
+ },
+ "ncaab|401917986": {
+  "result": "win",
+  "profit": 0.9174,
+  "final": "ULM 58 - MISS 85",
+  "graded_at": "2026-12-12T16:15-05:00"
+ },
+ "ncaab|401920465": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BTLR 67 - PROV 97",
+  "graded_at": "2026-12-12T16:15-05:00"
+ },
+ "ncaab|401921888": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "PSU 63 - ILL 115",
+  "graded_at": "2026-12-12T16:15-05:00"
+ },
+ "ncaab|401925860": {
+  "result": "win",
+  "profit": 0.8772,
+  "final": "SBU 68 - TEM 72",
+  "graded_at": "2026-12-12T16:15-05:00"
  }
 }
