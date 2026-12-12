@@ -1460,5 +1460,11 @@
   "profit": -1.0,
   "final": "TNTC 101 - ARIZ 132",
   "graded_at": "2026-12-12T16:30-05:00"
+ },
+ "ncaab|401925101": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "AMCC 62 - BOIS 94",
+  "graded_at": "2026-12-12T16:45-05:00"
  }
 }
