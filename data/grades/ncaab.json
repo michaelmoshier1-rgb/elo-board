@@ -1496,5 +1496,11 @@
   "profit": 0.9434,
   "final": "ARST 84 - STMN 96",
   "graded_at": "2026-12-12T17:15-05:00"
+ },
+ "ncaab|401919740": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CHST 57 - VAL 87",
+  "graded_at": "2026-12-12T17:30-05:00"
  }
 }
