@@ -1382,5 +1382,17 @@
   "profit": 0.9091,
   "final": "GT 77 - FLA 92",
   "graded_at": "2026-12-12T14:30-05:00"
+ },
+ "ncaab|401920241": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "DART 87 - UNH 75",
+  "graded_at": "2026-12-12T14:56-05:00"
+ },
+ "ncaab|401921091": {
+  "result": "win",
+  "profit": 0.7937,
+  "final": "UMBC 51 - WAG 62",
+  "graded_at": "2026-12-12T14:56-05:00"
  }
 }
