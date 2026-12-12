@@ -1406,5 +1406,23 @@
   "profit": -1.0,
   "final": "PRIN 83 - LIU 84",
   "graded_at": "2026-12-12T15:15-05:00"
+ },
+ "ncaab|401919853": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "STO 72 - UML 66",
+  "graded_at": "2026-12-12T16:00-05:00"
+ },
+ "ncaab|401924813": {
+  "result": "win",
+  "profit": 0.8772,
+  "final": "MRMK 55 - MSU 83",
+  "graded_at": "2026-12-12T16:00-05:00"
+ },
+ "ncaab|401924861": {
+  "result": "win",
+  "profit": 0.8333,
+  "final": "HOF 63 - QUIN 66",
+  "graded_at": "2026-12-12T16:00-05:00"
  }
 }
