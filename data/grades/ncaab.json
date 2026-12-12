@@ -1514,5 +1514,17 @@
   "profit": 0.8696,
   "final": "INST 65 - ORE 79",
   "graded_at": "2026-12-12T18:00-05:00"
+ },
+ "ncaab|401920757": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "YSU 67 - SC 76",
+  "graded_at": "2026-12-12T18:15-05:00"
+ },
+ "ncaab|401925091": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SFA 61 - LT 64",
+  "graded_at": "2026-12-12T18:15-05:00"
  }
 }
