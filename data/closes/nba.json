@@ -288,12 +288,12 @@
  "nba|401910095": {
   "line": -1.5,
   "price": -117,
-  "other": -103,
+  "other": -104,
   "final": false,
-  "q_close": 0.5152,
-  "clv": -0.024,
+  "q_close": 0.514,
+  "clv": -0.0252,
   "line_move": 0.0,
-  "clv_ev": -0.0445,
+  "clv_ev": -0.0467,
   "clv_v": 2
  },
  "nba|401910096": {
