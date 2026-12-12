@@ -1376,5 +1376,11 @@
   "profit": 0.9259,
   "final": "WIS 52 - VILL 60",
   "graded_at": "2026-12-12T14:15-05:00"
+ },
+ "ncaab|401920313": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "GT 77 - FLA 92",
+  "graded_at": "2026-12-12T14:30-05:00"
  }
 }
