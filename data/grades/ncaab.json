@@ -1352,5 +1352,11 @@
   "profit": -1.0,
   "final": "PV 66 - USD 87",
   "graded_at": "2026-12-11T23:30-05:00"
+ },
+ "ncaab|401925016": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "LAM 90 - ORST 117",
+  "graded_at": "2026-12-11T23:45-05:00"
  }
 }
