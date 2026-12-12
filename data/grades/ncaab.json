@@ -1448,5 +1448,17 @@
   "profit": 0.8772,
   "final": "SBU 68 - TEM 72",
   "graded_at": "2026-12-12T16:15-05:00"
+ },
+ "ncaab|401920918": {
+  "result": "win",
+  "profit": 0.8696,
+  "final": "NIU 61 - LIN 67",
+  "graded_at": "2026-12-12T16:30-05:00"
+ },
+ "ncaab|401909746": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "TNTC 101 - ARIZ 132",
+  "graded_at": "2026-12-12T16:30-05:00"
  }
 }
