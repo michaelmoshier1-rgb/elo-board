@@ -1364,5 +1364,17 @@
   "profit": -1.0,
   "final": "MTST 60 - SDSU 81",
   "graded_at": "2026-12-12T00:00-05:00"
+ },
+ "ncaab|401909520": {
+  "result": "win",
+  "profit": 0.9346,
+  "final": "UNC 79 - GTWN 71",
+  "graded_at": "2026-12-12T14:15-05:00"
+ },
+ "ncaab|401920897": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "WIS 52 - VILL 60",
+  "graded_at": "2026-12-12T14:15-05:00"
  }
 }
