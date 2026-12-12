@@ -189,5 +189,11 @@
   "profit": -1.0,
   "final": "NSH 5 - VAN 1",
   "graded_at": "2026-12-10T23:45-05:00"
+ },
+ "nhl|401892906": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CGY 0 - PHI 4",
+  "graded_at": "2026-12-11T21:45-05:00"
  }
 }
