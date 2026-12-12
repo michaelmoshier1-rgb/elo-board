@@ -1328,5 +1328,11 @@
   "profit": -1.0,
   "final": "UNCG 49 - NCSU 80",
   "graded_at": "2026-12-11T21:00-05:00"
+ },
+ "ncaab|401911710": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "TNST 70 - WIU 56",
+  "graded_at": "2026-12-11T21:15-05:00"
  }
 }
