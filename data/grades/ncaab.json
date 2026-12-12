@@ -1466,5 +1466,11 @@
   "profit": -1.0,
   "final": "AMCC 62 - BOIS 94",
   "graded_at": "2026-12-12T16:45-05:00"
+ },
+ "ncaab|401925869": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "FAMU 64 - TLSA 85",
+  "graded_at": "2026-12-12T16:55-05:00"
  }
 }
