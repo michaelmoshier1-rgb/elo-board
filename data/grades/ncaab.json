@@ -1472,5 +1472,11 @@
   "profit": 0.9434,
   "final": "FAMU 64 - TLSA 85",
   "graded_at": "2026-12-12T16:55-05:00"
+ },
+ "ncaab|401926071": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UAPB 47 - EIU 68",
+  "graded_at": "2026-12-12T17:00-05:00"
  }
 }
