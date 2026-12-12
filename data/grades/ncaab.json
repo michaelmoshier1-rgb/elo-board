@@ -1532,5 +1532,23 @@
   "profit": 0.9091,
   "final": "LOU 66 - UK 68",
   "graded_at": "2026-12-12T18:30-05:00"
+ },
+ "ncaab|401920162": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CSUF 57 - BYU 98",
+  "graded_at": "2026-12-12T18:45-05:00"
+ },
+ "ncaab|401921068": {
+  "result": "win",
+  "profit": 0.9615,
+  "final": "SF 64 - FRES 52",
+  "graded_at": "2026-12-12T18:45-05:00"
+ },
+ "ncaab|401921889": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "NU 74 - MICH 90",
+  "graded_at": "2026-12-12T18:45-05:00"
  }
 }
