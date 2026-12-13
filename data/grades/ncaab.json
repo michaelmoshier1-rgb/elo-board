@@ -1652,5 +1652,11 @@
   "profit": -1.0,
   "final": "SCU 65 - MUR 83",
   "graded_at": "2026-12-13T02:30-05:00"
+ },
+ "ncaab|401922214": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "ALCN 76 - FGCU 87",
+  "graded_at": "2026-12-13T14:30-05:00"
  }
 }
