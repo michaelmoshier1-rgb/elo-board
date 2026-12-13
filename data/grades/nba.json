@@ -146,5 +146,11 @@
   "profit": 0.885,
   "final": "MIL 103 - MEM 136",
   "graded_at": "2026-12-12T19:30-05:00"
+ },
+ "nba|401910094": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NY 98 - MIA 104",
+  "graded_at": "2026-12-12T23:15-05:00"
  }
 }
