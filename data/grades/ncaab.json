@@ -1640,5 +1640,11 @@
   "profit": -1.0,
   "final": "GONZ 69 - CREI 73",
   "graded_at": "2026-12-13T00:30-05:00"
+ },
+ "ncaab|401929007": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SELA 55 - HAW 81",
+  "graded_at": "2026-12-13T02:15-05:00"
  }
 }
