@@ -164,5 +164,11 @@
   "profit": -1.0,
   "final": "DEN 137 - UTAH 123",
   "graded_at": "2026-12-13T00:00-05:00"
+ },
+ "nba|401910099": {
+  "result": "win",
+  "profit": 0.9615,
+  "final": "TOR 110 - OKC 116",
+  "graded_at": "2026-12-13T18:15-05:00"
  }
 }
