@@ -1616,5 +1616,11 @@
   "profit": 0.9346,
   "final": "SUU 71 - SJSU 82",
   "graded_at": "2026-12-12T23:00-05:00"
+ },
+ "ncaab|401925714": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "WIN 72 - USU 127",
+  "graded_at": "2026-12-13T00:00-05:00"
  }
 }
