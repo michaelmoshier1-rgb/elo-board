@@ -1622,5 +1622,17 @@
   "profit": -1.0,
   "final": "WIN 72 - USU 127",
   "graded_at": "2026-12-13T00:00-05:00"
+ },
+ "ncaab|401911462": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SHSU 64 - NEV 79",
+  "graded_at": "2026-12-13T00:15-05:00"
+ },
+ "ncaab|401920301": {
+  "result": "win",
+  "profit": 0.9346,
+  "final": "UND 72 - CSUN 82",
+  "graded_at": "2026-12-13T00:15-05:00"
  }
 }
