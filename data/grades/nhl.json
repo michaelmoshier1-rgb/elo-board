@@ -219,5 +219,11 @@
   "profit": -1.0,
   "final": "UTA 7 - CHI 1",
   "graded_at": "2026-12-12T21:45-05:00"
+ },
+ "nhl|401892916": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "FLA 5 - DET 4",
+  "graded_at": "2026-12-12T22:00-05:00"
  }
 }
