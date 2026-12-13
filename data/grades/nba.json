@@ -152,5 +152,11 @@
   "profit": -1.0,
   "final": "NY 98 - MIA 104",
   "graded_at": "2026-12-12T23:15-05:00"
+ },
+ "nba|401910095": {
+  "result": "win",
+  "profit": 0.8547,
+  "final": "MIN 131 - PHX 119",
+  "graded_at": "2026-12-12T23:36-05:00"
  }
 }
