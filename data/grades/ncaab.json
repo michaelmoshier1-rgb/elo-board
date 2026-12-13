@@ -1556,5 +1556,11 @@
   "profit": -1.0,
   "final": "MERC 51 - SYR 91",
   "graded_at": "2026-12-12T19:00-05:00"
+ },
+ "ncaab|401920126": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "MONT 61 - CP 60",
+  "graded_at": "2026-12-12T19:45-05:00"
  }
 }
