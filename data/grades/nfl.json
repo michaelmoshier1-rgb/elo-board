@@ -28,5 +28,11 @@
   "profit": -1.0,
   "final": "DAL 10 - SEA 36",
   "graded_at": "2026-12-07T23:15-05:00"
+ },
+ "nfl|401873112": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "DEN 24 - NYJ 22",
+  "graded_at": "2026-12-13T16:30-05:00"
  }
 }
