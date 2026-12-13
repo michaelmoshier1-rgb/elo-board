@@ -1634,5 +1634,11 @@
   "profit": 0.9346,
   "final": "UND 72 - CSUN 82",
   "graded_at": "2026-12-13T00:15-05:00"
+ },
+ "ncaab|401909498": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "GONZ 69 - CREI 73",
+  "graded_at": "2026-12-13T00:30-05:00"
  }
 }
