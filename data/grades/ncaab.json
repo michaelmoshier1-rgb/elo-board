@@ -1580,5 +1580,17 @@
   "profit": -1.0,
   "final": "COLG 48 - IONA 69",
   "graded_at": "2026-12-12T21:00-05:00"
+ },
+ "ncaab|401909510": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "DEP 84 - SLU 86",
+  "graded_at": "2026-12-12T21:15-05:00"
+ },
+ "ncaab|401923319": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SIE 104 - UALB 72",
+  "graded_at": "2026-12-12T21:15-05:00"
  }
 }
