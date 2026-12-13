@@ -1592,5 +1592,17 @@
   "profit": -1.0,
   "final": "SIE 104 - UALB 72",
   "graded_at": "2026-12-12T21:15-05:00"
+ },
+ "ncaab|401917568": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "SMC 91 - UNM 92",
+  "graded_at": "2026-12-12T21:30-05:00"
+ },
+ "ncaab|401920283": {
+  "result": "win",
+  "profit": 0.9346,
+  "final": "CAN 67 - DUQ 85",
+  "graded_at": "2026-12-12T21:30-05:00"
  }
 }
