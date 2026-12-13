@@ -1610,5 +1610,11 @@
   "profit": -1.0,
   "final": "YALE 51 - UCSB 60",
   "graded_at": "2026-12-12T21:55-05:00"
+ },
+ "ncaab|401911476": {
+  "result": "win",
+  "profit": 0.9346,
+  "final": "SUU 71 - SJSU 82",
+  "graded_at": "2026-12-12T23:00-05:00"
  }
 }
