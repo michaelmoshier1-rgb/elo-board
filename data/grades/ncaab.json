@@ -1568,5 +1568,17 @@
   "profit": 0.8621,
   "final": "FIU 73 - XAV 92",
   "graded_at": "2026-12-12T20:09-05:00"
+ },
+ "ncaab|401906797": {
+  "result": "win",
+  "profit": 0.9174,
+  "final": "MSST 59 - MARQ 73",
+  "graded_at": "2026-12-12T21:00-05:00"
+ },
+ "ncaab|401920778": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "COLG 48 - IONA 69",
+  "graded_at": "2026-12-12T21:00-05:00"
  }
 }
