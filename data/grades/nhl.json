@@ -207,5 +207,17 @@
   "profit": -1.0,
   "final": "PIT 2 - TB 1",
   "graded_at": "2026-12-12T18:30-05:00"
+ },
+ "nhl|401892913": {
+  "result": "win",
+  "profit": 0.7692,
+  "final": "ANA 2 - BUF 3",
+  "graded_at": "2026-12-12T21:45-05:00"
+ },
+ "nhl|401892917": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UTA 7 - CHI 1",
+  "graded_at": "2026-12-12T21:45-05:00"
  }
 }
