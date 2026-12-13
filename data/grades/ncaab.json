@@ -1664,5 +1664,11 @@
   "profit": 0.9524,
   "final": "ECU 62 - APP 89",
   "graded_at": "2026-12-13T15:00-05:00"
+ },
+ "ncaab|401920386": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "RAD 48 - VT 86",
+  "graded_at": "2026-12-13T15:15-05:00"
  }
 }
