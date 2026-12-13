@@ -1676,5 +1676,11 @@
   "profit": -1.0,
   "final": "AMER 75 - UMES 42",
   "graded_at": "2026-12-13T16:00-05:00"
+ },
+ "ncaab|401921136": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "USC 69 - TTU 63",
+  "graded_at": "2026-12-13T16:15-05:00"
  }
 }
