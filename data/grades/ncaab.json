@@ -1562,5 +1562,11 @@
   "profit": 0.8929,
   "final": "MONT 61 - CP 60",
   "graded_at": "2026-12-12T19:45-05:00"
+ },
+ "ncaab|401909549": {
+  "result": "win",
+  "profit": 0.8621,
+  "final": "FIU 73 - XAV 92",
+  "graded_at": "2026-12-12T20:09-05:00"
  }
 }
