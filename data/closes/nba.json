@@ -308,14 +308,14 @@
   "clv_v": 2
  },
  "nba|401910099": {
-  "line": -5.5,
-  "price": -102,
-  "other": -118,
+  "line": -4.5,
+  "price": -118,
+  "other": -102,
   "final": false,
-  "q_close": 0.4826,
-  "clv": -0.0272,
-  "line_move": 0.0,
-  "clv_ev": -0.0533,
+  "q_close": 0.4841,
+  "clv": -0.0257,
+  "line_move": -1.0,
+  "clv_ev": -0.0504,
   "clv_v": 2
  },
  "nba|401910100": {
