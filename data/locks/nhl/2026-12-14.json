@@ -1,0 +1,49 @@
+{
+ "sport": "nhl",
+ "key": "2026-12-14",
+ "locked_at": "2026-12-14T09:00:29.643406-05:00",
+ "bets": [
+  {
+   "id": "nhl|401892926",
+   "sport": "nhl",
+   "lock_key": "2026-12-14",
+   "game": "401892926",
+   "date": "2026-12-14",
+   "start_et": "2026-12-14T14:00:00-05:00",
+   "matchup": "BUF @ OTT",
+   "side": "away",
+   "team": "BUF",
+   "team_name": "Buffalo Sabres",
+   "opp": "OTT",
+   "kind": "ml",
+   "line": null,
+   "price": 150,
+   "p_model": 0.4465,
+   "edge": 0.0465,
+   "model_line": null,
+   "units": 1.0,
+   "locked_at": "2026-12-14T09:00:29.643406-05:00"
+  },
+  {
+   "id": "nhl|401892930",
+   "sport": "nhl",
+   "lock_key": "2026-12-14",
+   "game": "401892930",
+   "date": "2026-12-14",
+   "start_et": "2026-12-14T22:00:00-05:00",
+   "matchup": "VAN @ SJ",
+   "side": "away",
+   "team": "VAN",
+   "team_name": "Vancouver Canucks",
+   "opp": "SJ",
+   "kind": "ml",
+   "line": null,
+   "price": 180,
+   "p_model": 0.4161,
+   "edge": 0.059,
+   "model_line": null,
+   "units": 1.0,
+   "locked_at": "2026-12-14T09:00:29.643406-05:00"
+  }
+ ]
+}
