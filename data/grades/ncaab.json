@@ -1688,5 +1688,17 @@
   "profit": -1.0,
   "final": "NOLA 80 - GRAM 81",
   "graded_at": "2026-12-13T17:00-05:00"
+ },
+ "ncaab|401921270": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CCSU 53 - L-MD 69",
+  "graded_at": "2026-12-13T19:00-05:00"
+ },
+ "ncaab|401929360": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UTA 71 - ARK 101",
+  "graded_at": "2026-12-13T19:00-05:00"
  }
 }
