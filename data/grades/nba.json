@@ -176,5 +176,11 @@
   "profit": -1.0,
   "final": "DET 108 - IND 122",
   "graded_at": "2026-12-13T19:41-05:00"
+ },
+ "nba|401910103": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NO 122 - SAC 110",
+  "graded_at": "2026-12-13T23:45-05:00"
  }
 }
