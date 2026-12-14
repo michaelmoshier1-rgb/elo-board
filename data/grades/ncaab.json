@@ -1712,5 +1712,11 @@
   "profit": 0.9009,
   "final": "MCN 75 - LMU 56",
   "graded_at": "2026-12-13T21:00-05:00"
+ },
+ "ncaab|401922235": {
+  "result": "win",
+  "profit": 0.8621,
+  "final": "QUC 89 - SHU 85",
+  "graded_at": "2026-12-14T13:15-05:00"
  }
 }
