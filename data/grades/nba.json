@@ -170,5 +170,11 @@
   "profit": 0.9615,
   "final": "TOR 110 - OKC 116",
   "graded_at": "2026-12-13T18:15-05:00"
+ },
+ "nba|401910100": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "DET 108 - IND 122",
+  "graded_at": "2026-12-13T19:41-05:00"
  }
 }
