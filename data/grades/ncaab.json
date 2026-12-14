@@ -1700,5 +1700,11 @@
   "profit": -1.0,
   "final": "UTA 71 - ARK 101",
   "graded_at": "2026-12-13T19:00-05:00"
+ },
+ "ncaab|401920729": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "WIU 49 - IOWA 76",
+  "graded_at": "2026-12-13T20:00-05:00"
  }
 }
