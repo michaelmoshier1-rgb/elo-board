@@ -3278,14 +3278,14 @@
   "clv_v": 2
  },
  "ncaab|401920418": {
-  "line": 31.5,
-  "price": -115,
-  "other": -106,
+  "line": 30.5,
+  "price": -107,
+  "other": -113,
   "final": false,
-  "q_close": 0.5097,
-  "clv": -0.0141,
-  "line_move": 0.0,
-  "clv_ev": -0.027,
+  "q_close": 0.5315,
+  "clv": 0.0077,
+  "line_move": 1.0,
+  "clv_ev": 0.0146,
   "clv_v": 2
  },
  "ncaab|401920754": {
