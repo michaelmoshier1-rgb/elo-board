@@ -1718,5 +1718,17 @@
   "profit": 0.8621,
   "final": "QUC 89 - SHU 85",
   "graded_at": "2026-12-14T13:15-05:00"
+ },
+ "ncaab|401921750": {
+  "result": "win",
+  "profit": 0.9615,
+  "final": "STET 64 - CIN 89",
+  "graded_at": "2026-12-14T21:15-05:00"
+ },
+ "ncaab|401926860": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "TOW 78 - HOW 49",
+  "graded_at": "2026-12-14T21:15-05:00"
  }
 }
