@@ -1730,5 +1730,11 @@
   "profit": -1.0,
   "final": "TOW 78 - HOW 49",
   "graded_at": "2026-12-14T21:15-05:00"
+ },
+ "ncaab|401924924": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "WIN 79 - WYO 88",
+  "graded_at": "2026-12-14T22:45-05:00"
  }
 }

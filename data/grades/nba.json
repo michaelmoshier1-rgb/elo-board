@@ -206,5 +206,17 @@
   "profit": 0.9259,
   "final": "MIL 104 - DAL 119",
   "graded_at": "2026-12-14T22:30-05:00"
+ },
+ "nba|401910108": {
+  "result": "win",
+  "profit": 0.8547,
+  "final": "MIA 125 - CHI 120",
+  "graded_at": "2026-12-14T22:45-05:00"
+ },
+ "nba|401910110": {
+  "result": "win",
+  "profit": 0.8696,
+  "final": "GS 129 - MEM 135",
+  "graded_at": "2026-12-14T22:45-05:00"
  }
 }
