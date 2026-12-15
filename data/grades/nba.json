@@ -182,5 +182,17 @@
   "profit": -1.0,
   "final": "NO 122 - SAC 110",
   "graded_at": "2026-12-13T23:45-05:00"
+ },
+ "nba|401910104": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "TOR 99 - CHA 110",
+  "graded_at": "2026-12-14T21:45-05:00"
+ },
+ "nba|401910105": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BKN 108 - DET 106",
+  "graded_at": "2026-12-14T21:45-05:00"
  }
 }
