@@ -194,5 +194,11 @@
   "profit": -1.0,
   "final": "BKN 108 - DET 106",
   "graded_at": "2026-12-14T21:45-05:00"
+ },
+ "nba|401910107": {
+  "result": "win",
+  "profit": 0.9615,
+  "final": "WSH 103 - BOS 134",
+  "graded_at": "2026-12-14T22:00-05:00"
  }
 }
