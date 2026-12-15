@@ -231,5 +231,11 @@
   "profit": 1.5,
   "final": "BUF 4 - OTT 3",
   "graded_at": "2026-12-14T17:00-05:00"
+ },
+ "nhl|401892930": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "VAN 2 - SJ 5",
+  "graded_at": "2026-12-15T00:45-05:00"
  }
 }
