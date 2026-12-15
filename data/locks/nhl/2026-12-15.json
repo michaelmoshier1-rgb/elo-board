@@ -1,0 +1,49 @@
+{
+ "sport": "nhl",
+ "key": "2026-12-15",
+ "locked_at": "2026-12-15T09:00:31.241211-05:00",
+ "bets": [
+  {
+   "id": "nhl|401892934",
+   "sport": "nhl",
+   "lock_key": "2026-12-15",
+   "game": "401892934",
+   "date": "2026-12-15",
+   "start_et": "2026-12-15T19:00:00-05:00",
+   "matchup": "NYR @ NJ",
+   "side": "away",
+   "team": "NYR",
+   "team_name": "New York Rangers",
+   "opp": "NJ",
+   "kind": "ml",
+   "line": null,
+   "price": 195,
+   "p_model": 0.3803,
+   "edge": 0.0413,
+   "model_line": null,
+   "units": 1.0,
+   "locked_at": "2026-12-15T09:00:31.241211-05:00"
+  },
+  {
+   "id": "nhl|401892936",
+   "sport": "nhl",
+   "lock_key": "2026-12-15",
+   "game": "401892936",
+   "date": "2026-12-15",
+   "start_et": "2026-12-15T19:00:00-05:00",
+   "matchup": "CAR @ CBJ",
+   "side": "home",
+   "team": "CBJ",
+   "team_name": "Columbus Blue Jackets",
+   "opp": "CAR",
+   "kind": "ml",
+   "line": null,
+   "price": 215,
+   "p_model": 0.3603,
+   "edge": 0.0428,
+   "model_line": null,
+   "units": 1.0,
+   "locked_at": "2026-12-15T09:00:31.241211-05:00"
+  }
+ ]
+}

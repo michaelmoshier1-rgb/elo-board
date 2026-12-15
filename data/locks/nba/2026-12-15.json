@@ -1,0 +1,49 @@
+{
+ "sport": "nba",
+ "key": "2026-12-15",
+ "locked_at": "2026-12-15T09:00:31.241211-05:00",
+ "bets": [
+  {
+   "id": "nba|401910115",
+   "sport": "nba",
+   "lock_key": "2026-12-15",
+   "game": "401910115",
+   "date": "2026-12-15",
+   "start_et": "2026-12-15T20:00:00-05:00",
+   "matchup": "SA @ CLE",
+   "side": "away",
+   "team": "SA",
+   "team_name": "San Antonio Spurs",
+   "opp": "CLE",
+   "kind": "spread",
+   "line": -4.5,
+   "price": -115,
+   "p_model": 0.5748,
+   "edge": 0.0399,
+   "model_line": -6.8,
+   "units": 1.0,
+   "locked_at": "2026-12-15T09:00:31.241211-05:00"
+  },
+  {
+   "id": "nba|401910116",
+   "sport": "nba",
+   "lock_key": "2026-12-15",
+   "game": "401910116",
+   "date": "2026-12-15",
+   "start_et": "2026-12-15T23:00:00-05:00",
+   "matchup": "DEN @ POR",
+   "side": "home",
+   "team": "POR",
+   "team_name": "Portland Trail Blazers",
+   "opp": "DEN",
+   "kind": "spread",
+   "line": 1.5,
+   "price": -107,
+   "p_model": 0.6679,
+   "edge": 0.151,
+   "model_line": -3.7,
+   "units": 1.0,
+   "locked_at": "2026-12-15T09:00:31.241211-05:00"
+  }
+ ]
+}
