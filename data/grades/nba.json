@@ -218,5 +218,17 @@
   "profit": 0.8696,
   "final": "GS 129 - MEM 135",
   "graded_at": "2026-12-14T22:45-05:00"
+ },
+ "nba|401910112": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "ATL 106 - PHX 124",
+  "graded_at": "2026-12-14T23:30-05:00"
+ },
+ "nba|401910113": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MIN 119 - UTAH 115",
+  "graded_at": "2026-12-14T23:30-05:00"
  }
 }
