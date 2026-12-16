@@ -1832,5 +1832,23 @@
   "profit": -1.0,
   "final": "UIW 35 - TTU 79",
   "graded_at": "2026-12-15T21:30-05:00"
+ },
+ "ncaab|401909499": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MSM 53 - CREI 85",
+  "graded_at": "2026-12-15T22:00-05:00"
+ },
+ "ncaab|401920802": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "AUB 87 - MTSU 64",
+  "graded_at": "2026-12-15T22:00-05:00"
+ },
+ "ncaab|401926872": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MILW 69 - LR 84",
+  "graded_at": "2026-12-15T22:00-05:00"
  }
 }
