@@ -242,5 +242,11 @@
   "profit": -1.0,
   "final": "SA 117 - CLE 113",
   "graded_at": "2026-12-15T23:00-05:00"
+ },
+ "nba|401910116": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "DEN 120 - POR 111",
+  "graded_at": "2026-12-16T01:58-05:00"
  }
 }
