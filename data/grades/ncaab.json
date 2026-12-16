@@ -1790,5 +1790,35 @@
   "profit": -1.0,
   "final": "INST 64 - UIC 79",
   "graded_at": "2026-12-15T21:00-05:00"
+ },
+ "ncaab|401909570": {
+  "result": "win",
+  "profit": 0.8772,
+  "final": "CAM 69 - DUKE 80",
+  "graded_at": "2026-12-15T21:15-05:00"
+ },
+ "ncaab|401909713": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "DREX 67 - PITT 93",
+  "graded_at": "2026-12-15T21:15-05:00"
+ },
+ "ncaab|401911192": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "RGV 55 - DAY 67",
+  "graded_at": "2026-12-15T21:15-05:00"
+ },
+ "ncaab|401920892": {
+  "result": "win",
+  "profit": 0.8621,
+  "final": "UNCG 61 - HALL 76",
+  "graded_at": "2026-12-15T21:15-05:00"
+ },
+ "ncaab|401920909": {
+  "result": "win",
+  "profit": 0.8696,
+  "final": "DEL 71 - DUQ 68",
+  "graded_at": "2026-12-15T21:15-05:00"
  }
 }
