@@ -1850,5 +1850,11 @@
   "profit": -1.0,
   "final": "MILW 69 - LR 84",
   "graded_at": "2026-12-15T22:00-05:00"
+ },
+ "ncaab|401916300": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MORG 51 - MD 95",
+  "graded_at": "2026-12-15T22:15-05:00"
  }
 }
