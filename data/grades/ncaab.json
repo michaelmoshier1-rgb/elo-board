@@ -1760,5 +1760,35 @@
   "profit": -1.0,
   "final": "STBK 76 - OSU 99",
   "graded_at": "2026-12-15T20:15-05:00"
+ },
+ "ncaab|401920206": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CCSU 38 - VCU 67",
+  "graded_at": "2026-12-15T21:00-05:00"
+ },
+ "ncaab|401920418": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "NCCU 58 - HPU 86",
+  "graded_at": "2026-12-15T21:00-05:00"
+ },
+ "ncaab|401920754": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "YSU 64 - MISS 94",
+  "graded_at": "2026-12-15T21:00-05:00"
+ },
+ "ncaab|401921195": {
+  "result": "win",
+  "profit": 0.8475,
+  "final": "IONA 71 - CLT 84",
+  "graded_at": "2026-12-15T21:00-05:00"
+ },
+ "ncaab|401922512": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "INST 64 - UIC 79",
+  "graded_at": "2026-12-15T21:00-05:00"
  }
 }

@@ -40,5 +40,11 @@
   "profit": 0.9091,
   "final": "UNT 38 - UTSA 39",
   "graded_at": "2026-12-06T00:15-05:00"
+ },
+ "ncaaf|401874403": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "KENN 23 - TLSA 29",
+  "graded_at": "2026-12-15T21:00-05:00"
  }
 }
