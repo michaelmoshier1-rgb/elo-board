@@ -237,5 +237,17 @@
   "profit": -1.0,
   "final": "VAN 2 - SJ 5",
   "graded_at": "2026-12-15T00:45-05:00"
+ },
+ "nhl|401892934": {
+  "result": "win",
+  "profit": 1.95,
+  "final": "NYR 3 - NJ 2",
+  "graded_at": "2026-12-15T21:45-05:00"
+ },
+ "nhl|401892936": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CAR 8 - CBJ 2",
+  "graded_at": "2026-12-15T21:45-05:00"
  }
 }
