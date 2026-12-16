@@ -1,0 +1,28 @@
+{
+ "sport": "nfl",
+ "key": "2026-2-w15",
+ "locked_at": "2026-12-16T09:00:41.480814-05:00",
+ "bets": [
+  {
+   "id": "nfl|401873137",
+   "sport": "nfl",
+   "lock_key": "2026-2-w15",
+   "game": "401873137",
+   "date": "2026-12-20",
+   "start_et": "2026-12-20T16:25:00-05:00",
+   "matchup": "DEN @ LV",
+   "side": "away",
+   "team": "DEN",
+   "team_name": "Denver Broncos",
+   "opp": "LV",
+   "kind": "spread",
+   "line": -6.5,
+   "price": -110,
+   "p_model": 0.5735,
+   "edge": 0.0496,
+   "model_line": -9.0,
+   "units": 1.0,
+   "locked_at": "2026-12-16T09:00:41.480814-05:00"
+  }
+ ]
+}

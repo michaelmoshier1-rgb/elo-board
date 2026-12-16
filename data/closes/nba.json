@@ -460,5 +460,71 @@
   "line_move": -1.0,
   "clv_ev": -0.0802,
   "clv_v": 2
+ },
+ "nba|401910117": {
+  "line": -12.5,
+  "price": -104,
+  "other": -116,
+  "final": false,
+  "q_close": 0.487,
+  "clv": -0.0228,
+  "line_move": 0.0,
+  "clv_ev": -0.0447,
+  "clv_v": 2
+ },
+ "nba|401910119": {
+  "line": -5.5,
+  "price": -103,
+  "other": -118,
+  "final": false,
+  "q_close": 0.4838,
+  "clv": -0.0236,
+  "line_move": 0.0,
+  "clv_ev": -0.0464,
+  "clv_v": 2
+ },
+ "nba|401910121": {
+  "line": 4.5,
+  "price": -117,
+  "other": -103,
+  "final": false,
+  "q_close": 0.5152,
+  "clv": -0.024,
+  "line_move": 0.0,
+  "clv_ev": -0.0445,
+  "clv_v": 2
+ },
+ "nba|401910123": {
+  "line": -1.5,
+  "price": -109,
+  "other": -111,
+  "final": false,
+  "q_close": 0.4978,
+  "clv": -0.0237,
+  "line_move": 0.0,
+  "clv_ev": -0.0454,
+  "clv_v": 2
+ },
+ "nba|401910125": {
+  "line": 1.5,
+  "price": -104,
+  "other": -116,
+  "final": false,
+  "q_close": 0.487,
+  "clv": -0.0228,
+  "line_move": 0.0,
+  "clv_ev": -0.0447,
+  "clv_v": 2
+ },
+ "nba|401910126": {
+  "line": -6.5,
+  "price": -103,
+  "other": -118,
+  "final": false,
+  "q_close": 0.4838,
+  "clv": -0.0236,
+  "line_move": 0.0,
+  "clv_ev": -0.0464,
+  "clv_v": 2
  }
 }
