@@ -1820,5 +1820,17 @@
   "profit": 0.8696,
   "final": "DEL 71 - DUQ 68",
   "graded_at": "2026-12-15T21:15-05:00"
+ },
+ "ncaab|401906798": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MVSU 47 - MSST 85",
+  "graded_at": "2026-12-15T21:30-05:00"
+ },
+ "ncaab|401921137": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UIW 35 - TTU 79",
+  "graded_at": "2026-12-15T21:30-05:00"
  }
 }
