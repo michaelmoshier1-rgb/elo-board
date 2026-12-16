@@ -1754,5 +1754,11 @@
   "profit": 0.8696,
   "final": "SIE 78 - MONM 77",
   "graded_at": "2026-12-15T19:15-05:00"
+ },
+ "ncaab|401916322": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "STBK 76 - OSU 99",
+  "graded_at": "2026-12-15T20:15-05:00"
  }
 }
