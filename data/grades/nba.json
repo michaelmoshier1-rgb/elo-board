@@ -236,5 +236,11 @@
   "profit": 0.9709,
   "final": "NO 103 - LAL 111",
   "graded_at": "2026-12-15T00:30-05:00"
+ },
+ "nba|401910115": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SA 117 - CLE 113",
+  "graded_at": "2026-12-15T23:00-05:00"
  }
 }

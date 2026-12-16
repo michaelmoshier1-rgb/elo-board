@@ -1862,5 +1862,17 @@
   "profit": 0.8929,
   "final": "JKST 66 - TLSA 86",
   "graded_at": "2026-12-15T22:30-05:00"
+ },
+ "ncaab|401909734": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "GWEB 61 - WAKE 96",
+  "graded_at": "2026-12-15T23:00-05:00"
+ },
+ "ncaab|401921744": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "WEB 57 - BYU 106",
+  "graded_at": "2026-12-15T23:00-05:00"
  }
 }
