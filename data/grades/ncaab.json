@@ -1742,5 +1742,11 @@
   "profit": 0.9259,
   "final": "UNCO 80 - STAN 92",
   "graded_at": "2026-12-15T00:00-05:00"
+ },
+ "ncaab|401920968": {
+  "result": "win",
+  "profit": 0.8475,
+  "final": "UNA 69 - MORE 80",
+  "graded_at": "2026-12-15T19:00-05:00"
  }
 }
