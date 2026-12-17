@@ -1970,5 +1970,17 @@
   "profit": 0.9434,
   "final": "STET 79 - WRST 94",
   "graded_at": "2026-12-16T21:12-05:00"
+ },
+ "ncaab|401920981": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "SCST 63 - UTC 74",
+  "graded_at": "2026-12-16T21:52-05:00"
+ },
+ "ncaab|401911948": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "USA 53 - ARST 83",
+  "graded_at": "2026-12-16T21:52-05:00"
  }
 }
