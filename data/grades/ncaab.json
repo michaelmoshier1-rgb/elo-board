@@ -2006,5 +2006,11 @@
   "profit": 0.9434,
   "final": "TXSO 55 - MINN 72",
   "graded_at": "2026-12-16T22:45-05:00"
+ },
+ "ncaab|401920437": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UVU 53 - BOIS 87",
+  "graded_at": "2026-12-16T23:00-05:00"
  }
 }
