@@ -1886,5 +1886,17 @@
   "profit": 0.9259,
   "final": "MER 77 - UNM 92",
   "graded_at": "2026-12-15T23:15-05:00"
+ },
+ "ncaab|401906788": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "WGA 71 - UGA 90",
+  "graded_at": "2026-12-16T20:00-05:00"
+ },
+ "ncaab|401924708": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "NORF 77 - COLU 89",
+  "graded_at": "2026-12-16T20:00-05:00"
  }
 }
