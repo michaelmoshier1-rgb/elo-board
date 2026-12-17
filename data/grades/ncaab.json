@@ -2030,5 +2030,11 @@
   "profit": -1.0,
   "final": "LT 73 - TROY 70",
   "graded_at": "2026-12-16T23:45-05:00"
+ },
+ "ncaab|401926075": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "SOU 85 - ORE 100",
+  "graded_at": "2026-12-17T00:45-05:00"
  }
 }
