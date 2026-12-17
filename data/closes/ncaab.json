@@ -3732,7 +3732,7 @@
   "line": 26.5,
   "price": -108,
   "other": -112,
-  "final": false,
+  "final": true,
   "q_close": 0.6083,
   "clv": 0.0822,
   "line_move": 3.0,
