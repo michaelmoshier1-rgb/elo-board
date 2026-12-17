@@ -1982,5 +1982,11 @@
   "profit": -1.0,
   "final": "USA 53 - ARST 83",
   "graded_at": "2026-12-16T21:52-05:00"
+ },
+ "ncaab|401919044": {
+  "result": "win",
+  "profit": 0.9346,
+  "final": "ORU 64 - OKST 79",
+  "graded_at": "2026-12-16T22:00-05:00"
  }
 }
