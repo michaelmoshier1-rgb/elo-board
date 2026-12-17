@@ -1988,5 +1988,11 @@
   "profit": 0.9346,
   "final": "ORU 64 - OKST 79",
   "graded_at": "2026-12-16T22:00-05:00"
+ },
+ "ncaab|401911949": {
+  "result": "win",
+  "profit": 0.8772,
+  "final": "ULM 58 - UL 56",
+  "graded_at": "2026-12-16T22:15-05:00"
  }
 }

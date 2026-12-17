@@ -249,5 +249,11 @@
   "profit": -1.0,
   "final": "CAR 8 - CBJ 2",
   "graded_at": "2026-12-15T21:45-05:00"
+ },
+ "nhl|401892942": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NYR 2 - PHI 4",
+  "graded_at": "2026-12-16T22:15-05:00"
  }
 }
