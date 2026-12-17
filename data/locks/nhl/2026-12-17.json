@@ -1,0 +1,49 @@
+{
+ "sport": "nhl",
+ "key": "2026-12-17",
+ "locked_at": "2026-12-17T09:00:25.647670-05:00",
+ "bets": [
+  {
+   "id": "nhl|401892951",
+   "sport": "nhl",
+   "lock_key": "2026-12-17",
+   "game": "401892951",
+   "date": "2026-12-17",
+   "start_et": "2026-12-17T19:00:00-05:00",
+   "matchup": "SEA @ CBJ",
+   "side": "away",
+   "team": "SEA",
+   "team_name": "Seattle Kraken",
+   "opp": "CBJ",
+   "kind": "ml",
+   "line": null,
+   "price": 150,
+   "p_model": 0.4635,
+   "edge": 0.0635,
+   "model_line": null,
+   "units": 1.0,
+   "locked_at": "2026-12-17T09:00:25.647670-05:00"
+  },
+  {
+   "id": "nhl|401892953",
+   "sport": "nhl",
+   "lock_key": "2026-12-17",
+   "game": "401892953",
+   "date": "2026-12-17",
+   "start_et": "2026-12-17T21:00:00-05:00",
+   "matchup": "CAR @ UTA",
+   "side": "home",
+   "team": "UTA",
+   "team_name": "Utah Mammoth",
+   "opp": "CAR",
+   "kind": "ml",
+   "line": null,
+   "price": 164,
+   "p_model": 0.4194,
+   "edge": 0.0406,
+   "model_line": null,
+   "units": 1.0,
+   "locked_at": "2026-12-17T09:00:25.647670-05:00"
+  }
+ ]
+}

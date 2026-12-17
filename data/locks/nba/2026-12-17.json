@@ -1,0 +1,49 @@
+{
+ "sport": "nba",
+ "key": "2026-12-17",
+ "locked_at": "2026-12-17T09:00:25.647670-05:00",
+ "bets": [
+  {
+   "id": "nba|401910131",
+   "sport": "nba",
+   "lock_key": "2026-12-17",
+   "game": "401910131",
+   "date": "2026-12-17",
+   "start_et": "2026-12-17T19:00:00-05:00",
+   "matchup": "DAL @ PHI",
+   "side": "away",
+   "team": "DAL",
+   "team_name": "Dallas Mavericks",
+   "opp": "PHI",
+   "kind": "spread",
+   "line": 8.5,
+   "price": -118,
+   "p_model": 0.6854,
+   "edge": 0.1441,
+   "model_line": 2.7,
+   "units": 1.0,
+   "locked_at": "2026-12-17T09:00:25.647670-05:00"
+  },
+  {
+   "id": "nba|401910132",
+   "sport": "nba",
+   "lock_key": "2026-12-17",
+   "game": "401910132",
+   "date": "2026-12-17",
+   "start_et": "2026-12-17T21:00:00-05:00",
+   "matchup": "ATL @ DEN",
+   "side": "away",
+   "team": "ATL",
+   "team_name": "Atlanta Hawks",
+   "opp": "DEN",
+   "kind": "spread",
+   "line": 4.5,
+   "price": -112,
+   "p_model": 0.5763,
+   "edge": 0.048,
+   "model_line": 2.2,
+   "units": 1.0,
+   "locked_at": "2026-12-17T09:00:25.647670-05:00"
+  }
+ ]
+}
