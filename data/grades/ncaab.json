@@ -2012,5 +2012,11 @@
   "profit": -1.0,
   "final": "UVU 53 - BOIS 87",
   "graded_at": "2026-12-16T23:00-05:00"
+ },
+ "ncaab|401917576": {
+  "result": "win",
+  "profit": 0.8621,
+  "final": "PORT 68 - UTAH 75",
+  "graded_at": "2026-12-16T23:15-05:00"
  }
 }
