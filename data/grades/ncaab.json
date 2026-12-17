@@ -1898,5 +1898,23 @@
   "profit": 0.8929,
   "final": "NORF 77 - COLU 89",
   "graded_at": "2026-12-16T20:00-05:00"
+ },
+ "ncaab|401909723": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CAN 47 - SYR 104",
+  "graded_at": "2026-12-16T21:00-05:00"
+ },
+ "ncaab|401920199": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UMES 41 - JOES 77",
+  "graded_at": "2026-12-16T21:00-05:00"
+ },
+ "ncaab|401928816": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "OAK 83 - TOL 84",
+  "graded_at": "2026-12-16T21:00-05:00"
  }
 }
