@@ -1916,5 +1916,59 @@
   "profit": -1.0,
   "final": "OAK 83 - TOL 84",
   "graded_at": "2026-12-16T21:00-05:00"
+ },
+ "ncaab|401922256": {
+  "result": "win",
+  "profit": 0.8547,
+  "final": "ALST 58 - UWF 57",
+  "graded_at": "2026-12-16T21:12-05:00"
+ },
+ "ncaab|401906766": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "ALA 102 - USF 91",
+  "graded_at": "2026-12-16T21:12-05:00"
+ },
+ "ncaab|401909702": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "JAX 71 - FSU 84",
+  "graded_at": "2026-12-16T21:12-05:00"
+ },
+ "ncaab|401911945": {
+  "result": "win",
+  "profit": 0.9615,
+  "final": "CCU 90 - GASO 77",
+  "graded_at": "2026-12-16T21:12-05:00"
+ },
+ "ncaab|401921145": {
+  "result": "win",
+  "profit": 0.8696,
+  "final": "LONG 85 - ELON 90",
+  "graded_at": "2026-12-16T21:12-05:00"
+ },
+ "ncaab|401921758": {
+  "result": "win",
+  "profit": 0.8696,
+  "final": "FIU 85 - UCF 76",
+  "graded_at": "2026-12-16T21:12-05:00"
+ },
+ "ncaab|401921770": {
+  "result": "win",
+  "profit": 0.8696,
+  "final": "NAU 65 - WVU 82",
+  "graded_at": "2026-12-16T21:12-05:00"
+ },
+ "ncaab|401922236": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UNCA 58 - QUC 76",
+  "graded_at": "2026-12-16T21:12-05:00"
+ },
+ "ncaab|401922243": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "STET 79 - WRST 94",
+  "graded_at": "2026-12-16T21:12-05:00"
  }
 }
