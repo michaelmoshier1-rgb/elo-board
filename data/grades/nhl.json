@@ -255,5 +255,17 @@
   "profit": -1.0,
   "final": "NYR 2 - PHI 4",
   "graded_at": "2026-12-16T22:15-05:00"
+ },
+ "nhl|401892943": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NYI 3 - COL 5",
+  "graded_at": "2026-12-16T23:52-05:00"
+ },
+ "nhl|401892944": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "VAN 2 - ANA 4",
+  "graded_at": "2026-12-16T23:52-05:00"
  }
 }
