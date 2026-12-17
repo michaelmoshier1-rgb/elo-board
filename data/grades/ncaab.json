@@ -1994,5 +1994,11 @@
   "profit": 0.8772,
   "final": "ULM 58 - UL 56",
   "graded_at": "2026-12-16T22:15-05:00"
+ },
+ "ncaab|401921069": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SF 64 - TXST 52",
+  "graded_at": "2026-12-16T22:30-05:00"
  }
 }
