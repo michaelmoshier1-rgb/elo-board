@@ -2018,5 +2018,11 @@
   "profit": 0.8621,
   "final": "PORT 68 - UTAH 75",
   "graded_at": "2026-12-16T23:15-05:00"
+ },
+ "ncaab|401906873": {
+  "result": "win",
+  "profit": 0.9174,
+  "final": "MEM 76 - TEX 88",
+  "graded_at": "2026-12-16T23:30-05:00"
  }
 }
