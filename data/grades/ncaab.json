@@ -2036,5 +2036,11 @@
   "profit": 0.9009,
   "final": "SOU 85 - ORE 100",
   "graded_at": "2026-12-17T00:45-05:00"
+ },
+ "ncaab|401922513": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "ILST 69 - MUR 95",
+  "graded_at": "2026-12-17T20:15-05:00"
  }
 }
