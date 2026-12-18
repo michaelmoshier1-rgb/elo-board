@@ -2054,5 +2054,17 @@
   "profit": 0.8696,
   "final": "COPP 62 - LIB 81",
   "graded_at": "2026-12-17T21:00-05:00"
+ },
+ "ncaab|401924782": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MAN 81 - WAG 71",
+  "graded_at": "2026-12-17T21:30-05:00"
+ },
+ "ncaab|401919026": {
+  "result": "win",
+  "profit": 0.9174,
+  "final": "MTSU 83 - UAB 70",
+  "graded_at": "2026-12-17T21:30-05:00"
  }
 }
