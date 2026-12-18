@@ -2042,5 +2042,11 @@
   "profit": -1.0,
   "final": "ILST 69 - MUR 95",
   "graded_at": "2026-12-17T20:15-05:00"
+ },
+ "ncaab|401920927": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MSM 47 - NEB 105",
+  "graded_at": "2026-12-17T20:45-05:00"
  }
 }
