@@ -2078,5 +2078,17 @@
   "profit": -1.0,
   "final": "NICH 61 - HCU 85",
   "graded_at": "2026-12-17T22:30-05:00"
+ },
+ "ncaab|401906812": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "JKST 58 - OU 100",
+  "graded_at": "2026-12-17T23:00-05:00"
+ },
+ "ncaab|401920730": {
+  "result": "win",
+  "profit": 0.9174,
+  "final": "BCU 58 - IOWA 66",
+  "graded_at": "2026-12-17T23:00-05:00"
  }
 }
