@@ -52,5 +52,11 @@
   "profit": 0.9091,
   "final": "USA 7 - FRES 38",
   "graded_at": "2026-12-16T23:00-05:00"
+ },
+ "ncaaf|401874405": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CONN 42 - FAU 17",
+  "graded_at": "2026-12-18T14:45-05:00"
  }
 }
