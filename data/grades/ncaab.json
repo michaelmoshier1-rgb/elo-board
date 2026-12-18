@@ -2090,5 +2090,11 @@
   "profit": 0.9174,
   "final": "BCU 58 - IOWA 66",
   "graded_at": "2026-12-17T23:00-05:00"
+ },
+ "ncaab|401921172": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CLE 76 - ORST 107",
+  "graded_at": "2026-12-17T23:45-05:00"
  }
 }
