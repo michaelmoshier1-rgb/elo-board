@@ -267,5 +267,11 @@
   "profit": -1.0,
   "final": "VAN 2 - ANA 4",
   "graded_at": "2026-12-16T23:52-05:00"
+ },
+ "nhl|401892951": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SEA 3 - CBJ 4",
+  "graded_at": "2026-12-17T21:45-05:00"
  }
 }
