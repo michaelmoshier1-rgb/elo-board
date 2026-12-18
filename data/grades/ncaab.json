@@ -2072,5 +2072,11 @@
   "profit": 0.8929,
   "final": "GRAM 64 - DUKE 99",
   "graded_at": "2026-12-17T22:15-05:00"
+ },
+ "ncaab|401924957": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NICH 61 - HCU 85",
+  "graded_at": "2026-12-17T22:30-05:00"
  }
 }
