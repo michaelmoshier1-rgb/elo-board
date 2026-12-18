@@ -2102,5 +2102,11 @@
   "profit": -1.0,
   "final": "CLT 67 - UIC 63",
   "graded_at": "2026-12-18T14:15-05:00"
+ },
+ "ncaab|401911463": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CSU 83 - NEV 96",
+  "graded_at": "2026-12-18T18:45-05:00"
  }
 }
