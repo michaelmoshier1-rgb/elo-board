@@ -2096,5 +2096,11 @@
   "profit": -1.0,
   "final": "CLE 76 - ORST 107",
   "graded_at": "2026-12-17T23:45-05:00"
+ },
+ "ncaab|401925825": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CLT 67 - UIC 63",
+  "graded_at": "2026-12-18T14:15-05:00"
  }
 }
