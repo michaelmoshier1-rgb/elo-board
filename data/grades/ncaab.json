@@ -2114,5 +2114,11 @@
   "profit": 0.9434,
   "final": "USI 66 - VAN 93",
   "graded_at": "2026-12-18T19:00-05:00"
+ },
+ "ncaab|401916294": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MIZ 57 - IU 92",
+  "graded_at": "2026-12-18T19:25-05:00"
  }
 }
