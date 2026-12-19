@@ -2204,5 +2204,11 @@
   "profit": 0.9091,
   "final": "UNM 79 - UCI 88",
   "graded_at": "2026-12-19T00:30-05:00"
+ },
+ "ncaab|401917578": {
+  "result": "win",
+  "profit": 0.9174,
+  "final": "SOU 83 - PAC 88",
+  "graded_at": "2026-12-19T01:00-05:00"
  }
 }
