@@ -2264,5 +2264,23 @@
   "profit": 0.9174,
   "final": "UMES 49 - HAMP 58",
   "graded_at": "2026-12-19T16:00-05:00"
+ },
+ "ncaab|401911056": {
+  "result": "win",
+  "profit": 0.8696,
+  "final": "BGSU 77 - AKR 91",
+  "graded_at": "2026-12-19T16:07-05:00"
+ },
+ "ncaab|401920200": {
+  "result": "win",
+  "profit": 0.9346,
+  "final": "COPP 56 - JOES 72",
+  "graded_at": "2026-12-19T16:07-05:00"
+ },
+ "ncaab|401921247": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "PRES 71 - NAVY 60",
+  "graded_at": "2026-12-19T16:07-05:00"
  }
 }
