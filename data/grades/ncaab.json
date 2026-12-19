@@ -2282,5 +2282,17 @@
   "profit": -1.0,
   "final": "PRES 71 - NAVY 60",
   "graded_at": "2026-12-19T16:07-05:00"
+ },
+ "ncaab|401917973": {
+  "result": "win",
+  "profit": 0.9804,
+  "final": "ACU 84 - STET 87",
+  "graded_at": "2026-12-19T16:15-05:00"
+ },
+ "ncaab|401922058": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "RAD 64 - UNCW 92",
+  "graded_at": "2026-12-19T16:15-05:00"
  }
 }
