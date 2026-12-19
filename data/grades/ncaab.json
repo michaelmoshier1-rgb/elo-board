@@ -2150,5 +2150,29 @@
   "profit": 0.9434,
   "final": "SIUE 70 - VAL 74",
   "graded_at": "2026-12-18T21:15-05:00"
+ },
+ "ncaab|401911246": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "W&M 96 - RICH 87",
+  "graded_at": "2026-12-18T21:30-05:00"
+ },
+ "ncaab|401918984": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CAM 89 - ECU 80",
+  "graded_at": "2026-12-18T21:30-05:00"
+ },
+ "ncaab|401919790": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "LEM 77 - SPU 67",
+  "graded_at": "2026-12-18T21:30-05:00"
+ },
+ "ncaab|401919037": {
+  "result": "win",
+  "profit": 0.9174,
+  "final": "SCST 65 - WICH 91",
+  "graded_at": "2026-12-18T21:30-05:00"
  }
 }

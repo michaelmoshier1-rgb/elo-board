@@ -296,5 +296,11 @@
   "profit": 0.8929,
   "final": "ATL 122 - DEN 115",
   "graded_at": "2026-12-17T23:30-05:00"
+ },
+ "nba|401910133": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "OKC 109 - CHA 121",
+  "graded_at": "2026-12-18T21:30-05:00"
  }
 }
