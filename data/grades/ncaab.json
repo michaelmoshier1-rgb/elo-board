@@ -2144,5 +2144,11 @@
   "profit": 0.9174,
   "final": "UNCO 80 - COFC 87",
   "graded_at": "2026-12-18T21:10-05:00"
+ },
+ "ncaab|401926150": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "SIUE 70 - VAL 74",
+  "graded_at": "2026-12-18T21:15-05:00"
  }
 }
