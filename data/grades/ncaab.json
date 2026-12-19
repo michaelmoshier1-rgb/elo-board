@@ -2192,5 +2192,11 @@
   "profit": -1.0,
   "final": "PEPP 71 - MONT 64",
   "graded_at": "2026-12-18T23:06-05:00"
+ },
+ "ncaab|401917577": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "IONA 75 - SMC 83",
+  "graded_at": "2026-12-19T00:00-05:00"
  }
 }
