@@ -2300,5 +2300,29 @@
   "profit": 0.9346,
   "final": "KENN 90 - USF 82",
   "graded_at": "2026-12-19T16:30-05:00"
+ },
+ "ncaab|401911953": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "GASO 69 - ARST 93",
+  "graded_at": "2026-12-19T17:00-05:00"
+ },
+ "ncaab|401911954": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "JMU 83 - USM 55",
+  "graded_at": "2026-12-19T17:00-05:00"
+ },
+ "ncaab|401917957": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "BELL 72 - APSU 65",
+  "graded_at": "2026-12-19T17:00-05:00"
+ },
+ "ncaab|401921102": {
+  "result": "win",
+  "profit": 0.8,
+  "final": "RICE 81 - DEN 83",
+  "graded_at": "2026-12-19T17:00-05:00"
  }
 }
