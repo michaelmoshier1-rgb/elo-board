@@ -2126,5 +2126,11 @@
   "profit": -1.0,
   "final": "NHVN 53 - STBK 86",
   "graded_at": "2026-12-18T20:15-05:00"
+ },
+ "ncaab|401911353": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "GCU 88 - FLA 92",
+  "graded_at": "2026-12-18T20:45-05:00"
  }
 }
