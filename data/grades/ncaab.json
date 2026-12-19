@@ -2342,5 +2342,29 @@
   "profit": 0.9009,
   "final": "APP 51 - LT 47",
   "graded_at": "2026-12-19T18:05-05:00"
+ },
+ "ncaab|401920768": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "AAMU 63 - TNST 81",
+  "graded_at": "2026-12-19T18:30-05:00"
+ },
+ "ncaab|401911826": {
+  "result": "win",
+  "profit": 0.8696,
+  "final": "UNCG 67 - ETSU 73",
+  "graded_at": "2026-12-19T18:30-05:00"
+ },
+ "ncaab|401923320": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UALB 69 - DREX 74",
+  "graded_at": "2026-12-19T18:30-05:00"
+ },
+ "ncaab|401924958": {
+  "result": "win",
+  "profit": 0.885,
+  "final": "NOLA 67 - HCU 91",
+  "graded_at": "2026-12-19T18:30-05:00"
  }
 }

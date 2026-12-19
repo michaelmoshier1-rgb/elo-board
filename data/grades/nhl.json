@@ -303,5 +303,11 @@
   "profit": -1.0,
   "final": "SEA 4 - PIT 5",
   "graded_at": "2026-12-18T21:49-05:00"
+ },
+ "nhl|401892963": {
+  "result": "win",
+  "profit": 0.8333,
+  "final": "UTA 2 - EDM 3",
+  "graded_at": "2026-12-19T18:30-05:00"
  }
 }
