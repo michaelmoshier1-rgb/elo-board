@@ -2330,5 +2330,11 @@
   "profit": 0.9259,
   "final": "LIN 75 - KC 80",
   "graded_at": "2026-12-19T17:30-05:00"
+ },
+ "ncaab|401918975": {
+  "result": "win",
+  "profit": 0.8772,
+  "final": "SMU 73 - UNLV 68",
+  "graded_at": "2026-12-19T18:00-05:00"
  }
 }
