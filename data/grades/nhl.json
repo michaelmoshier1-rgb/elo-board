@@ -285,5 +285,17 @@
   "profit": 2.95,
   "final": "CHI 5 - OTT 1",
   "graded_at": "2026-12-18T16:00-05:00"
+ },
+ "nhl|401892955": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NSH 5 - NYR 1",
+  "graded_at": "2026-12-18T21:45-05:00"
+ },
+ "nhl|401892956": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "DET 2 - PHI 5",
+  "graded_at": "2026-12-18T21:45-05:00"
  }
 }
