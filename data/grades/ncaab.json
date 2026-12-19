@@ -2240,5 +2240,29 @@
   "profit": -1.0,
   "final": "URI 87 - NE 76",
   "graded_at": "2026-12-19T15:15-05:00"
+ },
+ "ncaab|401918954": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "EMU 55 - LOU 61",
+  "graded_at": "2026-12-19T16:00-05:00"
+ },
+ "ncaab|401917909": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UWF 66 - WGA 74",
+  "graded_at": "2026-12-19T16:00-05:00"
+ },
+ "ncaab|401922215": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "TAR 68 - FGCU 99",
+  "graded_at": "2026-12-19T16:00-05:00"
+ },
+ "ncaab|401925843": {
+  "result": "win",
+  "profit": 0.9174,
+  "final": "UMES 49 - HAMP 58",
+  "graded_at": "2026-12-19T16:00-05:00"
  }
 }
