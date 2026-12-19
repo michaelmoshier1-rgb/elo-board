@@ -2210,5 +2210,17 @@
   "profit": 0.9174,
   "final": "SOU 83 - PAC 88",
   "graded_at": "2026-12-19T01:00-05:00"
+ },
+ "ncaab|401909540": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "PROV 60 - SYR 80",
+  "graded_at": "2026-12-19T14:30-05:00"
+ },
+ "ncaab|401920571": {
+  "result": "win",
+  "profit": 0.9346,
+  "final": "HALL 69 - GTWN 66",
+  "graded_at": "2026-12-19T14:30-05:00"
  }
 }
