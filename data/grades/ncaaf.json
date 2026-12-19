@@ -58,5 +58,11 @@
   "profit": -1.0,
   "final": "CONN 42 - FAU 17",
   "graded_at": "2026-12-18T14:45-05:00"
+ },
+ "ncaaf|401874295": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "IU 21 - BYU 31",
+  "graded_at": "2026-12-18T23:30-05:00"
  }
 }
