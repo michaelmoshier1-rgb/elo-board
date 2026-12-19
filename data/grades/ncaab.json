@@ -2336,5 +2336,11 @@
   "profit": 0.8772,
   "final": "SMU 73 - UNLV 68",
   "graded_at": "2026-12-19T18:00-05:00"
+ },
+ "ncaab|401911951": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "APP 51 - LT 47",
+  "graded_at": "2026-12-19T18:05-05:00"
  }
 }
