@@ -2366,5 +2366,23 @@
   "profit": 0.885,
   "final": "NOLA 67 - HCU 91",
   "graded_at": "2026-12-19T18:30-05:00"
+ },
+ "ncaab|401920407": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "VT 69 - UCF 68",
+  "graded_at": "2026-12-19T18:35-05:00"
+ },
+ "ncaab|401920883": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "JAX 52 - USC 97",
+  "graded_at": "2026-12-19T18:35-05:00"
+ },
+ "ncaab|401924862": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "QUIN 46 - UCLA 114",
+  "graded_at": "2026-12-19T18:35-05:00"
  }
 }
