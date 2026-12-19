@@ -2384,5 +2384,17 @@
   "profit": -1.0,
   "final": "QUIN 46 - UCLA 114",
   "graded_at": "2026-12-19T18:35-05:00"
+ },
+ "ncaab|401911952": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CCU 86 - TROY 71",
+  "graded_at": "2026-12-19T18:45-05:00"
+ },
+ "ncaab|401925035": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "MCN 73 - NWST 70",
+  "graded_at": "2026-12-19T18:45-05:00"
  }
 }
