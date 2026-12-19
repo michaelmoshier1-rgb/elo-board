@@ -2186,5 +2186,11 @@
   "profit": -1.0,
   "final": "HPU 74 - LSU 113",
   "graded_at": "2026-12-18T22:15-05:00"
+ },
+ "ncaab|401922035": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "PEPP 71 - MONT 64",
+  "graded_at": "2026-12-18T23:06-05:00"
  }
 }
