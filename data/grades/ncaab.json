@@ -2120,5 +2120,11 @@
   "profit": -1.0,
   "final": "MIZ 57 - IU 92",
   "graded_at": "2026-12-18T19:25-05:00"
+ },
+ "ncaab|401926837": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NHVN 53 - STBK 86",
+  "graded_at": "2026-12-18T20:15-05:00"
  }
 }
