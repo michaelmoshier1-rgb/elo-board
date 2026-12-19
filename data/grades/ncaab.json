@@ -2108,5 +2108,11 @@
   "profit": -1.0,
   "final": "CSU 83 - NEV 96",
   "graded_at": "2026-12-18T18:45-05:00"
+ },
+ "ncaab|401921828": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "USI 66 - VAN 93",
+  "graded_at": "2026-12-18T19:00-05:00"
  }
 }
