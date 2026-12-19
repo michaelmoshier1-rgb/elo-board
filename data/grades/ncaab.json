@@ -2174,5 +2174,17 @@
   "profit": 0.9174,
   "final": "SCST 65 - WICH 91",
   "graded_at": "2026-12-18T21:30-05:00"
+ },
+ "ncaab|401909804": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "LR 76 - KSU 88",
+  "graded_at": "2026-12-18T22:15-05:00"
+ },
+ "ncaab|401920419": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "HPU 74 - LSU 113",
+  "graded_at": "2026-12-18T22:15-05:00"
  }
 }

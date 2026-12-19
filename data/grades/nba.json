@@ -302,5 +302,11 @@
   "profit": -1.0,
   "final": "OKC 109 - CHA 121",
   "graded_at": "2026-12-18T21:30-05:00"
+ },
+ "nba|401910138": {
+  "result": "win",
+  "profit": 1.0,
+  "final": "CLE 109 - DET 118",
+  "graded_at": "2026-12-18T22:15-05:00"
  }
 }
