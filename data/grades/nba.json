@@ -308,5 +308,11 @@
   "profit": 1.0,
   "final": "CLE 109 - DET 118",
   "graded_at": "2026-12-18T22:15-05:00"
+ },
+ "nba|401910142": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "LAL 131 - MIN 116",
+  "graded_at": "2026-12-18T22:45-05:00"
  }
 }
