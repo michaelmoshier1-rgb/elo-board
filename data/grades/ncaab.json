@@ -2222,5 +2222,17 @@
   "profit": 0.9346,
   "final": "HALL 69 - GTWN 66",
   "graded_at": "2026-12-19T14:30-05:00"
+ },
+ "ncaab|401911058": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BALL 54 - M-OH 85",
+  "graded_at": "2026-12-19T15:00-05:00"
+ },
+ "ncaab|401911059": {
+  "result": "win",
+  "profit": 0.8621,
+  "final": "STO 57 - MASS 69",
+  "graded_at": "2026-12-19T15:00-05:00"
  }
 }
