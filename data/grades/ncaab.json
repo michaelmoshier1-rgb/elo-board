@@ -2234,5 +2234,11 @@
   "profit": 0.8621,
   "final": "STO 57 - MASS 69",
   "graded_at": "2026-12-19T15:00-05:00"
+ },
+ "ncaab|401920068": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "URI 87 - NE 76",
+  "graded_at": "2026-12-19T15:15-05:00"
  }
 }
