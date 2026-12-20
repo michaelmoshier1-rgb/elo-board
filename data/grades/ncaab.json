@@ -2462,5 +2462,11 @@
   "profit": -1.0,
   "final": "NCSU 66 - MISS 84",
   "graded_at": "2026-12-19T21:15-05:00"
+ },
+ "ncaab|401917580": {
+  "result": "win",
+  "profit": 0.8696,
+  "final": "WYO 63 - PORT 59",
+  "graded_at": "2026-12-19T22:15-05:00"
  }
 }
