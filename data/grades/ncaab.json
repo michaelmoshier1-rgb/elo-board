@@ -2492,5 +2492,11 @@
   "profit": -1.0,
   "final": "BU 84 - UML 61",
   "graded_at": "2026-12-20T14:45-05:00"
+ },
+ "ncaab|401923313": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MAN 64 - UNH 55",
+  "graded_at": "2026-12-20T15:00-05:00"
  }
 }
