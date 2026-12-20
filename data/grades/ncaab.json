@@ -2486,5 +2486,11 @@
   "profit": -1.0,
   "final": "ARMY 54 - RUTG 85",
   "graded_at": "2026-12-20T14:00-05:00"
+ },
+ "ncaab|401923404": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BU 84 - UML 61",
+  "graded_at": "2026-12-20T14:45-05:00"
  }
 }
