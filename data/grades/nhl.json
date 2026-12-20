@@ -315,5 +315,11 @@
   "profit": 0.6757,
   "final": "TB 5 - TOR 1",
   "graded_at": "2026-12-19T22:00-05:00"
+ },
+ "nhl|401892969": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SJ 2 - VAN 1",
+  "graded_at": "2026-12-20T00:56-05:00"
  }
 }
