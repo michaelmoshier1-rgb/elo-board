@@ -2426,5 +2426,17 @@
   "profit": 0.813,
   "final": "DAY 81 - LIB 85",
   "graded_at": "2026-12-19T20:00-05:00"
+ },
+ "ncaab|401920822": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SELA 96 - ETAM 79",
+  "graded_at": "2026-12-19T20:15-05:00"
+ },
+ "ncaab|401922228": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "UNF 100 - UTA 79",
+  "graded_at": "2026-12-19T20:15-05:00"
  }
 }
