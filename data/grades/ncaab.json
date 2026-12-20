@@ -2456,5 +2456,11 @@
   "profit": 0.9615,
   "final": "SHSU 79 - UTAH 68",
   "graded_at": "2026-12-19T21:00-05:00"
+ },
+ "ncaab|401918964": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NCSU 66 - MISS 84",
+  "graded_at": "2026-12-19T21:15-05:00"
  }
 }
