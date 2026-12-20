@@ -617,13 +617,13 @@
  },
  "nhl|401892972": {
   "line": null,
-  "price": 140,
-  "other": -166,
+  "price": 120,
+  "other": -142,
   "final": false,
-  "q_close": 0.4004,
-  "clv": -0.0234,
+  "q_close": 0.4365,
+  "clv": 0.0128,
   "line_move": null,
-  "clv_ev": -0.0551,
+  "clv_ev": 0.0302,
   "clv_v": 2
  },
  "nhl|401892976": {
