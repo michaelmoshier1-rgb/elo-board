@@ -2408,5 +2408,11 @@
   "profit": 0.9524,
   "final": "HC 67 - TCU 90",
   "graded_at": "2026-12-19T19:15-05:00"
+ },
+ "ncaab|401920714": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SEMO 84 - LIP 81",
+  "graded_at": "2026-12-19T19:30-05:00"
  }
 }
