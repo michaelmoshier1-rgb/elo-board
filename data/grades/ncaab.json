@@ -2546,5 +2546,17 @@
   "profit": -1.0,
   "final": "IDST 68 - NDSU 89",
   "graded_at": "2026-12-20T16:00-05:00"
+ },
+ "ncaab|401924848": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "NIA 79 - DUQ 76",
+  "graded_at": "2026-12-20T16:15-05:00"
+ },
+ "ncaab|401926760": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "LEH 71 - FIU 93",
+  "graded_at": "2026-12-20T16:15-05:00"
  }
 }
