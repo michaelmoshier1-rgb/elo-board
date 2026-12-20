@@ -2402,5 +2402,11 @@
   "profit": 0.9709,
   "final": "LAM 74 - AMCC 82",
   "graded_at": "2026-12-19T18:59-05:00"
+ },
+ "ncaab|401919053": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "HC 67 - TCU 90",
+  "graded_at": "2026-12-19T19:15-05:00"
  }
 }
