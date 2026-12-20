@@ -2474,5 +2474,17 @@
   "profit": -1.0,
   "final": "BAY 79 - WASH 70",
   "graded_at": "2026-12-20T00:30-05:00"
+ },
+ "ncaab|401909560": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NHVN 46 - BC 82",
+  "graded_at": "2026-12-20T14:00-05:00"
+ },
+ "ncaab|401912237": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "ARMY 54 - RUTG 85",
+  "graded_at": "2026-12-20T14:00-05:00"
  }
 }
