@@ -2414,5 +2414,17 @@
   "profit": -1.0,
   "final": "SEMO 84 - LIP 81",
   "graded_at": "2026-12-19T19:30-05:00"
+ },
+ "ncaab|401909768": {
+  "result": "win",
+  "profit": 0.8696,
+  "final": "COLO 70 - PUR 77",
+  "graded_at": "2026-12-19T20:00-05:00"
+ },
+ "ncaab|401911193": {
+  "result": "win",
+  "profit": 0.813,
+  "final": "DAY 81 - LIB 85",
+  "graded_at": "2026-12-19T20:00-05:00"
  }
 }
