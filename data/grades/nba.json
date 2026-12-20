@@ -314,5 +314,11 @@
   "profit": -1.0,
   "final": "LAL 131 - MIN 116",
   "graded_at": "2026-12-18T22:45-05:00"
+ },
+ "nba|401910151": {
+  "result": "win",
+  "profit": 0.9709,
+  "final": "PHX 105 - MEM 96",
+  "graded_at": "2026-12-20T18:26-05:00"
  }
 }
