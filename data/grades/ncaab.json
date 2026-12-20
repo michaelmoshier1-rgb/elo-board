@@ -2510,5 +2510,41 @@
   "profit": -1.0,
   "final": "DEL 94 - BRY 99",
   "graded_at": "2026-12-20T15:45-05:00"
+ },
+ "ncaab|401906789": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "GWEB 50 - UGA 71",
+  "graded_at": "2026-12-20T16:00-05:00"
+ },
+ "ncaab|401911207": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CCSU 57 - FOR 75",
+  "graded_at": "2026-12-20T16:00-05:00"
+ },
+ "ncaab|401916311": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "ALCN 59 - MINN 113",
+  "graded_at": "2026-12-20T16:00-05:00"
+ },
+ "ncaab|401920243": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "SHU 63 - DART 89",
+  "graded_at": "2026-12-20T16:00-05:00"
+ },
+ "ncaab|401920699": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UVM 74 - RMU 43",
+  "graded_at": "2026-12-20T16:00-05:00"
+ },
+ "ncaab|401922026": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "IDST 68 - NDSU 89",
+  "graded_at": "2026-12-20T16:00-05:00"
  }
 }
