@@ -2468,5 +2468,11 @@
   "profit": 0.8696,
   "final": "WYO 63 - PORT 59",
   "graded_at": "2026-12-19T22:15-05:00"
+ },
+ "ncaab|401909756": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BAY 79 - WASH 70",
+  "graded_at": "2026-12-20T00:30-05:00"
  }
 }
