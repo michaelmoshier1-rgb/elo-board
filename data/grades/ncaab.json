@@ -2570,5 +2570,23 @@
   "profit": -1.0,
   "final": "SOU 57 - CAL 101",
   "graded_at": "2026-12-20T17:15-05:00"
+ },
+ "ncaab|401906858": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MRST 33 - TENN 62",
+  "graded_at": "2026-12-20T18:15-05:00"
+ },
+ "ncaab|401919766": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "FDU 57 - NEB 99",
+  "graded_at": "2026-12-20T18:15-05:00"
+ },
+ "ncaab|401925835": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "BCU 66 - UNT 62",
+  "graded_at": "2026-12-20T18:15-05:00"
  }
 }
