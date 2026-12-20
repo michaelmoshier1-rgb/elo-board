@@ -2438,5 +2438,17 @@
   "profit": 0.9524,
   "final": "UNF 100 - UTA 79",
   "graded_at": "2026-12-19T20:15-05:00"
+ },
+ "ncaab|401909747": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "ARK 72 - ARIZ 81",
+  "graded_at": "2026-12-19T20:45-05:00"
+ },
+ "ncaab|401920573": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "XAV 53 - MARQ 75",
+  "graded_at": "2026-12-19T20:45-05:00"
  }
 }
