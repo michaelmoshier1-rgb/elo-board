@@ -4766,7 +4766,7 @@
   "line": 9.5,
   "price": -115,
   "other": -105,
-  "final": false,
+  "final": true,
   "q_close": 0.5108,
   "clv": -0.0262,
   "line_move": 0.0,

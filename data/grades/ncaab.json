@@ -2558,5 +2558,11 @@
   "profit": -1.0,
   "final": "LEH 71 - FIU 93",
   "graded_at": "2026-12-20T16:15-05:00"
+ },
+ "ncaab|401911259": {
+  "result": "win",
+  "profit": 0.8772,
+  "final": "JKST 63 - SLU 79",
+  "graded_at": "2026-12-20T17:06-05:00"
  }
 }
