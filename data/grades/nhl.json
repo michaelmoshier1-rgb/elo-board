@@ -309,5 +309,11 @@
   "profit": 0.8333,
   "final": "UTA 2 - EDM 3",
   "graded_at": "2026-12-19T18:30-05:00"
+ },
+ "nhl|401892964": {
+  "result": "win",
+  "profit": 0.6757,
+  "final": "TB 5 - TOR 1",
+  "graded_at": "2026-12-19T22:00-05:00"
  }
 }
