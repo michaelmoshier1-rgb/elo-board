@@ -2564,5 +2564,11 @@
   "profit": 0.8772,
   "final": "JKST 63 - SLU 79",
   "graded_at": "2026-12-20T17:06-05:00"
+ },
+ "ncaab|401918062": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SOU 57 - CAL 101",
+  "graded_at": "2026-12-20T17:15-05:00"
  }
 }
