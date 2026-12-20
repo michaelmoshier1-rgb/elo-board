@@ -321,5 +321,11 @@
   "profit": -1.0,
   "final": "SJ 2 - VAN 1",
   "graded_at": "2026-12-20T00:56-05:00"
+ },
+ "nhl|401892970": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "PHI 4 - BOS 1",
+  "graded_at": "2026-12-20T15:45-05:00"
  }
 }

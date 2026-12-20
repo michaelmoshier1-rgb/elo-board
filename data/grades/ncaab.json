@@ -2504,5 +2504,11 @@
   "profit": -1.0,
   "final": "NU 71 - OKST 96",
   "graded_at": "2026-12-20T15:15-05:00"
+ },
+ "ncaab|401920910": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "DEL 94 - BRY 99",
+  "graded_at": "2026-12-20T15:45-05:00"
  }
 }
