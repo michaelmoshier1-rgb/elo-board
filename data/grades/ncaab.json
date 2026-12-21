@@ -2588,5 +2588,17 @@
   "profit": 0.8929,
   "final": "BCU 66 - UNT 62",
   "graded_at": "2026-12-20T18:15-05:00"
+ },
+ "ncaab|401925920": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "PRST 76 - ORE 86",
+  "graded_at": "2026-12-20T19:00-05:00"
+ },
+ "ncaab|401920163": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UTU 74 - CSUF 96",
+  "graded_at": "2026-12-20T19:00-05:00"
  }
 }
