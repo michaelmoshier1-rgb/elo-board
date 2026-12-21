@@ -2606,5 +2606,11 @@
   "profit": 0.9009,
   "final": "UND 55 - MTST 82",
   "graded_at": "2026-12-20T19:45-05:00"
+ },
+ "ncaab|401923266": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "FAU 74 - CSU 96",
+  "graded_at": "2026-12-20T20:00-05:00"
  }
 }
