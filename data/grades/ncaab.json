@@ -2618,5 +2618,11 @@
   "profit": -1.0,
   "final": "USD 59 - ASU 78",
   "graded_at": "2026-12-20T21:15-05:00"
+ },
+ "ncaab|401913533": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "ILL 103 - MIZ 91",
+  "graded_at": "2026-12-20T22:15-05:00"
  }
 }
