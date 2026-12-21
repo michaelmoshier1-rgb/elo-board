@@ -320,5 +320,17 @@
   "profit": 0.9709,
   "final": "PHX 105 - MEM 96",
   "graded_at": "2026-12-20T18:26-05:00"
+ },
+ "nba|401910154": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "OKC 120 - ATL 110",
+  "graded_at": "2026-12-20T21:30-05:00"
+ },
+ "nba|401910155": {
+  "result": "win",
+  "profit": 0.9615,
+  "final": "SA 109 - NO 96",
+  "graded_at": "2026-12-20T21:30-05:00"
  }
 }
