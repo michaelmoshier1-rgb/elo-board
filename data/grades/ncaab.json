@@ -2642,5 +2642,17 @@
   "profit": 0.9434,
   "final": "UPST 69 - MIA 97",
   "graded_at": "2026-12-21T15:00-05:00"
+ },
+ "ncaab|401923310": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MRMK 72 - ME 56",
+  "graded_at": "2026-12-21T16:00-05:00"
+ },
+ "ncaab|401928392": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "APP 62 - GRAM 68",
+  "graded_at": "2026-12-21T16:00-05:00"
  }
 }
