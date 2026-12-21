@@ -2600,5 +2600,11 @@
   "profit": -1.0,
   "final": "UTU 74 - CSUF 96",
   "graded_at": "2026-12-20T19:00-05:00"
+ },
+ "ncaab|401925884": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "UND 55 - MTST 82",
+  "graded_at": "2026-12-20T19:45-05:00"
  }
 }

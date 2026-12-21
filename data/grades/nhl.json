@@ -327,5 +327,11 @@
   "profit": -1.0,
   "final": "PHI 4 - BOS 1",
   "graded_at": "2026-12-20T15:45-05:00"
+ },
+ "nhl|401892973": {
+  "result": "win",
+  "profit": 0.8,
+  "final": "DAL 5 - WPG 3",
+  "graded_at": "2026-12-20T19:45-05:00"
  }
 }
