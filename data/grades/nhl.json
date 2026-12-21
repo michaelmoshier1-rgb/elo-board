@@ -345,5 +345,11 @@
   "profit": 0.7042,
   "final": "ANA 2 - EDM 3",
   "graded_at": "2026-12-20T22:00-05:00"
+ },
+ "nhl|401892977": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SEA 4 - COL 5",
+  "graded_at": "2026-12-20T22:45-05:00"
  }
 }
