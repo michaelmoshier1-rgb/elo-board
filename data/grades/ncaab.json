@@ -2612,5 +2612,11 @@
   "profit": -1.0,
   "final": "FAU 74 - CSU 96",
   "graded_at": "2026-12-20T20:00-05:00"
+ },
+ "ncaab|401917582": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "USD 59 - ASU 78",
+  "graded_at": "2026-12-20T21:15-05:00"
  }
 }
