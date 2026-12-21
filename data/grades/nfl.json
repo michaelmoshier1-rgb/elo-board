@@ -40,5 +40,11 @@
   "profit": 0.8547,
   "final": "LAC 41 - LV 18",
   "graded_at": "2026-12-13T19:15-05:00"
+ },
+ "nfl|401873137": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "DEN 31 - LV 30",
+  "graded_at": "2026-12-20T19:30-05:00"
  }
 }
