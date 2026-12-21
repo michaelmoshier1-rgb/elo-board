@@ -2672,5 +2672,17 @@
   "profit": -1.0,
   "final": "UIC 71 - MOST 49",
   "graded_at": "2026-12-21T17:00-05:00"
+ },
+ "ncaab|401911343": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "EKU 95 - AF 111",
+  "graded_at": "2026-12-21T17:15-05:00"
+ },
+ "ncaab|401921016": {
+  "result": "win",
+  "profit": 0.9346,
+  "final": "SIUE 60 - KC 64",
+  "graded_at": "2026-12-21T17:15-05:00"
  }
 }
