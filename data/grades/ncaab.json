@@ -2690,5 +2690,11 @@
   "profit": 0.9259,
   "final": "MILW 62 - VAN 93",
   "graded_at": "2026-12-21T19:15-05:00"
+ },
+ "ncaab|401917583": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BOIS 75 - SCU 83",
+  "graded_at": "2026-12-21T19:45-05:00"
  }
 }
