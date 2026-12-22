@@ -2846,5 +2846,29 @@
   "profit": -1.0,
   "final": "UND 58 - COLO 106",
   "graded_at": "2026-12-22T17:00-05:00"
+ },
+ "ncaab|401909724": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BING 44 - SYR 92",
+  "graded_at": "2026-12-22T18:00-05:00"
+ },
+ "ncaab|401916323": {
+  "result": "win",
+  "profit": 0.8772,
+  "final": "MVSU 55 - OSU 74",
+  "graded_at": "2026-12-22T18:00-05:00"
+ },
+ "ncaab|401925844": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UMES 50 - LIB 97",
+  "graded_at": "2026-12-22T18:00-05:00"
+ },
+ "ncaab|401926139": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UCR 50 - UCLA 82",
+  "graded_at": "2026-12-22T18:00-05:00"
  }
 }
