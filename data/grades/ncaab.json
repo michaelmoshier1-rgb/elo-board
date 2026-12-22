@@ -2798,5 +2798,11 @@
   "profit": -1.0,
   "final": "CHSO 78 - IUIN 98",
   "graded_at": "2026-12-22T14:00-05:00"
+ },
+ "ncaab|401919013": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "WKU 93 - TULN 88",
+  "graded_at": "2026-12-22T14:15-05:00"
  }
 }
