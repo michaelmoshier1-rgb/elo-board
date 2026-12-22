@@ -2708,5 +2708,23 @@
   "profit": 0.885,
   "final": "NAU 52 - ISU 75",
   "graded_at": "2026-12-21T20:15-05:00"
+ },
+ "ncaab|401909715": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CLE 49 - PITT 92",
+  "graded_at": "2026-12-21T21:00-05:00"
+ },
+ "ncaab|401920420": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "L-MD 66 - HPU 88",
+  "graded_at": "2026-12-21T21:00-05:00"
+ },
+ "ncaab|401924943": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BUCK 72 - HOF 68",
+  "graded_at": "2026-12-21T21:00-05:00"
  }
 }
