@@ -2828,5 +2828,11 @@
   "profit": 0.8929,
   "final": "SHU 66 - UK 91",
   "graded_at": "2026-12-22T15:11-05:00"
+ },
+ "ncaab|401918082": {
+  "result": "win",
+  "profit": 0.9346,
+  "final": "COLG 61 - CLEM 72",
+  "graded_at": "2026-12-22T16:00-05:00"
  }
 }
