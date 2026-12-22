@@ -344,5 +344,11 @@
   "profit": -1.0,
   "final": "IND 132 - LAC 124",
   "graded_at": "2026-12-21T00:45-05:00"
+ },
+ "nba|401910160": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NY 100 - CLE 107",
+  "graded_at": "2026-12-21T21:28-05:00"
  }
 }

@@ -2750,5 +2750,11 @@
   "profit": -1.0,
   "final": "QUIN 63 - PEPP 88",
   "graded_at": "2026-12-21T21:15-05:00"
+ },
+ "ncaab|401922257": {
+  "result": "win",
+  "profit": 0.9346,
+  "final": "UWF 77 - UNA 87",
+  "graded_at": "2026-12-21T21:28-05:00"
  }
 }
