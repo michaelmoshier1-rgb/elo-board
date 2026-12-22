@@ -2804,5 +2804,11 @@
   "profit": 0.9524,
   "final": "WKU 93 - TULN 88",
   "graded_at": "2026-12-22T14:15-05:00"
+ },
+ "ncaab|401918460": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CCU 80 - W&M 88",
+  "graded_at": "2026-12-22T14:26-05:00"
  }
 }
