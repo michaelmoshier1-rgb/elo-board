@@ -2702,5 +2702,11 @@
   "profit": 0.9174,
   "final": "VMI 54 - VT 77",
   "graded_at": "2026-12-21T20:00-05:00"
+ },
+ "ncaab|401909781": {
+  "result": "win",
+  "profit": 0.885,
+  "final": "NAU 52 - ISU 75",
+  "graded_at": "2026-12-21T20:15-05:00"
  }
 }
