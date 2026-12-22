@@ -2840,5 +2840,11 @@
   "profit": 0.8696,
   "final": "TXSO 83 - RICE 79",
   "graded_at": "2026-12-22T16:45-05:00"
+ },
+ "ncaab|401909769": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UND 58 - COLO 106",
+  "graded_at": "2026-12-22T17:00-05:00"
  }
 }
