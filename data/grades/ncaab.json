@@ -2768,5 +2768,17 @@
   "profit": -1.0,
   "final": "CIT 54 - UNC 85",
   "graded_at": "2026-12-21T22:15-05:00"
+ },
+ "ncaab|401925093": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "SFA 78 - AMCC 81",
+  "graded_at": "2026-12-21T22:30-05:00"
+ },
+ "ncaab|401928810": {
+  "result": "win",
+  "profit": 0.9174,
+  "final": "GB 76 - SDST 77",
+  "graded_at": "2026-12-21T22:30-05:00"
  }
 }
