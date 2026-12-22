@@ -2726,5 +2726,29 @@
   "profit": -1.0,
   "final": "BUCK 72 - HOF 68",
   "graded_at": "2026-12-21T21:00-05:00"
+ },
+ "ncaab|401909692": {
+  "result": "win",
+  "profit": 0.9174,
+  "final": "DUKE 68 - TTU 48",
+  "graded_at": "2026-12-21T21:15-05:00"
+ },
+ "ncaab|401919038": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "JXST 80 - WICH 79",
+  "graded_at": "2026-12-21T21:15-05:00"
+ },
+ "ncaab|401922518": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BRAD 66 - UNI 69",
+  "graded_at": "2026-12-21T21:15-05:00"
+ },
+ "ncaab|401924863": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "QUIN 63 - PEPP 88",
+  "graded_at": "2026-12-21T21:15-05:00"
  }
 }
