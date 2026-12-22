@@ -2870,5 +2870,17 @@
   "profit": -1.0,
   "final": "UCR 50 - UCLA 82",
   "graded_at": "2026-12-22T18:00-05:00"
+ },
+ "ncaab|401917584": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "CSUB 72 - USD 76",
+  "graded_at": "2026-12-22T18:13-05:00"
+ },
+ "ncaab|401929376": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "USM 56 - MISS 85",
+  "graded_at": "2026-12-22T18:13-05:00"
  }
 }
