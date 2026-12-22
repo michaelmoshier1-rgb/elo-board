@@ -1,0 +1,49 @@
+{
+ "sport": "nhl",
+ "key": "2026-12-22",
+ "locked_at": "2026-12-22T09:00:33.659876-05:00",
+ "bets": [
+  {
+   "id": "nhl|401892984",
+   "sport": "nhl",
+   "lock_key": "2026-12-22",
+   "game": "401892984",
+   "date": "2026-12-22",
+   "start_et": "2026-12-22T19:00:00-05:00",
+   "matchup": "BOS @ NYI",
+   "side": "home",
+   "team": "NYI",
+   "team_name": "New York Islanders",
+   "opp": "BOS",
+   "kind": "ml",
+   "line": null,
+   "price": -105,
+   "p_model": 0.5685,
+   "edge": 0.0563,
+   "model_line": null,
+   "units": 1.0,
+   "locked_at": "2026-12-22T09:00:33.659876-05:00"
+  },
+  {
+   "id": "nhl|401892992",
+   "sport": "nhl",
+   "lock_key": "2026-12-22",
+   "game": "401892992",
+   "date": "2026-12-22",
+   "start_et": "2026-12-22T21:40:00-05:00",
+   "matchup": "SJ @ SEA",
+   "side": "home",
+   "team": "SEA",
+   "team_name": "Seattle Kraken",
+   "opp": "SJ",
+   "kind": "ml",
+   "line": null,
+   "price": 102,
+   "p_model": 0.6038,
+   "edge": 0.1088,
+   "model_line": null,
+   "units": 1.0,
+   "locked_at": "2026-12-22T09:00:33.659876-05:00"
+  }
+ ]
+}
