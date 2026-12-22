@@ -2780,5 +2780,17 @@
   "profit": 0.9174,
   "final": "GB 76 - SDST 77",
   "graded_at": "2026-12-21T22:30-05:00"
+ },
+ "ncaab|401909748": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NIU 60 - ARIZ 91",
+  "graded_at": "2026-12-21T23:14-05:00"
+ },
+ "ncaab|401922517": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "BEL 67 - ILST 75",
+  "graded_at": "2026-12-21T23:14-05:00"
  }
 }
