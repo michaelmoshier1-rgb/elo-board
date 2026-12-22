@@ -2684,5 +2684,11 @@
   "profit": 0.9346,
   "final": "SIUE 60 - KC 64",
   "graded_at": "2026-12-21T17:15-05:00"
+ },
+ "ncaab|401921829": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "MILW 62 - VAN 93",
+  "graded_at": "2026-12-21T19:15-05:00"
  }
 }
