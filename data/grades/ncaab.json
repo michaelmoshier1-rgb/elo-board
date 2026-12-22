@@ -2762,5 +2762,11 @@
   "profit": -1.0,
   "final": "LIN 62 - KSU 89",
   "graded_at": "2026-12-21T22:00-05:00"
+ },
+ "ncaab|401913103": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CIT 54 - UNC 85",
+  "graded_at": "2026-12-21T22:15-05:00"
  }
 }
