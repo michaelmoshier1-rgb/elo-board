@@ -2996,5 +2996,23 @@
   "profit": -1.0,
   "final": "UCSD 67 - SJSU 83",
   "graded_at": "2026-12-22T21:15-05:00"
+ },
+ "ncaab|401920208": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "MORG 71 - VCU 100",
+  "graded_at": "2026-12-22T21:26-05:00"
+ },
+ "ncaab|401920314": {
+  "result": "win",
+  "profit": 0.9174,
+  "final": "LONG 74 - GT 84",
+  "graded_at": "2026-12-22T21:26-05:00"
+ },
+ "ncaab|401921147": {
+  "result": "win",
+  "profit": 0.8333,
+  "final": "ELON 73 - RAD 77",
+  "graded_at": "2026-12-22T21:26-05:00"
  }
 }
