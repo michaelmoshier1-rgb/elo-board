@@ -2894,5 +2894,23 @@
   "profit": 0.885,
   "final": "STBK 71 - BRWN 78",
   "graded_at": "2026-12-22T18:30-05:00"
+ },
+ "ncaab|401909794": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "INST 61 - KU 91",
+  "graded_at": "2026-12-22T20:00-05:00"
+ },
+ "ncaab|401917588": {
+  "result": "win",
+  "profit": 0.8403,
+  "final": "WYO 67 - LMU 71",
+  "graded_at": "2026-12-22T20:00-05:00"
+ },
+ "ncaab|401918063": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "NE 57 - CAL 73",
+  "graded_at": "2026-12-22T20:00-05:00"
  }
 }
