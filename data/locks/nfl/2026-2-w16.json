@@ -1,0 +1,49 @@
+{
+ "sport": "nfl",
+ "key": "2026-2-w16",
+ "locked_at": "2026-12-23T09:00:36.425410-05:00",
+ "bets": [
+  {
+   "id": "nfl|401873142",
+   "sport": "nfl",
+   "lock_key": "2026-2-w16",
+   "game": "401873142",
+   "date": "2026-12-25",
+   "start_et": "2026-12-25T16:30:00-05:00",
+   "matchup": "BUF @ DEN",
+   "side": "away",
+   "team": "BUF",
+   "team_name": "Buffalo Bills",
+   "opp": "DEN",
+   "kind": "spread",
+   "line": -3.0,
+   "price": -113,
+   "p_model": 0.5618,
+   "edge": 0.0313,
+   "model_line": -5.1,
+   "units": 1.0,
+   "locked_at": "2026-12-23T09:00:36.425410-05:00"
+  },
+  {
+   "id": "nfl|401873151",
+   "sport": "nfl",
+   "lock_key": "2026-2-w16",
+   "game": "401873151",
+   "date": "2026-12-27",
+   "start_et": "2026-12-27T13:00:00-05:00",
+   "matchup": "NE @ NYJ",
+   "side": "away",
+   "team": "NE",
+   "team_name": "New England Patriots",
+   "opp": "NYJ",
+   "kind": "spread",
+   "line": 1.5,
+   "price": -104,
+   "p_model": 0.553,
+   "edge": 0.0432,
+   "model_line": -0.3,
+   "units": 1.0,
+   "locked_at": "2026-12-23T09:00:36.425410-05:00"
+  }
+ ]
+}
