@@ -3086,5 +3086,11 @@
   "profit": 0.9434,
   "final": "WMU 62 - USC 82",
   "graded_at": "2026-12-23T00:45-05:00"
+ },
+ "ncaab|401925666": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "ALST 67 - HAW 79",
+  "graded_at": "2026-12-23T02:15-05:00"
  }
 }
