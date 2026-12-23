@@ -5712,7 +5712,7 @@
   "line": 3.5,
   "price": -117,
   "other": -103,
-  "final": false,
+  "final": true,
   "q_close": 0.4772,
   "clv": -0.0443,
   "line_move": -1.0,
