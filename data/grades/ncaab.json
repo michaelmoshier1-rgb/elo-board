@@ -3032,5 +3032,23 @@
   "profit": 0.8772,
   "final": "CHST 48 - MIZ 71",
   "graded_at": "2026-12-22T22:00-05:00"
+ },
+ "ncaab|401919054": {
+  "result": "win",
+  "profit": 0.8772,
+  "final": "HCU 79 - TCU 99",
+  "graded_at": "2026-12-22T22:12-05:00"
+ },
+ "ncaab|401920854": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "STMN 59 - STAN 72",
+  "graded_at": "2026-12-22T22:12-05:00"
+ },
+ "ncaab|401920898": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "PFW 40 - WIS 71",
+  "graded_at": "2026-12-22T22:12-05:00"
  }
 }
