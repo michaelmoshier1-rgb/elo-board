@@ -82,5 +82,11 @@
   "profit": 0.8475,
   "final": "DEL 9 - M-OH 28",
   "graded_at": "2026-12-22T17:00-05:00"
+ },
+ "ncaaf|401874410": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "TOL 13 - GASO 21",
+  "graded_at": "2026-12-22T20:45-05:00"
  }
 }
