@@ -2912,5 +2912,23 @@
   "profit": 0.9091,
   "final": "NE 57 - CAL 73",
   "graded_at": "2026-12-22T20:00-05:00"
+ },
+ "ncaab|401919814": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "LIU 49 - SDSU 86",
+  "graded_at": "2026-12-22T20:15-05:00"
+ },
+ "ncaab|401921813": {
+  "result": "win",
+  "profit": 0.9346,
+  "final": "UL 66 - LSU 83",
+  "graded_at": "2026-12-22T20:15-05:00"
+ },
+ "ncaab|401925903": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NORF 73 - DREX 77",
+  "graded_at": "2026-12-22T20:15-05:00"
  }
 }
