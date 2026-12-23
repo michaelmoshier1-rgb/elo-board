@@ -2930,5 +2930,17 @@
   "profit": -1.0,
   "final": "NORF 73 - DREX 77",
   "graded_at": "2026-12-22T20:15-05:00"
+ },
+ "ncaab|401920575": {
+  "result": "win",
+  "profit": 0.9615,
+  "final": "PROV 64 - VILL 73",
+  "graded_at": "2026-12-22T21:00-05:00"
+ },
+ "ncaab|401928355": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UCSB 56 - FRES 68",
+  "graded_at": "2026-12-22T21:00-05:00"
  }
 }
