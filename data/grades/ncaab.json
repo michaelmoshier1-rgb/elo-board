@@ -3020,5 +3020,17 @@
   "profit": 0.8929,
   "final": "MER 86 - TNTC 95",
   "graded_at": "2026-12-22T21:45-05:00"
+ },
+ "ncaab|401911354": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UMBC 54 - GCU 94",
+  "graded_at": "2026-12-22T22:00-05:00"
+ },
+ "ncaab|401919742": {
+  "result": "win",
+  "profit": 0.8772,
+  "final": "CHST 48 - MIZ 71",
+  "graded_at": "2026-12-22T22:00-05:00"
  }
 }
