@@ -3092,5 +3092,11 @@
   "profit": 0.9009,
   "final": "ALST 67 - HAW 79",
   "graded_at": "2026-12-23T02:15-05:00"
+ },
+ "ncaab|401920874": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NJIT 69 - WAG 71",
+  "graded_at": "2026-12-23T15:03-05:00"
  }
 }
