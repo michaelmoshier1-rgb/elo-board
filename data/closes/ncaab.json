@@ -5679,7 +5679,7 @@
   "line": -4.5,
   "price": -118,
   "other": -103,
-  "final": false,
+  "final": true,
   "q_close": 0.554,
   "clv": 0.0348,
   "line_move": 1.0,
