@@ -3098,5 +3098,11 @@
   "profit": -1.0,
   "final": "NJIT 69 - WAG 71",
   "graded_at": "2026-12-23T15:03-05:00"
+ },
+ "ncaab|401920578": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "GTWN 63 - CONN 87",
+  "graded_at": "2026-12-23T17:30-05:00"
  }
 }
