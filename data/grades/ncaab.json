@@ -2942,5 +2942,59 @@
   "profit": -1.0,
   "final": "UCSB 56 - FRES 68",
   "graded_at": "2026-12-22T21:00-05:00"
+ },
+ "ncaab|401909561": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "STO 55 - BC 57",
+  "graded_at": "2026-12-22T21:15-05:00"
+ },
+ "ncaab|401911063": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CMU 57 - ARK 88",
+  "graded_at": "2026-12-22T21:15-05:00"
+ },
+ "ncaab|401911064": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "WRST 61 - M-OH 70",
+  "graded_at": "2026-12-22T21:15-05:00"
+ },
+ "ncaab|401911830": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "FUR 84 - ETSU 86",
+  "graded_at": "2026-12-22T21:15-05:00"
+ },
+ "ncaab|401917179": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "JOES 66 - PSU 55",
+  "graded_at": "2026-12-22T21:15-05:00"
+ },
+ "ncaab|401919000": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "USF 86 - COFC 81",
+  "graded_at": "2026-12-22T21:15-05:00"
+ },
+ "ncaab|401921751": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "MRST 55 - CIN 73",
+  "graded_at": "2026-12-22T21:15-05:00"
+ },
+ "ncaab|401924740": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "TEM 78 - PRIN 67",
+  "graded_at": "2026-12-22T21:15-05:00"
+ },
+ "ncaab|401911478": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UCSD 67 - SJSU 83",
+  "graded_at": "2026-12-22T21:15-05:00"
  }
 }
