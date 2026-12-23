@@ -369,5 +369,11 @@
   "profit": 1.36,
   "final": "CAR 1 - VGK 4",
   "graded_at": "2026-12-22T00:45-05:00"
+ },
+ "nhl|401892984": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "BOS 2 - NYI 5",
+  "graded_at": "2026-12-22T21:45-05:00"
  }
 }
