@@ -106,5 +106,11 @@
   "profit": -1.0,
   "final": "UTSA 7 - AFA 31",
   "graded_at": "2026-12-23T20:45-05:00"
+ },
+ "ncaaf|401915245": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "STAN 50 - ORST 35",
+  "graded_at": "2026-12-23T23:15-05:00"
  }
 }
