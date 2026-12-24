@@ -398,5 +398,17 @@
   "profit": 0.8621,
   "final": "POR 104 - BOS 107",
   "graded_at": "2026-12-23T22:30-05:00"
+ },
+ "nba|401910180": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "TOR 104 - MEM 141",
+  "graded_at": "2026-12-23T22:45-05:00"
+ },
+ "nba|401910181": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MIN 104 - MIL 96",
+  "graded_at": "2026-12-23T22:45-05:00"
  }
 }
