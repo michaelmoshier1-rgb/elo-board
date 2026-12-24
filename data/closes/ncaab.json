@@ -5731,14 +5731,14 @@
   "clv_v": 2
  },
  "ncaab|401920577": {
-  "line": 7.5,
-  "price": -103,
-  "other": -117,
+  "line": 8.5,
+  "price": -119,
+  "other": -101,
   "final": false,
-  "q_close": 0.5228,
-  "clv": -0.0055,
-  "line_move": 1.0,
-  "clv_ev": -0.0104,
+  "q_close": 0.5195,
+  "clv": -0.0088,
+  "line_move": 0.0,
+  "clv_ev": -0.0166,
   "clv_v": 2
  },
  "ncaab|401921738": {
