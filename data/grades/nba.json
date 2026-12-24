@@ -410,5 +410,11 @@
   "profit": -1.0,
   "final": "MIN 104 - MIL 96",
   "graded_at": "2026-12-23T22:45-05:00"
+ },
+ "nba|401910185": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "DAL 117 - SAC 111",
+  "graded_at": "2026-12-24T00:45-05:00"
  }
 }

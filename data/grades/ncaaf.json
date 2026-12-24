@@ -112,5 +112,11 @@
   "profit": -1.0,
   "final": "STAN 50 - ORST 35",
   "graded_at": "2026-12-23T23:15-05:00"
+ },
+ "ncaaf|401874414": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "LIB 20 - UNM 34",
+  "graded_at": "2026-12-24T00:45-05:00"
  }
 }
