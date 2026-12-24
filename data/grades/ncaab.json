@@ -3110,5 +3110,11 @@
   "profit": -1.0,
   "final": "UNM 73 - BOIS 61",
   "graded_at": "2026-12-23T17:45-05:00"
+ },
+ "ncaab|401917589": {
+  "result": "win",
+  "profit": 0.9174,
+  "final": "SCU 100 - ORST 85",
+  "graded_at": "2026-12-23T20:30-05:00"
  }
 }
