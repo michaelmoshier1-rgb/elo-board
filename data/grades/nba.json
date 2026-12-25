@@ -416,5 +416,11 @@
   "profit": -1.0,
   "final": "DAL 117 - SAC 111",
   "graded_at": "2026-12-24T00:45-05:00"
+ },
+ "nba|401909097": {
+  "result": "win",
+  "profit": 0.8475,
+  "final": "SA 93 - NY 91",
+  "graded_at": "2026-12-25T15:00-05:00"
  }
 }
