@@ -46,5 +46,11 @@
   "profit": -1.0,
   "final": "DEN 31 - LV 30",
   "graded_at": "2026-12-20T19:30-05:00"
+ },
+ "nfl|401873142": {
+  "result": "win",
+  "profit": 0.885,
+  "final": "BUF 24 - DEN 20",
+  "graded_at": "2026-12-25T20:00-05:00"
  }
 }
