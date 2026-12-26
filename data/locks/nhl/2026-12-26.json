@@ -1,0 +1,28 @@
+{
+ "sport": "nhl",
+ "key": "2026-12-26",
+ "locked_at": "2026-12-26T09:00:32.228200-05:00",
+ "bets": [
+  {
+   "id": "nhl|401893003",
+   "sport": "nhl",
+   "lock_key": "2026-12-26",
+   "game": "401893003",
+   "date": "2026-12-26",
+   "start_et": "2026-12-26T22:00:00-05:00",
+   "matchup": "UTA @ LA",
+   "side": "home",
+   "team": "LA",
+   "team_name": "Los Angeles Kings",
+   "opp": "UTA",
+   "kind": "ml",
+   "line": null,
+   "price": 102,
+   "p_model": 0.5545,
+   "edge": 0.0594,
+   "model_line": null,
+   "units": 1.0,
+   "locked_at": "2026-12-26T09:00:32.228200-05:00"
+  }
+ ]
+}
