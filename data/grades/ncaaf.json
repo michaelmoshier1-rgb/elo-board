@@ -124,5 +124,11 @@
   "profit": 0.9091,
   "final": "UVA 14 - NU 20",
   "graded_at": "2026-12-26T15:30-05:00"
+ },
+ "ncaaf|401874419": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "ILL 35 - UNC 14",
+  "graded_at": "2026-12-26T18:45-05:00"
  }
 }
