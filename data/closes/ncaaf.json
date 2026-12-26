@@ -231,25 +231,25 @@
   "clv_v": 2
  },
  "ncaaf|401874419": {
-  "line": 7.5,
-  "price": -108,
-  "other": -112,
+  "line": 8.5,
+  "price": -112,
+  "other": -108,
   "final": false,
-  "q_close": 0.4691,
-  "clv": -0.0547,
-  "line_move": -1.0,
-  "clv_ev": -0.1044,
+  "q_close": 0.4513,
+  "clv": -0.0726,
+  "line_move": -2.0,
+  "clv_ev": -0.1385,
   "clv_v": 2
  },
  "ncaaf|401874420": {
   "line": 6.5,
-  "price": -110,
-  "other": -110,
+  "price": -102,
+  "other": -118,
   "final": false,
-  "q_close": 0.4078,
-  "clv": -0.1161,
+  "q_close": 0.3909,
+  "clv": -0.1329,
   "line_move": -3.5,
-  "clv_ev": -0.2216,
+  "clv_ev": -0.2537,
   "clv_v": 2
  },
  "ncaaf|401874426": {
