@@ -52,5 +52,11 @@
   "profit": 0.885,
   "final": "BUF 24 - DEN 20",
   "graded_at": "2026-12-25T20:00-05:00"
+ },
+ "nfl|401873151": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NE 0 - NYJ 34",
+  "graded_at": "2026-12-27T16:00-05:00"
  }
 }
