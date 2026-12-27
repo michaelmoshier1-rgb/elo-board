@@ -814,14 +814,14 @@
   "clv_v": 2
  },
  "nba|401910199": {
-  "line": -7.5,
-  "price": -114,
-  "other": -106,
+  "line": -8.5,
+  "price": -104,
+  "other": -116,
   "final": false,
-  "q_close": 0.5087,
-  "clv": -0.024,
-  "line_move": 0.0,
-  "clv_ev": -0.0451,
+  "q_close": 0.5202,
+  "clv": -0.0125,
+  "line_move": 1.0,
+  "clv_ev": -0.0234,
   "clv_v": 2
  },
  "nba|401910200": {
@@ -847,14 +847,14 @@
   "clv_v": 2
  },
  "nba|401910203": {
-  "line": 9.5,
-  "price": -106,
-  "other": -114,
+  "line": 10.5,
+  "price": -114,
+  "other": -106,
   "final": false,
-  "q_close": 0.4913,
-  "clv": -0.0232,
-  "line_move": 0.0,
-  "clv_ev": -0.0451,
+  "q_close": 0.4754,
+  "clv": -0.0391,
+  "line_move": -1.0,
+  "clv_ev": -0.076,
   "clv_v": 2
  }
 }
