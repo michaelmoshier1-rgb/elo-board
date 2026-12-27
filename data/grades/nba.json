@@ -428,5 +428,11 @@
   "profit": -1.0,
   "final": "IND 118 - UTAH 114",
   "graded_at": "2026-12-26T19:45-05:00"
+ },
+ "nba|401910192": {
+  "result": "win",
+  "profit": 0.8696,
+  "final": "DET 115 - CHI 106",
+  "graded_at": "2026-12-26T22:45-05:00"
  }
 }
