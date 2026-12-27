@@ -422,5 +422,11 @@
   "profit": 0.8475,
   "final": "SA 93 - NY 91",
   "graded_at": "2026-12-25T15:00-05:00"
+ },
+ "nba|401910189": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "IND 118 - UTAH 114",
+  "graded_at": "2026-12-26T19:45-05:00"
  }
 }
