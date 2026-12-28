@@ -452,5 +452,11 @@
   "profit": 0.9709,
   "final": "UTAH 122 - SAC 117",
   "graded_at": "2026-12-27T20:45-05:00"
+ },
+ "nba|401910201": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "POR 97 - DET 104",
+  "graded_at": "2026-12-27T21:45-05:00"
  }
 }
