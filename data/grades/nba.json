@@ -458,5 +458,11 @@
   "profit": 0.9524,
   "final": "POR 97 - DET 104",
   "graded_at": "2026-12-27T21:45-05:00"
+ },
+ "nba|401910203": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "IND 102 - DEN 125",
+  "graded_at": "2026-12-27T22:30-05:00"
  }
 }
