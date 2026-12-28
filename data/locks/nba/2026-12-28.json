@@ -1,0 +1,28 @@
+{
+ "sport": "nba",
+ "key": "2026-12-28",
+ "locked_at": "2026-12-28T09:00:32.597077-05:00",
+ "bets": [
+  {
+   "id": "nba|401910210",
+   "sport": "nba",
+   "lock_key": "2026-12-28",
+   "game": "401910210",
+   "date": "2026-12-28",
+   "start_et": "2026-12-28T22:30:00-05:00",
+   "matchup": "MIN @ DEN",
+   "side": "away",
+   "team": "MIN",
+   "team_name": "Minnesota Timberwolves",
+   "opp": "DEN",
+   "kind": "spread",
+   "line": 5.5,
+   "price": -112,
+   "p_model": 0.6688,
+   "edge": 0.1405,
+   "model_line": 0.3,
+   "units": 1.0,
+   "locked_at": "2026-12-28T09:00:32.597077-05:00"
+  }
+ ]
+}
