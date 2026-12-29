@@ -3146,5 +3146,17 @@
   "profit": -1.0,
   "final": "JKST 49 - MISS 94",
   "graded_at": "2026-12-28T21:00-05:00"
+ },
+ "ncaab|401906799": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CAM 67 - MSST 89",
+  "graded_at": "2026-12-28T21:30-05:00"
+ },
+ "ncaab|401921138": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MVSU 55 - TTU 93",
+  "graded_at": "2026-12-28T21:30-05:00"
  }
 }
