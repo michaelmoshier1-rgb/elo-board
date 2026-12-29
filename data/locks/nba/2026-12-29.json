@@ -1,0 +1,49 @@
+{
+ "sport": "nba",
+ "key": "2026-12-29",
+ "locked_at": "2026-12-29T09:00:34.125950-05:00",
+ "bets": [
+  {
+   "id": "nba|401910214",
+   "sport": "nba",
+   "lock_key": "2026-12-29",
+   "game": "401910214",
+   "date": "2026-12-29",
+   "start_et": "2026-12-29T20:00:00-05:00",
+   "matchup": "MIA @ DAL",
+   "side": "home",
+   "team": "DAL",
+   "team_name": "Dallas Mavericks",
+   "opp": "MIA",
+   "kind": "spread",
+   "line": 1.5,
+   "price": -111,
+   "p_model": 0.6164,
+   "edge": 0.0904,
+   "model_line": -2.1,
+   "units": 1.0,
+   "locked_at": "2026-12-29T09:00:34.125950-05:00"
+  },
+  {
+   "id": "nba|401910216",
+   "sport": "nba",
+   "lock_key": "2026-12-29",
+   "game": "401910216",
+   "date": "2026-12-29",
+   "start_et": "2026-12-29T20:00:00-05:00",
+   "matchup": "MIL @ OKC",
+   "side": "home",
+   "team": "OKC",
+   "team_name": "Oklahoma City Thunder",
+   "opp": "MIL",
+   "kind": "spread",
+   "line": -12.5,
+   "price": -112,
+   "p_model": 0.5952,
+   "edge": 0.0669,
+   "model_line": -15.4,
+   "units": 1.0,
+   "locked_at": "2026-12-29T09:00:34.125950-05:00"
+  }
+ ]
+}
