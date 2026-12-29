@@ -393,5 +393,17 @@
   "profit": -1.0,
   "final": "TB 2 - CAR 6",
   "graded_at": "2026-12-28T21:45-05:00"
+ },
+ "nhl|401893014": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NSH 2 - FLA 3",
+  "graded_at": "2026-12-28T22:00-05:00"
+ },
+ "nhl|401893017": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SJ 5 - WPG 0",
+  "graded_at": "2026-12-28T22:00-05:00"
  }
 }

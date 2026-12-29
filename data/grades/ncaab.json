@@ -3164,5 +3164,17 @@
   "profit": 0.8929,
   "final": "STET 77 - CARK 79",
   "graded_at": "2026-12-28T21:45-05:00"
+ },
+ "ncaab|401906814": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "ULM 60 - OU 69",
+  "graded_at": "2026-12-28T22:00-05:00"
+ },
+ "ncaab|401921814": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "WSU 63 - LSU 86",
+  "graded_at": "2026-12-28T22:00-05:00"
  }
 }
