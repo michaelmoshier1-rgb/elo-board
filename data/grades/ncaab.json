@@ -3140,5 +3140,11 @@
   "profit": 0.8696,
   "final": "CHSO 83 - ODU 84",
   "graded_at": "2026-12-28T19:00-05:00"
+ },
+ "ncaab|401921041": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "JKST 49 - MISS 94",
+  "graded_at": "2026-12-28T21:00-05:00"
  }
 }
