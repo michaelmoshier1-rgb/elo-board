@@ -3176,5 +3176,11 @@
   "profit": -1.0,
   "final": "WSU 63 - LSU 86",
   "graded_at": "2026-12-28T22:00-05:00"
+ },
+ "ncaab|401922258": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "UWF 70 - TAR 77",
+  "graded_at": "2026-12-28T22:15-05:00"
  }
 }
