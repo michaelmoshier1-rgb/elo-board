@@ -3200,5 +3200,11 @@
   "profit": 0.885,
   "final": "UVA 74 - CLEM 65",
   "graded_at": "2026-12-29T14:15-05:00"
+ },
+ "ncaab|401919046": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "HCU 52 - OKST 87",
+  "graded_at": "2026-12-29T16:00-05:00"
  }
 }
