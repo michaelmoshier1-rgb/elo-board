@@ -387,5 +387,11 @@
   "profit": 1.02,
   "final": "UTA 0 - LA 4",
   "graded_at": "2026-12-27T00:45-05:00"
+ },
+ "nhl|401893016": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "TB 2 - CAR 6",
+  "graded_at": "2026-12-28T21:45-05:00"
  }
 }

@@ -3158,5 +3158,11 @@
   "profit": -1.0,
   "final": "MVSU 55 - TTU 93",
   "graded_at": "2026-12-28T21:30-05:00"
+ },
+ "ncaab|401917946": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "STET 77 - CARK 79",
+  "graded_at": "2026-12-28T21:45-05:00"
  }
 }
