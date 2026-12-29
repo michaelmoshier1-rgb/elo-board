@@ -464,5 +464,11 @@
   "profit": -1.0,
   "final": "IND 102 - DEN 125",
   "graded_at": "2026-12-27T22:30-05:00"
+ },
+ "nba|401910210": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "MIN 113 - DEN 101",
+  "graded_at": "2026-12-29T01:15-05:00"
  }
 }
