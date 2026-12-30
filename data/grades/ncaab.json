@@ -3398,5 +3398,11 @@
   "profit": 0.8547,
   "final": "PEPP 77 - LMU 80",
   "graded_at": "2026-12-30T00:30-05:00"
+ },
+ "ncaab|401926140": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SDSU 84 - UCLA 85",
+  "graded_at": "2026-12-30T01:00-05:00"
  }
 }
