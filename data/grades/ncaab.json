@@ -3428,5 +3428,23 @@
   "profit": -1.0,
   "final": "ORE 76 - OSU 94",
   "graded_at": "2026-12-30T18:03-05:00"
+ },
+ "ncaab|401918096": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "CAL 62 - UNC 79",
+  "graded_at": "2026-12-30T18:15-05:00"
+ },
+ "ncaab|401920580": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "HALL 64 - DEP 73",
+  "graded_at": "2026-12-30T18:15-05:00"
+ },
+ "ncaab|401921248": {
+  "result": "win",
+  "profit": 0.8929,
+  "final": "LAF 67 - NAVY 69",
+  "graded_at": "2026-12-30T18:15-05:00"
  }
 }
