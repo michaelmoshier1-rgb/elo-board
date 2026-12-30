@@ -3392,5 +3392,11 @@
   "profit": -1.0,
   "final": "YALE 61 - SF 77",
   "graded_at": "2026-12-30T00:15-05:00"
+ },
+ "ncaab|401917594": {
+  "result": "win",
+  "profit": 0.8547,
+  "final": "PEPP 77 - LMU 80",
+  "graded_at": "2026-12-30T00:30-05:00"
  }
 }

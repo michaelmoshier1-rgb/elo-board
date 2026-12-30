@@ -417,5 +417,11 @@
   "profit": -1.0,
   "final": "DAL 2 - OTT 5",
   "graded_at": "2026-12-29T21:45-05:00"
+ },
+ "nhl|401893028": {
+  "result": "win",
+  "profit": 1.14,
+  "final": "PHI 1 - SEA 3",
+  "graded_at": "2026-12-30T00:30-05:00"
  }
 }
