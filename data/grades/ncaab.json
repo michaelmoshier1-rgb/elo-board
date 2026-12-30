@@ -3260,5 +3260,23 @@
   "profit": 0.9009,
   "final": "FDU 59 - VILL 76",
   "graded_at": "2026-12-29T21:00-05:00"
+ },
+ "ncaab|401909758": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "MVSU 49 - BAY 112",
+  "graded_at": "2026-12-29T21:15-05:00"
+ },
+ "ncaab|401913534": {
+  "result": "win",
+  "profit": 0.9174,
+  "final": "SEA 76 - ILL 99",
+  "graded_at": "2026-12-29T21:15-05:00"
+ },
+ "ncaab|401924767": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SIE 79 - FAIR 72",
+  "graded_at": "2026-12-29T21:15-05:00"
  }
 }
