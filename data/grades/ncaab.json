@@ -3230,5 +3230,35 @@
   "profit": -1.0,
   "final": "COLU 80 - UALB 75",
   "graded_at": "2026-12-29T20:30-05:00"
+ },
+ "ncaab|401906790": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UNF 61 - UGA 106",
+  "graded_at": "2026-12-29T21:00-05:00"
+ },
+ "ncaab|401906859": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NORF 62 - TENN 80",
+  "graded_at": "2026-12-29T21:00-05:00"
+ },
+ "ncaab|401922521": {
+  "result": "win",
+  "profit": 0.8621,
+  "final": "DRKE 66 - INST 74",
+  "graded_at": "2026-12-29T21:00-05:00"
+ },
+ "ncaab|401924864": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "QUIN 70 - RID 61",
+  "graded_at": "2026-12-29T21:00-05:00"
+ },
+ "ncaab|401928839": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "FDU 59 - VILL 76",
+  "graded_at": "2026-12-29T21:00-05:00"
  }
 }
