@@ -136,5 +136,11 @@
   "profit": -1.0,
   "final": "MRSH 41 - CMU 24",
   "graded_at": "2026-12-26T21:00-05:00"
+ },
+ "ncaaf|401874426": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "HOU 16 - ORE 38",
+  "graded_at": "2026-12-30T00:45-05:00"
  }
 }
