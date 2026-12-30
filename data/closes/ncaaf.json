@@ -308,14 +308,14 @@
   "clv_v": 2
  },
  "ncaaf|401874433": {
-  "line": 10.0,
-  "price": -105,
-  "other": -115,
+  "line": 10.5,
+  "price": -110,
+  "other": -110,
   "final": false,
-  "q_close": 0.3346,
-  "clv": -0.1937,
-  "line_move": -6.0,
-  "clv_ev": -0.3666,
+  "q_close": 0.3324,
+  "clv": -0.1959,
+  "line_move": -6.5,
+  "clv_ev": -0.3708,
   "clv_v": 2
  }
 }
