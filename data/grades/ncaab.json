@@ -3218,5 +3218,11 @@
   "profit": -1.0,
   "final": "DSU 51 - RUTG 104",
   "graded_at": "2026-12-29T20:00-05:00"
+ },
+ "ncaab|401921824": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SCST 63 - SC 99",
+  "graded_at": "2026-12-29T20:15-05:00"
  }
 }
