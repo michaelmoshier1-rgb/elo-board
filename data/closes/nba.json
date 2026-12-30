@@ -881,13 +881,13 @@
  },
  "nba|401910216": {
   "line": -12.5,
-  "price": -112,
-  "other": -108,
+  "price": -103,
+  "other": -117,
   "final": false,
-  "q_close": 0.5043,
-  "clv": -0.024,
+  "q_close": 0.4848,
+  "clv": -0.0435,
   "line_move": 0.0,
-  "clv_ev": -0.0454,
+  "clv_ev": -0.0823,
   "clv_v": 2
  }
 }

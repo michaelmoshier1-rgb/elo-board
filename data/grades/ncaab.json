@@ -3212,5 +3212,11 @@
   "profit": -1.0,
   "final": "BCU 59 - CIN 94",
   "graded_at": "2026-12-29T19:15-05:00"
+ },
+ "ncaab|401926137": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "DSU 51 - RUTG 104",
+  "graded_at": "2026-12-29T20:00-05:00"
  }
 }
