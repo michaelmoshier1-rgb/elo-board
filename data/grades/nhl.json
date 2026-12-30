@@ -423,5 +423,11 @@
   "profit": 1.14,
   "final": "PHI 1 - SEA 3",
   "graded_at": "2026-12-30T00:30-05:00"
+ },
+ "nhl|401893030": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "WSH 4 - NYI 2",
+  "graded_at": "2026-12-30T18:45-05:00"
  }
 }
