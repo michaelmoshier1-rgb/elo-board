@@ -405,5 +405,17 @@
   "profit": -1.0,
   "final": "SJ 5 - WPG 0",
   "graded_at": "2026-12-28T22:00-05:00"
+ },
+ "nhl|401893019": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CBJ 4 - MTL 3",
+  "graded_at": "2026-12-29T21:45-05:00"
+ },
+ "nhl|401893020": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "DAL 2 - OTT 5",
+  "graded_at": "2026-12-29T21:45-05:00"
  }
 }
