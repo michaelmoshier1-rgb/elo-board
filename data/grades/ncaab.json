@@ -3422,5 +3422,11 @@
   "profit": 0.9174,
   "final": "BU 77 - L-MD 70",
   "graded_at": "2026-12-30T16:00-05:00"
+ },
+ "ncaab|401921891": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "ORE 76 - OSU 94",
+  "graded_at": "2026-12-30T18:03-05:00"
  }
 }
