@@ -3296,5 +3296,41 @@
   "profit": 0.9259,
   "final": "ORU 67 - TCU 78",
   "graded_at": "2026-12-29T21:59-05:00"
+ },
+ "ncaab|401906875": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "ETAM 66 - TEX 97",
+  "graded_at": "2026-12-29T22:15-05:00"
+ },
+ "ncaab|401909782": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UNH 41 - ISU 97",
+  "graded_at": "2026-12-29T22:15-05:00"
+ },
+ "ncaab|401909806": {
+  "result": "win",
+  "profit": 0.9174,
+  "final": "OMA 59 - KSU 76",
+  "graded_at": "2026-12-29T22:15-05:00"
+ },
+ "ncaab|401918094": {
+  "result": "win",
+  "profit": 0.9009,
+  "final": "NCSU 75 - MIA 85",
+  "graded_at": "2026-12-29T22:15-05:00"
+ },
+ "ncaab|401921190": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "PENN 65 - MSU 110",
+  "graded_at": "2026-12-29T22:15-05:00"
+ },
+ "ncaab|401925111": {
+  "result": "win",
+  "profit": 0.9524,
+  "final": "RGV 67 - ARK 84",
+  "graded_at": "2026-12-29T22:15-05:00"
  }
 }
