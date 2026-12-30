@@ -3278,5 +3278,23 @@
   "profit": -1.0,
   "final": "SIE 79 - FAIR 72",
   "graded_at": "2026-12-29T21:15-05:00"
+ },
+ "ncaab|401925082": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NWST 74 - SFA 73",
+  "graded_at": "2026-12-29T21:59-05:00"
+ },
+ "ncaab|401909795": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "NOLA 58 - KU 93",
+  "graded_at": "2026-12-29T21:59-05:00"
+ },
+ "ncaab|401919055": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "ORU 67 - TCU 78",
+  "graded_at": "2026-12-29T21:59-05:00"
  }
 }
