@@ -3464,5 +3464,11 @@
   "profit": -1.0,
   "final": "USC 76 - PUR 81",
   "graded_at": "2026-12-30T20:30-05:00"
+ },
+ "ncaab|401920780": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "COLG 68 - BUCK 45",
+  "graded_at": "2026-12-30T20:45-05:00"
  }
 }
