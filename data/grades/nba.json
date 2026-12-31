@@ -482,5 +482,11 @@
   "profit": 0.9009,
   "final": "MIA 99 - DAL 115",
   "graded_at": "2026-12-29T23:00-05:00"
+ },
+ "nba|401910220": {
+  "result": "win",
+  "profit": 0.8547,
+  "final": "NO 97 - DET 115",
+  "graded_at": "2026-12-30T21:45-05:00"
  }
 }
