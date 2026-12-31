@@ -494,5 +494,11 @@
   "profit": -1.0,
   "final": "BOS 115 - CHI 100",
   "graded_at": "2026-12-30T22:30-05:00"
+ },
+ "nba|401910223": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "PHI 117 - PHX 123",
+  "graded_at": "2026-12-30T23:45-05:00"
  }
 }
