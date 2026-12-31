@@ -3524,5 +3524,11 @@
   "profit": -1.0,
   "final": "VCU 64 - SBU 78",
   "graded_at": "2026-12-30T22:30-05:00"
+ },
+ "ncaab|401927335": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "GW 98 - LUC 93",
+  "graded_at": "2026-12-30T23:00-05:00"
  }
 }
