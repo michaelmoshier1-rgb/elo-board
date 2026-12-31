@@ -3458,5 +3458,11 @@
   "profit": -1.0,
   "final": "NIU 77 - YSU 74",
   "graded_at": "2026-12-30T20:15-05:00"
+ },
+ "ncaab|401921892": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "USC 76 - PUR 81",
+  "graded_at": "2026-12-30T20:30-05:00"
  }
 }
