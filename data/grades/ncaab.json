@@ -3578,5 +3578,11 @@
   "profit": -1.0,
   "final": "CSUN 81 - SAC 66",
   "graded_at": "2026-12-31T18:15-05:00"
+ },
+ "ncaab|401911547": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SEMO 88 - EIU 64",
+  "graded_at": "2026-12-31T18:30-05:00"
  }
 }
