@@ -3542,5 +3542,17 @@
   "profit": -1.0,
   "final": "TROY 85 - APP 75",
   "graded_at": "2026-12-31T15:15-05:00"
+ },
+ "ncaab|401905213": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "DREX 76 - W&M 90",
+  "graded_at": "2026-12-31T16:15-05:00"
+ },
+ "ncaab|401921113": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UNA 73 - BELL 63",
+  "graded_at": "2026-12-31T16:15-05:00"
  }
 }
