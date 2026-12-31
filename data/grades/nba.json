@@ -500,5 +500,11 @@
   "profit": -1.0,
   "final": "PHI 117 - PHX 123",
   "graded_at": "2026-12-30T23:45-05:00"
+ },
+ "nba|401910225": {
+  "result": "win",
+  "profit": 0.8475,
+  "final": "HOU 105 - GS 106",
+  "graded_at": "2026-12-31T00:30-05:00"
  }
 }
