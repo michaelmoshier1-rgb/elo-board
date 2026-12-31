@@ -3452,5 +3452,11 @@
   "profit": -1.0,
   "final": "AMER 78 - LEH 68",
   "graded_at": "2026-12-30T18:30-05:00"
+ },
+ "ncaab|401919216": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "NIU 77 - YSU 74",
+  "graded_at": "2026-12-30T20:15-05:00"
  }
 }
