@@ -435,5 +435,11 @@
   "profit": -1.0,
   "final": "EDM 4 - BOS 1",
   "graded_at": "2026-12-30T22:30-05:00"
+ },
+ "nhl|401893033": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "SEA 1 - VAN 3",
+  "graded_at": "2026-12-31T00:15-05:00"
  }
 }
