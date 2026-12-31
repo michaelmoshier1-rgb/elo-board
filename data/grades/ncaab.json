@@ -3470,5 +3470,17 @@
   "profit": 0.9091,
   "final": "COLG 68 - BUCK 45",
   "graded_at": "2026-12-30T20:45-05:00"
+ },
+ "ncaab|401919214": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "GB 57 - OAK 72",
+  "graded_at": "2026-12-30T21:00-05:00"
+ },
+ "ncaab|401927334": {
+  "result": "win",
+  "profit": 0.9346,
+  "final": "DAV 85 - DUQ 57",
+  "graded_at": "2026-12-30T21:00-05:00"
  }
 }
