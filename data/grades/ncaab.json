@@ -3536,5 +3536,11 @@
   "profit": -1.0,
   "final": "LIN 62 - SIUE 74",
   "graded_at": "2026-12-30T23:15-05:00"
+ },
+ "ncaab|401911957": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "TROY 85 - APP 75",
+  "graded_at": "2026-12-31T15:15-05:00"
  }
 }
