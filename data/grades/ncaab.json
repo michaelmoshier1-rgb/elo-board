@@ -3530,5 +3530,11 @@
   "profit": -1.0,
   "final": "GW 98 - LUC 93",
   "graded_at": "2026-12-30T23:00-05:00"
+ },
+ "ncaab|401911563": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "LIN 62 - SIUE 74",
+  "graded_at": "2026-12-30T23:15-05:00"
  }
 }
