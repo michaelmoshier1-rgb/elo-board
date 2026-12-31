@@ -3506,5 +3506,11 @@
   "profit": -1.0,
   "final": "RICH 74 - GMU 87",
   "graded_at": "2026-12-30T21:15-05:00"
+ },
+ "ncaab|401920899": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "CSU 61 - WIS 69",
+  "graded_at": "2026-12-30T22:15-05:00"
  }
 }
