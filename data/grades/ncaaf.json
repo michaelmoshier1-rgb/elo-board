@@ -148,5 +148,11 @@
   "profit": -1.0,
   "final": "LOU 17 - AUB 61",
   "graded_at": "2026-12-30T15:00-05:00"
+ },
+ "ncaaf|401874396": {
+  "result": "win",
+  "profit": 0.9091,
+  "final": "SMU 0 - UCLA 30",
+  "graded_at": "2026-12-31T17:30-05:00"
  }
 }
