@@ -3554,5 +3554,11 @@
   "profit": -1.0,
   "final": "UNA 73 - BELL 63",
   "graded_at": "2026-12-31T16:15-05:00"
+ },
+ "ncaab|401911961": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "ARST 93 - JMU 96",
+  "graded_at": "2026-12-31T16:30-05:00"
  }
 }
