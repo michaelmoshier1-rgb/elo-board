@@ -3596,5 +3596,17 @@
   "profit": -1.0,
   "final": "CP 73 - UCR 70",
   "graded_at": "2026-12-31T19:45-05:00"
+ },
+ "ncaab|401913428": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UNCO 71 - MONT 80",
+  "graded_at": "2026-12-31T20:00-05:00"
+ },
+ "ncaab|401917388": {
+  "result": "win",
+  "profit": 0.8621,
+  "final": "UCI 59 - LBSU 51",
+  "graded_at": "2026-12-31T20:00-05:00"
  }
 }
