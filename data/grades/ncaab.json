@@ -3656,5 +3656,17 @@
   "profit": -1.0,
   "final": "IONA 71 - SIE 84",
   "graded_at": "2027-01-01T17:00-05:00"
+ },
+ "ncaab|401922526": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "DRKE 67 - MUR 88",
+  "graded_at": "2027-01-01T18:00-05:00"
+ },
+ "ncaab|401924033": {
+  "result": "win",
+  "profit": 0.9434,
+  "final": "PRES 69 - RAD 77",
+  "graded_at": "2027-01-01T18:00-05:00"
  }
 }
