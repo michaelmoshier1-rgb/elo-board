@@ -6702,7 +6702,7 @@
   "line": 7.5,
   "price": -109,
   "other": -111,
-  "final": false,
+  "final": true,
   "q_close": 0.5358,
   "clv": 0.0097,
   "line_move": 1.0,
