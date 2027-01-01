@@ -154,5 +154,11 @@
   "profit": 0.9091,
   "final": "SMU 0 - UCLA 30",
   "graded_at": "2026-12-31T17:30-05:00"
+ },
+ "ncaaf|401874430": {
+  "result": "win",
+  "profit": 0.8696,
+  "final": "USC 24 - MISS 35",
+  "graded_at": "2026-12-31T19:30-05:00"
  }
 }
