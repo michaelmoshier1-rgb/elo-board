@@ -3614,5 +3614,23 @@
   "profit": -1.0,
   "final": "WKU 65 - KENN 61",
   "graded_at": "2026-12-31T20:15-05:00"
+ },
+ "ncaab|401913427": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UTU 76 - IDHO 94",
+  "graded_at": "2026-12-31T23:00-05:00"
+ },
+ "ncaab|401911711": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "TNST 80 - USI 67",
+  "graded_at": "2026-12-31T23:00-05:00"
+ },
+ "ncaab|401917389": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UCSB 64 - CBU 57",
+  "graded_at": "2026-12-31T23:00-05:00"
  }
 }
