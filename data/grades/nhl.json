@@ -459,5 +459,11 @@
   "profit": 1.14,
   "final": "WPG 2 - CGY 5",
   "graded_at": "2026-12-31T22:45-05:00"
+ },
+ "nhl|401893042": {
+  "result": "win",
+  "profit": 1.05,
+  "final": "FLA 3 - NSH 4",
+  "graded_at": "2027-01-01T17:15-05:00"
  }
 }
