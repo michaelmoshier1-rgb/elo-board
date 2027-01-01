@@ -3650,5 +3650,11 @@
   "profit": 0.8929,
   "final": "GWEB 72 - WIN 90",
   "graded_at": "2027-01-01T16:30-05:00"
+ },
+ "ncaab|401921197": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "IONA 71 - SIE 84",
+  "graded_at": "2027-01-01T17:00-05:00"
  }
 }
