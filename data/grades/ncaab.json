@@ -3608,5 +3608,11 @@
   "profit": 0.8621,
   "final": "UCI 59 - LBSU 51",
   "graded_at": "2026-12-31T20:00-05:00"
+ },
+ "ncaab|401905605": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "WKU 65 - KENN 61",
+  "graded_at": "2026-12-31T20:15-05:00"
  }
 }
