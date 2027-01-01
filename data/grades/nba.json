@@ -524,5 +524,17 @@
   "profit": 0.9259,
   "final": "ORL 135 - IND 110",
   "graded_at": "2026-12-31T17:30-05:00"
+ },
+ "nba|401910232": {
+  "result": "win",
+  "profit": 0.8772,
+  "final": "LAL 116 - NO 111",
+  "graded_at": "2026-12-31T22:45-05:00"
+ },
+ "nba|401910233": {
+  "result": "win",
+  "profit": 0.9259,
+  "final": "MIA 109 - OKC 114",
+  "graded_at": "2026-12-31T22:45-05:00"
  }
 }

@@ -453,5 +453,11 @@
   "profit": 0.8475,
   "final": "WSH 8 - CBJ 3",
   "graded_at": "2026-12-31T16:45-05:00"
+ },
+ "nhl|401893040": {
+  "result": "win",
+  "profit": 1.14,
+  "final": "WPG 2 - CGY 5",
+  "graded_at": "2026-12-31T22:45-05:00"
  }
 }
