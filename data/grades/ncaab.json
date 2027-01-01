@@ -3632,5 +3632,17 @@
   "profit": -1.0,
   "final": "UCSB 64 - CBU 57",
   "graded_at": "2026-12-31T23:00-05:00"
+ },
+ "ncaab|401924034": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "UNCA 68 - UPST 76",
+  "graded_at": "2027-01-01T16:00-05:00"
+ },
+ "ncaab|401924783": {
+  "result": "win",
+  "profit": 0.8547,
+  "final": "MRMK 72 - MAN 68",
+  "graded_at": "2027-01-01T16:00-05:00"
  }
 }
