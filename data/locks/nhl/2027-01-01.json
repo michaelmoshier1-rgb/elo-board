@@ -1,0 +1,49 @@
+{
+ "sport": "nhl",
+ "key": "2027-01-01",
+ "locked_at": "2027-01-01T09:00:28.744020-05:00",
+ "bets": [
+  {
+   "id": "nhl|401893042",
+   "sport": "nhl",
+   "lock_key": "2027-01-01",
+   "game": "401893042",
+   "date": "2027-01-01",
+   "start_et": "2027-01-01T14:00:00-05:00",
+   "matchup": "FLA @ NSH",
+   "side": "home",
+   "team": "NSH",
+   "team_name": "Nashville Predators",
+   "opp": "FLA",
+   "kind": "ml",
+   "line": null,
+   "price": 105,
+   "p_model": 0.5324,
+   "edge": 0.0446,
+   "model_line": null,
+   "units": 1.0,
+   "locked_at": "2027-01-01T09:00:28.744020-05:00"
+  },
+  {
+   "id": "nhl|401893043",
+   "sport": "nhl",
+   "lock_key": "2027-01-01",
+   "game": "401893043",
+   "date": "2027-01-01",
+   "start_et": "2027-01-01T15:00:00-05:00",
+   "matchup": "BOS @ CHI",
+   "side": "home",
+   "team": "CHI",
+   "team_name": "Chicago Blackhawks",
+   "opp": "BOS",
+   "kind": "ml",
+   "line": null,
+   "price": 130,
+   "p_model": 0.4685,
+   "edge": 0.0337,
+   "model_line": null,
+   "units": 1.0,
+   "locked_at": "2027-01-01T09:00:28.744020-05:00"
+  }
+ ]
+}
