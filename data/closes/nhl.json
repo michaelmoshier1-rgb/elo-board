@@ -870,13 +870,13 @@
  },
  "nhl|401893049": {
   "line": null,
-  "price": -118,
-  "other": -102,
+  "price": -115,
+  "other": -105,
   "final": false,
-  "q_close": 0.5174,
-  "clv": -0.0175,
+  "q_close": 0.5108,
+  "clv": -0.024,
   "line_move": null,
-  "clv_ev": -0.0328,
+  "clv_ev": -0.045,
   "clv_v": 2
  },
  "nhl|401893050": {
@@ -936,13 +936,13 @@
  },
  "nhl|401893058": {
   "line": null,
-  "price": 245,
-  "other": -305,
+  "price": 240,
+  "other": -298,
   "final": false,
-  "q_close": 0.2779,
-  "clv": 0.0077,
+  "q_close": 0.282,
+  "clv": 0.0118,
   "line_move": null,
-  "clv_ev": 0.0283,
+  "clv_ev": 0.0435,
   "clv_v": 2
  },
  "nhl|401893059": {
