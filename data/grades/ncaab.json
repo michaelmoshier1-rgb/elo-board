@@ -3668,5 +3668,11 @@
   "profit": 0.9434,
   "final": "PRES 69 - RAD 77",
   "graded_at": "2027-01-01T18:00-05:00"
+ },
+ "ncaab|401924031": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "CHSO 75 - LONG 71",
+  "graded_at": "2027-01-01T19:30-05:00"
  }
 }
