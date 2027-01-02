@@ -542,5 +542,11 @@
   "profit": 0.8696,
   "final": "SA 120 - WSH 101",
   "graded_at": "2027-01-01T19:30-05:00"
+ },
+ "nba|401910237": {
+  "result": "loss",
+  "profit": -1.0,
+  "final": "LAC 95 - TOR 130",
+  "graded_at": "2027-01-01T22:15-05:00"
  }
 }
