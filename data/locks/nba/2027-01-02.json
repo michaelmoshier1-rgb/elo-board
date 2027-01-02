@@ -1,0 +1,49 @@
+{
+ "sport": "nba",
+ "key": "2027-01-02",
+ "locked_at": "2027-01-02T09:00:51.458780-05:00",
+ "bets": [
+  {
+   "id": "nba|401910242",
+   "sport": "nba",
+   "lock_key": "2027-01-02",
+   "game": "401910242",
+   "date": "2027-01-02",
+   "start_et": "2027-01-02T17:00:00-05:00",
+   "matchup": "NY @ DEN",
+   "side": "away",
+   "team": "NY",
+   "team_name": "New York Knicks",
+   "opp": "DEN",
+   "kind": "spread",
+   "line": 4.5,
+   "price": -115,
+   "p_model": 0.6104,
+   "edge": 0.0755,
+   "model_line": 1.1,
+   "units": 1.0,
+   "locked_at": "2027-01-02T09:00:51.458780-05:00"
+  },
+  {
+   "id": "nba|401910248",
+   "sport": "nba",
+   "lock_key": "2027-01-02",
+   "game": "401910248",
+   "date": "2027-01-02",
+   "start_et": "2027-01-02T20:30:00-05:00",
+   "matchup": "BKN @ GS",
+   "side": "away",
+   "team": "BKN",
+   "team_name": "Brooklyn Nets",
+   "opp": "GS",
+   "kind": "spread",
+   "line": 7.5,
+   "price": -104,
+   "p_model": 0.5446,
+   "edge": 0.0348,
+   "model_line": 6.2,
+   "units": 1.0,
+   "locked_at": "2027-01-02T09:00:51.458780-05:00"
+  }
+ ]
+}
